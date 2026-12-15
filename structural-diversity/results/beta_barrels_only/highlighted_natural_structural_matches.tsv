@@ -1,0 +1,9 @@
+domain_id	matrix_index	class	architecture	topology	homology	S35	S60	S95	S100	S100_count	length	resolution	architecture_code	topology_code	homology_code	architecture_name	topology_name	homology_name	superfamily_population	UMAP1	UMAP2	pdb_id	n_designs	max_TM_score	mean_TM_score
+4fqeA00	401	2	40	160	40	3	1	1	1	1	170	1.93	2.4	2.40.160	2.40.160.40	Beta Barrel	Porin	monomeric porin ompg	3	5.459298	2.578525	4FQE	28	0.6779	0.6375669642857142
+2vdfA00	327	2	40	128	100	1	1	1	1	1	225	1.95	2.4	2.40.128	2.40.128.100	Beta Barrel	Lipocalin	OPCA outer membrane adhesin/invasin	1	5.4411125	2.1572354	2VDF	21	0.6433	0.5980464285714285
+3kvnA02	330	2	40	128	130	3	1	1	1	1	308	2.5	2.4	2.40.128	2.40.128.130	Beta Barrel	Lipocalin	Autotransporter beta-domain	5	5.2175784	2.4781752	3KVN	20	0.6445500000000001	0.59866
+1pbyA02	329	2	40	128	120	1	1	1	1	1	106	1.7	2.4	2.40.128	2.40.128.120	Beta Barrel	Lipocalin	Quinohemoprotein amine dehydrogenase alpha subunit, domain 2	2	5.44605	0.7610544	1PBY	6	0.6051	0.5907250000000001
+2ovsA00	353	2	40	128	380	1	1	1	1	1	115	1.9	2.4	2.40.128	2.40.128.380	Beta Barrel	Lipocalin	T3SS negative regulator GrlR	1	5.820347	0.34406233	2OVS	4	0.609	0.5938125
+3rwxA01	351	2	40	128	340	1	1	1	1	1	106	2.4	2.4	2.40.128	2.40.128.340	Beta Barrel	Lipocalin		1	5.5295553	0.9633634	3RWX	3	0.57755	0.5748333333333334
+4o4oA00	373	2	40	128	590	1	1	1	1	1	192	1.95	2.4	2.40.128	2.40.128.590	Beta Barrel	Lipocalin	CpcT/CpeT domain	1	5.4495044	1.9235334	4O4O	1	0.5662	0.5662
+4e1sA00	394	2	40	160	160	1	1	1	1	1	242	1.86	2.4	2.40.160	2.40.160.160	Beta Barrel	Porin	Inverse autotransporter, beta-domain	1	5.414273	2.712473	4E1S	1	0.579	0.579

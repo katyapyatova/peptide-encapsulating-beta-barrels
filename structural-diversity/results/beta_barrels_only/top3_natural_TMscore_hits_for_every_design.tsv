@@ -1,0 +1,85 @@
+design_id	rank	pdb_id	domain_id	topology_code	topology_name	homology_code	homology_name	TM_score
+cagedH1	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6779
+cagedH1	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.61755
+cagedH1	3	4O4O	4o4oA00	2.40.128	Lipocalin	2.40.128.590	CpcT/CpeT domain	0.5662
+cagedH2	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6728000000000001
+cagedH2	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.6219
+cagedH2	3	2OVS	2ovsA00	2.40.128	Lipocalin	2.40.128.380	T3SS negative regulator GrlR	0.58475
+cagedH3	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.64515
+cagedH3	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.6013999999999999
+cagedH3	3	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.56495
+cagedH4	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6341
+cagedH4	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.59945
+cagedH4	3	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.567425
+cagedH6	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.66385
+cagedH6	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.58275
+cagedH6	3	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.5798
+cagedH7	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.67155
+cagedH7	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.628875
+cagedH7	3	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.5819
+cagedHP-template	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6073999999999999
+cagedHP-template	2	1PBY	1pbyA02	2.40.128	Lipocalin	2.40.128.120	Quinohemoprotein amine dehydrogenase alpha subunit, domain 2	0.5889
+cagedHP-template	3	3RWX	3rwxA01	2.40.128	Lipocalin	2.40.128.340		0.5719000000000001
+cagedHP1	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.63025
+cagedHP1	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.56565
+cagedHP1	3	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.5620499999999999
+cagedHP2	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.620175
+cagedHP2	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.5693
+cagedHP2	3	1PBY	1pbyA02	2.40.128	Lipocalin	2.40.128.120	Quinohemoprotein amine dehydrogenase alpha subunit, domain 2	0.56855
+cagedHP3	1	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.6026750000000001
+cagedHP3	2	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6023499999999999
+cagedHP3	3	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.5986
+cagedHP4	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6194500000000001
+cagedHP4	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.58045
+cagedHP4	3	3RWX	3rwxA01	2.40.128	Lipocalin	2.40.128.340		0.5750500000000001
+cagedHP5	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.60745
+cagedHP5	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.5972
+cagedHP5	3	1PBY	1pbyA02	2.40.128	Lipocalin	2.40.128.120	Quinohemoprotein amine dehydrogenase alpha subunit, domain 2	0.59685
+cagedHP6	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.595825
+cagedHP6	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.5722
+cagedHP6	3	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.5661
+cagedHP7	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6272500000000001
+cagedHP7	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.56395
+cagedHP7	3	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.5604
+cagedHP8	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.62635
+cagedHP8	2	1PBY	1pbyA02	2.40.128	Lipocalin	2.40.128.120	Quinohemoprotein amine dehydrogenase alpha subunit, domain 2	0.5813
+cagedHP8	3	3RWX	3rwxA01	2.40.128	Lipocalin	2.40.128.340		0.57755
+cagedHP9	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.58755
+cagedHP9	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.5627
+cagedHP9	3	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.5566
+cagedH_template	1	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.6445500000000001
+cagedH_template	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.6426499999999999
+cagedH_template	3	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.62315
+cagedL-template	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.649375
+cagedL-template	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.62605
+cagedL-template	3	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.61035
+cagedL1	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.64395
+cagedL1	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.6421
+cagedL1	3	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.6025499999999999
+cagedL10	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6354249999999999
+cagedL10	2	2OVS	2ovsA00	2.40.128	Lipocalin	2.40.128.380	T3SS negative regulator GrlR	0.609
+cagedL10	3	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.5971
+cagedL2	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.643675
+cagedL2	2	1PBY	1pbyA02	2.40.128	Lipocalin	2.40.128.120	Quinohemoprotein amine dehydrogenase alpha subunit, domain 2	0.60365
+cagedL2	3	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.600975
+cagedL3	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6254249999999999
+cagedL3	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.5963
+cagedL3	3	2OVS	2ovsA00	2.40.128	Lipocalin	2.40.128.380	T3SS negative regulator GrlR	0.58155
+cagedL4	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.673
+cagedL4	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.6433
+cagedL4	3	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.60315
+cagedL5	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.6486000000000001
+cagedL5	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.613
+cagedL5	3	4E1S	4e1sA00	2.40.160	Porin	2.40.160.160	Inverse autotransporter, beta-domain	0.579
+cagedL6	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.64695
+cagedL6	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.624
+cagedL6	3	1PBY	1pbyA02	2.40.128	Lipocalin	2.40.128.120	Quinohemoprotein amine dehydrogenase alpha subunit, domain 2	0.6051
+cagedL7	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.655875
+cagedL7	2	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.6423
+cagedL7	3	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.61205
+cagedL8	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.64805
+cagedL8	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.61275
+cagedL8	3	2VDF	2vdfA00	2.40.128	Lipocalin	2.40.128.100	OPCA outer membrane adhesin/invasin	0.61085
+cagedL9	1	4FQE	4fqeA00	2.40.160	Porin	2.40.160.40	monomeric porin ompg	0.669
+cagedL9	2	3KVN	3kvnA02	2.40.128	Lipocalin	2.40.128.130	Autotransporter beta-domain	0.604275
+cagedL9	3	2OVS	2ovsA00	2.40.128	Lipocalin	2.40.128.380	T3SS negative regulator GrlR	0.59995

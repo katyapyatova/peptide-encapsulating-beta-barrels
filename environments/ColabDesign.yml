@@ -307,4 +307,3 @@ dependencies:
       - toolz==0.12.1
       - umap-learn==0.5.12
       - utils==1.0.2
-prefix: /work/lpdi/users/pyatova/miniconda3/envs/ColabDesign_kuma

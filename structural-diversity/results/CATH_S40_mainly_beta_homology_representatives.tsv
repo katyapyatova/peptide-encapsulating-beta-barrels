@@ -1,0 +1,1073 @@
+domain_id	class	architecture	topology	homology	S35	S60	S95	S100	S100_count	length	resolution	architecture_code	topology_code	homology_code	architecture_name	topology_name	homology_name	superfamily_population
+1ck7A02	2	10	10	10	2	4	2	1	1	53	2.8	2.10	2.10.10	2.10.10.10	Ribbon	Seminal Fluid Protein  PDC-109 (Domain B)	Fibronectin, type II, collagen-binding	1
+1jv1B02	2	10	10	100	1	1	1	1	1	63	1.9	2.10	2.10.10	2.10.10.100	Ribbon	Seminal Fluid Protein  PDC-109 (Domain B)		1
+1goiB03	2	10	10	20	1	1	1	1	1	51	1.45	2.10	2.10.10	2.10.10.20	Ribbon	Seminal Fluid Protein  PDC-109 (Domain B)	Carbohydrate-binding module superfamily 5/12	1
+1yu0A01	2	10	10	30	1	1	1	1	1	51	1.56	2.10	2.10.10	2.10.10.30	Ribbon	Seminal Fluid Protein  PDC-109 (Domain B)		1
+1yueA02	2	10	10	40	1	1	1	1	1	61	2.9	2.10	2.10.10	2.10.10.40	Ribbon	Seminal Fluid Protein  PDC-109 (Domain B)		1
+3fkeA02	2	10	10	70	1	1	1	1	1	52	1.4	2.10	2.10.10	2.10.10.70	Ribbon	Seminal Fluid Protein  PDC-109 (Domain B)	Filoviridae VP35, C-terminal inhibitory domain, beta-sheet subdomain	1
+4oj5A02	2	10	10	80	1	1	1	1	1	71	1.8	2.10	2.10.10	2.10.10.80	Ribbon	Seminal Fluid Protein  PDC-109 (Domain B)		1
+3wx7A02	2	10	10	90	1	1	1	1	1	95	1.35	2.10	2.10.10	2.10.10.90	Ribbon	Seminal Fluid Protein  PDC-109 (Domain B)		1
+3k2zA02	2	10	109	10	1	1	1	1	1	119	1.37	2.10	2.10.109	2.10.109.10	Ribbon	Umud Fragment, subunit A	Umud Fragment, subunit A	8
+4hi8B00	2	10	110	10	1	1	1	1	1	72	1.2	2.10	2.10.110	2.10.110.10	Ribbon	Cysteine Rich Protein	Cysteine Rich Protein	7
+4uf0A03	2	10	110	20	1	1	2	1	1	65	1.78	2.10	2.10.110	2.10.110.20	Ribbon	Cysteine Rich Protein		1
+3nisA01	2	10	110	30	1	1	1	1	1	72	1.68	2.10	2.10.110	2.10.110.30	Ribbon	Cysteine Rich Protein		1
+5i8gA03	2	10	110	40	1	1	1	1	1	61	1.41	2.10	2.10.110	2.10.110.40	Ribbon	Cysteine Rich Protein	CREB-binding protein/p300 RING domain	1
+4ep8B00	2	10	150	10	2	2	1	1	1	101	1.55	2.10	2.10.150	2.10.150.10	Ribbon	Urease, subunit B	Urease, beta subunit	2
+2fyuI00	2	10	210	10	3	1	1	1	1	57	2.26	2.10	2.10.210	2.10.210.10	Ribbon	Cytochrome Bc1 Complex; Chain I	Cytochrome Bc1 Complex; Chain I	1
+1bx7A00	2	10	22	10	1	1	1	1	1	51	1.2	2.10	2.10.22	2.10.22.10	Ribbon	Antistasin; domain 1	Antistasin; domain 1	2
+4bsoA00	2	10	220	10	1	1	1	1	1	97	2.2	2.10	2.10.220	2.10.220.10	Ribbon	Hormone Receptor, Insulin-like Growth Factor Receptor 1; Chain A domain 2	Hormone Receptor, Insulin-like Growth Factor Receptor 1; Chain A, domain 2	7
+1nltA02	2	10	230	10	1	1	1	1	1	66	2.7	2.10	2.10.230	2.10.230.10	Ribbon	Chaperone, DNAj Protein; Chain A	Heat shock protein DnaJ, cysteine-rich domain	1
+1ijqA02	2	10	25	10	10	1	1	1	1	54	1.5	2.10	2.10.25	2.10.25.10	Ribbon	Laminin	Laminin	14
+1v1hB00	2	10	25	20	6	1	1	1	1	101	1.9	2.10	2.10.25	2.10.25.20	Ribbon	Laminin	reovirus attachment protein sigma1; domain 1	1
+2hoxA01	2	10	25	30	1	1	1	1	1	100	1.4	2.10	2.10.25	2.10.25.30	Ribbon	Laminin	EGF-like, alliinase	1
+1ub4C00	2	10	260	10	5	1	1	1	1	75	1.7	2.10	2.10.260	2.10.260.10	Ribbon	Pemi-like Protein 1; Chain: D		2
+3klkA01	2	10	270	10	5	1	1	1	1	161	1.65	2.10	2.10.270	2.10.270.10	Ribbon	left handed beta-beta-3-solenoid	Cholin Binding	8
+2v05A01	2	10	270	20	1	1	1	1	1	128	1.67	2.10	2.10.270	2.10.270.20	Ribbon	left handed beta-beta-3-solenoid		2
+1uunA02	2	10	300	10	1	1	1	1	1	52	2.5	2.10	2.10.300	2.10.300.10	Ribbon	Porin MspA ribbon fold	Porin MspA ribbon domain	1
+1extA01	2	10	50	10	13	1	1	1	1	85	1.85	2.10	2.10.50	2.10.50.10	Ribbon	Tumor Necrosis Factor Receptor, subunit A; domain 2	Tumor Necrosis Factor Receptor, subunit A, domain 2	16
+2e4uA03	2	10	50	30	1	1	1	1	1	65	2.35	2.10	2.10.50	2.10.50.30	Ribbon	Tumor Necrosis Factor Receptor, subunit A; domain 2	GPCR, family 3, nine cysteines domain	1
+1lmlA03	2	10	55	10	1	1	1	1	1	63	1.86	2.10	2.10.55	2.10.55.10	Ribbon	Leishmanolysin; domain 3	Leishmanolysin domain 3	1
+1f94A00	2	10	60	10	3	1	1	1	1	63	0.97	2.10	2.10.60	2.10.60.10	Ribbon	CD59	CD59	18
+2qn5B01	2	10	69	10	5	1	1	1	1	54	3.0	2.10	2.10.69	2.10.69.10	Ribbon	Cysteine Protease (Bromelain) Inhibitor, subunit H	Cysteine Protease (Bromelain) Inhibitor, subunit H	1
+4k12A00	2	10	70	10	1	1	1	1	1	64	1.08	2.10	2.10.70	2.10.70.10	Ribbon	Complement Module; domain 1	Complement Module, domain 1	36
+1rlhA01	2	10	70	30	1	1	1	1	1	50	1.8	2.10	2.10.70	2.10.70.30	Ribbon	Complement Module; domain 1	Ta1353-like	1
+3vwoA02	2	10	70	40	1	1	1	1	1	51	1.8	2.10	2.10.70	2.10.70.40	Ribbon	Complement Module; domain 1	peptidoglycan hydrolase	1
+2i2lA01	2	10	70	50	1	1	1	1	1	51	2.8	2.10	2.10.70	2.10.70.50	Ribbon	Complement Module; domain 1		1
+4bwcA01	2	10	70	60	2	1	1	1	1	53	1.89	2.10	2.10.70	2.10.70.60	Ribbon	Complement Module; domain 1	Phospholipase B-like, domain 1	2
+2y8tA03	2	10	70	70	3	1	1	1	1	55	1.95	2.10	2.10.70	2.10.70.70	Ribbon	Complement Module; domain 1		1
+3f6kA02	2	10	70	80	1	1	1	1	1	57	2.0	2.10	2.10.70	2.10.70.80	Ribbon	Complement Module; domain 1	Sortilin Vps10-D, 10CC-a domain	1
+4fqjA01	2	10	77	10	8	1	1	1	1	53	2.5	2.10	2.10.77	2.10.77.10	Ribbon	Hemagglutinin; Chain A, domain 2	Hemagglutinin Chain A, Domain 2	6
+3bt4A00	2	10	80	20	1	1	1	1	1	85	2.1	2.10	2.10.80	2.10.80.20	Ribbon	Lipase, subunit A		1
+2askA00	2	10	90	10	2	1	1	1	1	101	1.55	2.10	2.10.90	2.10.90.10	Ribbon	Cystine Knot Cytokines, subunit B	Cystine-knot cytokines	23
+1w99A03	2	100	10	10	1	1	1	1	1	180	1.75	2.100	2.100.10	2.100.10.10	Aligned Prism	Vitelline Membrane Outer Layer Protein I, subunit A	Pesticidal crystal protein, central domain	7
+1vmoA00	2	100	10	20	1	1	1	1	1	163	2.2	2.100	2.100.10	2.100.10.20	Aligned Prism	Vitelline Membrane Outer Layer Protein I, subunit A	Vitelline membrane outer layer protein I (VOMI)	1
+3lkyA00	2	100	10	30	1	1	1	3	1	123	1.11	2.100	2.100.10	2.100.10.30	Aligned Prism	Vitelline Membrane Outer Layer Protein I, subunit A	Jacalin-like lectin domain	12
+4d8mA03	2	100	10	40	1	1	1	1	1	199	2.3	2.100	2.100.10	2.100.10.40	Aligned Prism	Vitelline Membrane Outer Layer Protein I, subunit A		1
+3towA00	2	100	10	50	1	1	1	1	1	152	1.34	2.100	2.100.10	2.100.10.50	Aligned Prism	Vitelline Membrane Outer Layer Protein I, subunit A		2
+1jm1A00	2	102	10	10	23	1	1	1	1	202	1.11	2.102	2.102.10	2.102.10.10	3-layer Sandwich	Rieske Iron-sulfur Protein	Rieske [2Fe-2S] iron-sulphur domain	18
+1tg7A02	2	102	20	10	1	2	2	1	1	181	1.9	2.102	2.102.20	2.102.20.10	3-layer Sandwich	beta-galactosidase, domain 2	Beta-galactosidase, domain 2	1
+3dclA01	2	102	30	10	1	1	1	1	1	147	2.25	2.102	2.102.30	2.102.30.10	3-layer Sandwich	tm1086 (SG structure) fold	tm1086 (SG structure) domain	1
+1n7vA01	2	105	10	10	1	1	1	1	1	177	2.2	2.105	2.105.10	2.105.10.10	3 Propeller	Pseudo beta propeller	Pseudo beta propeller	1
+3c7xA00	2	110	10	10	2	1	1	1	1	196	1.7	2.110	2.110.10	2.110.10.10	4 Propeller	Hemopexin	Hemopexin-like domain	7
+1tl2A00	2	115	10	10	1	2	1	1	1	235	2.0	2.115	2.115.10	2.115.10.10	5 Propeller	Tachylectin-2; Chain A	Tachylectin 2	1
+4qqsB00	2	115	10	20	3	1	1	1	1	313	1.1	2.115	2.115.10	2.115.10.20	5 Propeller	Tachylectin-2; Chain A	Glycosyl hydrolase domain; family 43	49
+8axiA01	2	120	10	10	7	1	1	1	1	361	1.25	2.120	2.120.10	2.120.10.10	6 Propeller	Neuraminidase		26
+1s1dA00	2	120	10	100	1	1	1	1	1	317	1.6	2.120	2.120.10	2.120.10.100	6 Propeller	Neuraminidase	Apyrase	1
+1pjxA00	2	120	10	30	1	1	1	1	1	314	0.85	2.120	2.120.10	2.120.10.30	6 Propeller	Neuraminidase	TolB, C-terminal domain	32
+1k32A01	2	120	10	60	1	1	1	1	1	272	2.0	2.120	2.120.10	2.120.10.60	6 Propeller	Neuraminidase	Tricorn protease N-terminal domain	1
+7c38B01	2	120	10	70	2	1	1	1	1	316	1.2	2.120	2.120.10	2.120.10.70	6 Propeller	Neuraminidase	Fucose-specific lectin	5
+1x2jA00	2	120	10	80	1	2	2	1	1	290	1.6	2.120	2.120.10	2.120.10.80	6 Propeller	Neuraminidase	Kelch-type beta propeller	8
+3no0A00	2	120	10	90	2	1	1	1	1	276	1.3	2.120	2.120.10	2.120.10.90	6 Propeller	Neuraminidase	DNA gyrase/topoisomerase IV, subunit A, C-terminal	5
+6p2lA01	2	130	10	10	4	1	1	1	1	309	1.08	2.130	2.130.10	2.130.10.10	7 Propeller	Methylamine Dehydrogenase; Chain H	YVTN repeat-like/Quinoprotein amine dehydrogenase	122
+2bklA02	2	130	10	120	2	1	1	1	1	338	1.5	2.130	2.130.10	2.130.10.120	7 Propeller	Methylamine Dehydrogenase; Chain H	Prolyl oligopeptidase, N-terminal domain	6
+4nehA01	2	130	10	130	2	2	1	1	1	390	2.75	2.130	2.130.10	2.130.10.130	7 Propeller	Methylamine Dehydrogenase; Chain H	Integrin alpha, N-terminal	3
+3o4hA01	2	130	10	150	1	1	1	1	1	300	1.82	2.130	2.130.10	2.130.10.150	7 Propeller	Methylamine Dehydrogenase; Chain H	Peptidase/esterase 'gauge' domain	1
+4jhnD00	2	130	10	30	2	1	1	1	1	360	1.7	2.130	2.130.10	2.130.10.30	7 Propeller	Methylamine Dehydrogenase; Chain H	Regulator of chromosome condensation 1/beta-lactamase-inhibitor protein II	8
+1gofA02	2	130	10	80	1	1	1	2	1	388	1.7	2.130	2.130.10	2.130.10.80	7 Propeller	Methylamine Dehydrogenase; Chain H	Galactose oxidase/kelch, beta-propeller	1
+1kb0A01	2	140	10	10	2	1	1	1	1	574	1.44	2.140	2.140.10	2.140.10.10	8 Propeller	Methanol Dehydrogenase; Chain A	Quinoprotein alcohol dehydrogenase-like superfamily	4
+1e2rA02	2	140	10	20	1	1	1	3	1	432	1.59	2.140	2.140.10	2.140.10.20	8 Propeller	Methanol Dehydrogenase; Chain A	C-terminal (heme d1) domain of cytochrome cd1-nitrite reductase	1
+1orvA01	2	140	10	30	1	1	2	1	1	470	1.8	2.140	2.140.10	2.140.10.30	8 Propeller	Methanol Dehydrogenase; Chain A	Dipeptidylpeptidase IV, N-terminal domain	5
+3laaA00	2	150	10	10	2	1	2	1	1	169	1.35	2.150	2.150.10	2.150.10.10	2 Solenoid	Alkaline Protease, subunit P, domain 1	Serralysin-like metalloprotease, C-terminal	9
+4dt5A00	2	150	10	20	1	1	1	1	1	143	1.15	2.150	2.150.10	2.150.10.20	2 Solenoid	Alkaline Protease, subunit P, domain 1		1
+4ea9A02	2	160	10	10	11	1	1	1	1	110	0.9	2.160	2.160.10	2.160.10.10	3 Solenoid	UDP N-Acetylglucosamine Acyltransferase; domain 1	Hexapeptide repeat proteins	42
+3sucA02	2	160	10	20	2	1	1	1	1	134	2.15	2.160	2.160.10	2.160.10.20	3 Solenoid	UDP N-Acetylglucosamine Acyltransferase; domain 1	Insect antifreeze protein	1
+3oh3A02	2	160	10	30	1	1	1	1	1	138	2.03	2.160	2.160.10	2.160.10.30	3 Solenoid	UDP N-Acetylglucosamine Acyltransferase; domain 1		1
+1k5cA00	2	160	20	10	3	1	1	1	1	333	0.96	2.160	2.160.20	2.160.20.10	3 Solenoid	Pectate Lyase C-like	Single-stranded right-handed beta-helix, Pectin lyase-like	55
+3n6zA01	2	160	20	110	1	1	1	1	1	263	1.3	2.160	2.160.20	2.160.20.110	3 Solenoid	Pectate Lyase C-like		1
+3petA00	2	160	20	120	3	1	1	1	1	216	2.07	2.160	2.160.20	2.160.20.120	3 Solenoid	Pectate Lyase C-like		4
+4oj5C04	2	160	20	130	1	1	1	1	1	185	1.8	2.160	2.160.20	2.160.20.130	3 Solenoid	Pectate Lyase C-like		1
+3p4gD00	2	160	20	160	1	1	1	1	1	312	1.7	2.160	2.160.20	2.160.20.160	3 Solenoid	Pectate Lyase C-like		1
+4nzrM02	2	160	20	180	1	1	1	1	1	184	1.65	2.160	2.160.20	2.160.20.180	3 Solenoid	Pectate Lyase C-like		1
+3riqA00	2	160	20	20	1	2	1	1	1	541	1.5	2.160	2.160.20	2.160.20.20	3 Solenoid	Pectate Lyase C-like		5
+1ezgA00	2	160	20	50	1	1	1	1	1	82	1.4	2.160	2.160.20	2.160.20.50	3 Solenoid	Pectate Lyase C-like	Insect antifreeze protein	1
+1ea0A04	2	160	20	60	1	2	1	1	1	269	3.0	2.160	2.160.20	2.160.20.60	3 Solenoid	Pectate Lyase C-like	Glutamate synthase, alpha subunit, C-terminal domain	1
+3bh7B01	2	160	20	70	3	1	1	1	1	193	1.9	2.160	2.160.20	2.160.20.70	3 Solenoid	Pectate Lyase C-like		6
+2j8kA01	2	160	20	80	1	1	1	1	1	173	1.5	2.160	2.160.20	2.160.20.80	3 Solenoid	Pectate Lyase C-like	E3 ubiquitin-protein ligase SopA	10
+1a31A02	2	170	11	10	1	3	1	1	1	111	2.1	2.170	2.170.11	2.170.11.10	Beta Complex	DNA Topoisomerase I; domain 2	DNA Topoisomerase I, domain 2	1
+2pa8D02	2	170	120	12	1	1	1	1	1	119	1.76	2.170	2.170.120	2.170.120.12	Beta Complex	RNA Polymerase Alpha Subunit; Chain A, domain 2	DNA-directed RNA polymerase, insert domain	5
+6spbV02	2	170	120	20	2	1	1	1	1	94	2.82	2.170	2.170.120	2.170.120.20	Beta Complex	RNA Polymerase Alpha Subunit; Chain A, domain 2	Ribosomal protein L25, C-terminal domain	2
+5hqhA00	2	170	120	30	1	1	1	1	1	96	1.32	2.170	2.170.120	2.170.120.30	Beta Complex	RNA Polymerase Alpha Subunit; Chain A, domain 2		1
+5fokB01	2	170	130	10	3	1	1	1	1	123	1.9	2.170	2.170.130	2.170.130.10	Beta Complex	Ferric Hydroxamate Uptake Protein; Chain A, domain 1	TonB-dependent receptor, plug domain	10
+3u7zA00	2	170	130	30	2	1	1	1	1	97	1.3	2.170	2.170.130	2.170.130.30	Beta Complex	Ferric Hydroxamate Uptake Protein; Chain A, domain 1		4
+1lktA00	2	170	14	10	1	1	1	2	1	104	2.6	2.170	2.170.14	2.170.14.10	Beta Complex	Tailspike Protein; Chain	Phage P22 tailspike-like, N-terminal domain	1
+2d42A01	2	170	15	10	1	1	1	1	1	184	2.07	2.170	2.170.15	2.170.15.10	Beta Complex	Proaerolysin; Chain A, domain 3	Proaerolysin, chain A, domain 3	4
+2zoeA00	2	170	15	20	2	1	2	1	1	167	2.6	2.170	2.170.15	2.170.15.20	Beta Complex	Proaerolysin; Chain A, domain 3		3
+1txjA00	2	170	150	10	2	1	1	1	1	157	2.0	2.170	2.170.150	2.170.150.10	Beta Complex	Metal Binding Protein, Guanine Nucleotide Exchange Factor; Chain A	Metal Binding Protein, Guanine Nucleotide Exchange Factor; Chain A	1
+5amhA00	2	170	150	20	1	1	1	1	1	106	1.2	2.170	2.170.150	2.170.150.20	Beta Complex	Metal Binding Protein, Guanine Nucleotide Exchange Factor; Chain A	Peptide methionine sulfoxide reductase.	3
+3lrrA00	2	170	150	30	1	2	1	1	1	121	2.15	2.170	2.170.150	2.170.150.30	Beta Complex	Metal Binding Protein, Guanine Nucleotide Exchange Factor; Chain A	RIG-I-like receptor, C-terminal regulatory domain	1
+3djmA00	2	170	150	40	1	1	1	2	1	110	2.51	2.170	2.170.150	2.170.150.40	Beta Complex	Metal Binding Protein, Guanine Nucleotide Exchange Factor; Chain A	Domain of unknown function (DUF427)	1
+3facA00	2	170	150	70	1	1	1	1	1	109	2.5	2.170	2.170.150	2.170.150.70	Beta Complex	Metal Binding Protein, Guanine Nucleotide Exchange Factor; Chain A		1
+1ut7B01	2	170	150	80	1	1	1	1	1	125	1.9	2.170	2.170.150	2.170.150.80	Beta Complex	Metal Binding Protein, Guanine Nucleotide Exchange Factor; Chain A	NAC domain	1
+4lx3A00	2	170	16	10	14	1	1	1	1	98	1.5	2.170	2.170.16	2.170.16.10	Beta Complex	Endonuclease - Pi-scei; Chain A, domain 1	Hedgehog/Intein (Hint) domain	14
+1g9gA02	2	170	160	10	1	4	2	1	1	136	1.9	2.170	2.170.160	2.170.160.10	Beta Complex	Endo-1,4-beta-glucanase f; domain 2	Endo-1,4-beta-glucanase f.  Domain 2	1
+1d8cA02	2	170	170	11	1	2	1	1	1	127	2.0	2.170	2.170.170	2.170.170.11	Beta Complex	Malate synthase G - maily-beta sub-domain	Malate synthase G - maily-beta sub-domain	1
+1fjrA02	2	170	180	11	1	1	1	1	1	125	2.3	2.170	2.170.180	2.170.180.11	Beta Complex	Methuselah ectodomain, domain 2	Methuselah ectodomain, domain 2	1
+6etdA03	2	170	190	11	1	1	2	4	1	93	1.72	2.170	2.170.190	2.170.190.11	Beta Complex	Molybdopterin biosynthesis moeA protein; domain 3	Molybdopterin biosynthesis moea protein, domain 3.	4
+1qqhA00	2	170	200	10	3	1	1	1	1	144	2.1	2.170	2.170.200	2.170.200.10	Beta Complex	Regulatory Protein E2; Chain: A; Domain 2	Papillomavirus E2 early protein domain	2
+2qm4A01	2	170	210	10	2	1	1	4	1	139	2.3	2.170	2.170.210	2.170.210.10	Beta Complex	Dna Repair Protein Xrcc4; Chain: A, domain 1	DNA double-strand break repair and VJ recombination XRCC4, N-terminal	2
+4g79A00	2	170	210	20	2	1	1	1	1	134	1.8	2.170	2.170.210	2.170.210.20	Beta Complex	Dna Repair Protein Xrcc4; Chain: A, domain 1	Spindle assembly abnormal protein 6, N-terminal domain	3
+2d54A02	2	170	220	10	1	1	1	3	1	111	2.0	2.170	2.170.220	2.170.220.10	Beta Complex	Methionyl-trna Synthetase; domain 2		4
+1b12A02	2	170	230	10	1	1	1	1	1	74	1.95	2.170	2.170.230	2.170.230.10	Beta Complex	Signal Peptidase I; Chain: A, domain 2		1
+1li1C00	2	170	240	10	1	1	1	2	1	224	1.9	2.170	2.170.240	2.170.240.10	Beta Complex	Noncollagenous (NC1) domain of collagen IV	Collagen IV, non-collagenous	1
+4ngdA02	2	170	260	10	2	1	1	1	1	114	1.96	2.170	2.170.260	2.170.260.10	Beta Complex	paz domain	paz domain	3
+3pieC05	2	170	260	40	1	1	1	1	1	167	2.9	2.170	2.170.260	2.170.260.40	Beta Complex	paz domain		1
+3dlbB03	2	170	260	50	1	1	1	1	1	87	2.7	2.170	2.170.260	2.170.260.50	Beta Complex	paz domain		1
+2f69A02	2	170	270	10	3	1	1	1	1	143	1.3	2.170	2.170.270	2.170.270.10	Beta Complex	Beta-clip-like	SET domain	27
+1io1A02	2	170	280	10	1	1	1	1	1	131	2.0	2.170	2.170.280	2.170.280.10	Beta Complex	f41 fragment of flagellin, middle domain	f41 fragment of flagellin, middle domain	1
+1n7zA02	2	170	290	10	1	1	1	1	1	156	2.0	2.170	2.170.290	2.170.290.10	Beta Complex	baseplate structural protein gp8, domain 2	baseplate structural protein gp8, domain 2	1
+1c8dA00	2	170	30	10	2	2	1	3	1	548	3.0	2.170	2.170.30	2.170.30.10	Beta Complex	Empty Capsid Viral Protein 2	Parvovirus coat protein VP1/VP2	1
+2gy5A03	2	170	300	10	1	1	1	1	1	135	2.9	2.170	2.170.300	2.170.300.10	Beta Complex	Tie2 ligand-binding domain fold	Tie2 ligand-binding domain superfamily	1
+1g9mG00	2	170	40	20	4	1	1	8	1	305	2.2	2.170	2.170.40	2.170.40.20	Beta Complex	HIV Envelope Protein Gp120; Chain G	Human immunodeficiency virus 1, Gp160, envelope glycoprotein	1
+1khbA02	2	170	8	10	1	1	3	1	1	102	1.85	2.170	2.170.8	2.170.8.10	Beta Complex	Phosphoenolpyruvate Carboxykinase; domain 2	Phosphoenolpyruvate Carboxykinase, domain 2	2
+7rxpA01	2	20	100	10	1	1	1	1	1	59	1.76	2.20	2.20.100	2.20.100.10	Single Sheet	TSP-1 type 1 repeat	Thrombospondin type-1 (TSP1) repeat	4
+1mufA01	2	20	110	10	2	1	1	1	1	109	2.26	2.20	2.20.110	2.20.110.10	Single Sheet	Histone H3 K4-specific methyltransferase SET7/9 N-terminal domain	Histone H3 K4-specific methyltransferase SET7/9 N-terminal domain	1
+2j8gA03	2	20	120	10	1	1	1	1	1	58	1.69	2.20	2.20.120	2.20.120.10	Single Sheet	Multimodular pneumococcal cell wall endolysin, domain 3	Multimodular pneumococcal cell wall endolysin, domain 3	1
+3bxoA02	2	20	130	10	1	2	1	1	1	59	2.0	2.20	2.20.130	2.20.130.10	Single Sheet	S-adenosyl-L-methionine-dependent methyltransferases	CAC2371-like domains	1
+3hrzB01	2	20	130	20	1	1	1	1	1	76	2.2	2.20	2.20.130	2.20.130.20	Single Sheet	S-adenosyl-L-methionine-dependent methyltransferases		2
+2ra8A01	2	20	140	10	1	1	1	1	1	74	1.95	2.20	2.20.140	2.20.140.10	Single Sheet	q64v53_bacfr protein fold	WGR domain	1
+2hzmA02	2	20	140	20	1	1	1	1	1	85	2.4	2.20	2.20.140	2.20.140.20	Single Sheet	q64v53_bacfr protein fold		1
+1ya5T01	2	20	160	10	1	1	1	1	1	84	2.45	2.20	2.20.160	2.20.160.10	Single Sheet	titin filament fold	titin domain like	1
+2hjeA02	2	20	20	100	1	1	1	1	1	54	1.7	2.20	2.20.20	2.20.20.100	Single Sheet	Anthopleurin-A	LuxQ periplasmic domain, C-terminal subdomain	2
+2qsfA02	2	20	20	110	1	1	1	1	1	58	2.35	2.20	2.20.20	2.20.20.110	Single Sheet	Anthopleurin-A	Rad4, beta-hairpin domain BHD1	1
+3c9aA02	2	20	20	150	1	1	1	1	1	61	1.6	2.20	2.20.20	2.20.20.150	Single Sheet	Anthopleurin-A		1
+3c9aA01	2	20	20	160	2	1	1	1	1	76	1.6	2.20	2.20.20	2.20.20.160	Single Sheet	Anthopleurin-A		2
+5azpA02	2	20	200	10	1	1	1	1	1	81	1.69	2.20	2.20.200	2.20.200.10	Single Sheet	Outer membrane efflux proteins (OEP)	Outer membrane efflux proteins (OEP)	3
+5kycB02	2	20	210	10	1	1	1	1	1	53	1.43	2.20	2.20.210	2.20.210.10	Single Sheet	ubp-family deubiquitinating enzyme fold	ubp-family deubiquitinating enzyme superfamily	1
+4l3nA02	2	20	210	30	1	1	1	2	1	67	2.13	2.20	2.20.210	2.20.210.30	Single Sheet	ubp-family deubiquitinating enzyme fold		2
+6fmeA03	2	20	220	10	1	1	1	1	1	62	1.51	2.20	2.20.220	2.20.220.10	Single Sheet	Glycosyl hydrolase fold	alpha-Amylases	1
+3pqhA01	2	20	220	20	1	1	1	1	1	60	1.3	2.20	2.20.220	2.20.220.20	Single Sheet	Glycosyl hydrolase fold		2
+3tipA00	2	20	230	10	4	1	1	2	1	132	1.7	2.20	2.20.230	2.20.230.10	Single Sheet	Resuscitation-promoting factor rpfb fold	Resuscitation-promoting factor rpfb.	4
+3i07B01	2	20	25	10	2	1	1	1	1	51	1.5	2.20	2.20.25	2.20.25.10	Single Sheet	N-terminal domain of TfIIb		10
+1wznA02	2	20	25	110	2	1	1	1	1	56	1.9	2.20	2.20.25	2.20.25.110	Single Sheet	N-terminal domain of TfIIb	S-adenosyl-L-methionine-dependent methyltransferases	3
+1qf8A02	2	20	25	20	1	1	1	1	1	67	1.74	2.20	2.20.25	2.20.25.20	Single Sheet	N-terminal domain of TfIIb		1
+3fqmA01	2	20	25	210	1	1	1	1	1	61	1.9	2.20	2.20.25	2.20.25.210	Single Sheet	N-terminal domain of TfIIb	Hepatitis C NS5A, domain 1B	1
+3fqmA02	2	20	25	220	1	1	1	1	1	86	1.9	2.20	2.20.25	2.20.25.220	Single Sheet	N-terminal domain of TfIIb	Hepatitis C virus NS5A, 1B domain	1
+3if8A02	2	20	25	230	1	1	1	1	1	68	2.55	2.20	2.20.25	2.20.25.230	Single Sheet	N-terminal domain of TfIIb		1
+2hu9A01	2	20	25	270	1	1	1	1	1	61	1.78	2.20	2.20.25	2.20.25.270	Single Sheet	N-terminal domain of TfIIb		1
+1vq8100	2	20	25	30	3	1	1	1	1	56	2.2	2.20	2.20.25	2.20.25.30	Single Sheet	N-terminal domain of TfIIb		2
+2qkdA03	2	20	25	420	2	1	1	1	1	51	2.0	2.20	2.20.25	2.20.25.420	Single Sheet	N-terminal domain of TfIIb	ZPR1, zinc finger domain	1
+3f3fD01	2	20	25	500	1	1	1	1	1	51	2.9	2.20	2.20.25	2.20.25.500	Single Sheet	N-terminal domain of TfIIb		1
+3p5jB01	2	20	25	530	1	1	1	1	1	74	2.9	2.20	2.20.25	2.20.25.530	Single Sheet	N-terminal domain of TfIIb		1
+4ewcA01	2	20	25	560	1	1	1	1	1	52	2.7	2.20	2.20.25	2.20.25.560	Single Sheet	N-terminal domain of TfIIb		1
+4hgzA02	2	20	25	570	1	1	1	1	1	60	2.7	2.20	2.20.25	2.20.25.570	Single Sheet	N-terminal domain of TfIIb		1
+2riqA02	2	20	25	630	1	1	1	1	1	60	1.7	2.20	2.20.25	2.20.25.630	Single Sheet	N-terminal domain of TfIIb		1
+3kifD00	2	20	25	650	2	1	1	1	1	91	2.5	2.20	2.20.25	2.20.25.650	Single Sheet	N-terminal domain of TfIIb	Tachylectin-2-like	1
+1odhA01	2	20	25	670	1	1	1	1	1	71	2.85	2.20	2.20.25	2.20.25.670	Single Sheet	N-terminal domain of TfIIb	GCM domain, large subdomain	1
+1z01A02	2	20	25	680	1	2	1	1	1	61	1.8	2.20	2.20.25	2.20.25.680	Single Sheet	N-terminal domain of TfIIb		2
+5w3xD01	2	20	25	80	2	1	1	1	1	65	2.0	2.20	2.20.25	2.20.25.80	Single Sheet	N-terminal domain of TfIIb	WRKY domain	1
+2e7zA01	2	20	25	90	1	1	1	1	1	57	1.26	2.20	2.20.25	2.20.25.90	Single Sheet	N-terminal domain of TfIIb	ADC-like domains	5
+4me3A03	2	20	28	10	4	1	1	1	1	55	1.79	2.20	2.20.28	2.20.28.10	Single Sheet	Rubrerythrin, domain 2		2
+5dm6100	2	20	28	120	2	2	1	1	1	54	2.9	2.20	2.20.28	2.20.28.120	Single Sheet	Rubrerythrin, domain 2	Ribosomal protein L33	1
+3vpbE00	2	20	28	160	1	2	1	1	1	56	1.8	2.20	2.20.28	2.20.28.160	Single Sheet	Rubrerythrin, domain 2		1
+2psmC01	2	20	28	230	1	1	2	1	1	52	2.19	2.20	2.20.28	2.20.28.230	Single Sheet	Rubrerythrin, domain 2		2
+3zgzD04	2	20	28	290	2	1	1	1	1	62	2.4	2.20	2.20.28	2.20.28.290	Single Sheet	Rubrerythrin, domain 2		1
+2apoB00	2	20	28	40	1	1	1	1	1	52	1.95	2.20	2.20.28	2.20.28.40	Single Sheet	Rubrerythrin, domain 2	H/ACA ribonucleoprotein complex, subunit Nop10	1
+1ryqA00	2	20	28	90	1	1	1	1	1	64	1.38	2.20	2.20.28	2.20.28.90	Single Sheet	Rubrerythrin, domain 2		1
+1lshA03	2	20	50	20	1	1	1	1	1	98	1.9	2.20	2.20.50	2.20.50.20	Single Sheet	Outer Surface Protein A; domain 2	Lipovitellin. Chain A, domain 3	1
+1yw5A01	2	20	70	10	13	1	1	1	1	63	1.6	2.20	2.20.70	2.20.70.10	Single Sheet	Ubiquitin Ligase Nedd4; Chain: W;		2
+3mcbB00	2	20	70	30	2	1	1	1	1	58	1.9	2.20	2.20.70	2.20.70.30	Single Sheet	Ubiquitin Ligase Nedd4; Chain: W;	Nascent polypeptide-associated complex domain	2
+1lshA04	2	20	80	10	1	1	1	1	1	251	1.9	2.20	2.20.80	2.20.80.10	Single Sheet	Lipovitellin-phosvitin complex, chain A, domain 4	Lipovitellin-phosvitin complex, chain A, domain 4	1
+1lshB00	2	20	90	10	1	1	1	1	1	174	1.9	2.20	2.20.90	2.20.90.10	Single Sheet	Lipovitellin-phosvitin complex; beta-sheet shell regions	Vitellinogen, beta-sheet shell domain	1
+2d5mA00	2	30	110	10	14	1	1	1	1	183	1.05	2.30	2.30.110	2.30.110.10	Roll	Pnp Oxidase; Chain A	Electron Transport, Fmn-binding Protein; Chain A	77
+4w64B00	2	30	110	20	2	1	1	1	1	160	1.55	2.30	2.30.110	2.30.110.20	Roll	Pnp Oxidase; Chain A	Hcp1-like	5
+2gujA01	2	30	110	40	1	1	1	1	1	127	3.0	2.30	2.30.110	2.30.110.40	Roll	Pnp Oxidase; Chain A	Phage tail tube protein	1
+4uhvA01	2	30	110	50	1	1	1	1	1	192	2.0	2.30	2.30.110	2.30.110.50	Roll	Pnp Oxidase; Chain A		2
+6nvxB02	2	30	120	10	2	1	1	1	1	77	1.36	2.30	2.30.120	2.30.120.10	Roll	Penicillin G acylase, beta-roll domain	Aminohydrolase, N-terminal nucleophile (Ntn) domain, beta-sheet knob region	6
+4dmgA01	2	30	130	10	6	1	1	1	1	72	1.7	2.30	2.30.130	2.30.130.10	Roll	Archaeosine Trna-guanine Transglycosylase; Chain: A, domain 4	PUA domain	19
+3fprA00	2	30	130	100	1	1	1	1	1	85	1.63	2.30	2.30.130	2.30.130.100	Roll	Archaeosine Trna-guanine Transglycosylase; Chain: A, domain 4		1
+3lazA01	2	30	130	110	1	1	1	1	1	78	1.92	2.30	2.30.130	2.30.130.110	Roll	Archaeosine Trna-guanine Transglycosylase; Chain: A, domain 4		2
+6a95B00	2	30	130	120	1	1	1	1	1	57	2.6	2.30	2.30.130	2.30.130.120	Roll	Archaeosine Trna-guanine Transglycosylase; Chain: A, domain 4		1
+3iuwA00	2	30	130	30	3	1	1	2	1	77	1.58	2.30	2.30.130	2.30.130.30	Roll	Archaeosine Trna-guanine Transglycosylase; Chain: A, domain 4	Hypothetical protein.	2
+6vbkA01	2	30	130	40	3	1	1	1	1	111	2.0	2.30	2.30.130	2.30.130.40	Roll	Archaeosine Trna-guanine Transglycosylase; Chain: A, domain 4	LON domain-like	5
+1uoyA01	2	30	130	50	1	1	1	1	1	57	1.5	2.30	2.30.130	2.30.130.50	Roll	Archaeosine Trna-guanine Transglycosylase; Chain: A, domain 4		1
+3m6wA03	2	30	130	60	1	1	1	1	1	67	1.3	2.30	2.30.130	2.30.130.60	Roll	Archaeosine Trna-guanine Transglycosylase; Chain: A, domain 4		2
+1inlC02	2	30	140	10	4	1	1	1	1	64	1.5	2.30	2.30.140	2.30.140.10	Roll	Spermidine Synthase; Chain: A, domain 2	Spermidine synthase, tetramerisation domain	9
+5tw4A02	2	30	140	20	1	1	1	1	1	69	1.57	2.30	2.30.140	2.30.140.20	Roll	Spermidine Synthase; Chain: A, domain 2	Penicillin-binding protein 4, C-terminal domain	1
+3mfdA02	2	30	140	30	1	1	1	1	1	85	1.75	2.30	2.30.140	2.30.140.30	Roll	Spermidine Synthase; Chain: A, domain 2		1
+3zfnA02	2	30	140	40	1	1	2	1	1	57	1.5	2.30	2.30.140	2.30.140.40	Roll	Spermidine Synthase; Chain: A, domain 2	Pestivirus Npro endopeptidase C53, interaction domain	1
+4f98A00	2	30	140	50	1	1	1	1	1	61	1.26	2.30	2.30.140	2.30.140.50	Roll	Spermidine Synthase; Chain: A, domain 2	Protein of unknown function DUF2790	1
+2a6hC04	2	30	150	10	1	1	1	1	1	65	2.4	2.30	2.30.150	2.30.150.10	Roll	Rna Polymerase Beta Subunit; Chain: C, domain 4	DNA-directed RNA polymerase, beta subunit, external 1 domain	1
+1fjrA01	2	30	160	11	1	1	1	1	1	63	2.3	2.30	2.30.160	2.30.160.11	Roll	Methuselah Ectodomain; Chain: A, domain 1		1
+1vq8U00	2	30	170	20	1	1	1	1	1	53	2.2	2.30	2.30.170	2.30.170.20	Roll	Ribosomal Protein L24e; Chain: T;	Ribosomal protein L24	1
+2qezA01	2	30	170	30	1	1	2	1	1	52	2.15	2.30	2.30.170	2.30.170.30	Roll	Ribosomal Protein L24e; Chain: T;	ethanolamine ammonia-lyase heavy chain domain like	1
+1nh2C00	2	30	18	10	2	1	1	1	1	50	1.9	2.30	2.30.18	2.30.18.10	Roll	TATA box binding Protein, subunit D; domain 2	Transcription factor IIA (TFIIA), beta-barrel domain	1
+7asgA01	2	30	180	10	1	1	1	1	1	133	2.0	2.30	2.30.180	2.30.180.10	Roll	FAS1 domain	FAS1 domain	4
+2v0cA03	2	30	210	10	1	1	1	1	1	57	1.85	2.30	2.30.210	2.30.210.10	Roll	Leucyl-tRNA synthetase, domain 3	Leucyl-tRNA synthetase, domain 3	1
+1dkgB02	2	30	22	10	1	1	1	1	1	57	2.8	2.30	2.30.22	2.30.22.10	Roll	Nucleotide Exchange Factor Grpe; Chain A, domain 2	Head domain of nucleotide exchange factor GrpE	1
+1io1A03	2	30	220	10	1	1	1	1	1	95	2.0	2.30	2.30.220	2.30.220.10	Roll	f41 fragment of flagellin, C-terminal domain	f41 fragment of flagellin, C-terminal domain	1
+1lshA01	2	30	230	10	1	1	1	1	1	263	1.9	2.30	2.30.230	2.30.230.10	Roll	Lipovitellin-phosvitin complex; beta-sheet shell regions	Lipovitellin; beta-sheet shell regions, chain A	2
+3rioA01	2	30	24	10	1	1	1	1	1	68	1.99	2.30	2.30.24	2.30.24.10	Roll	Transcription Regulation, Sacy; Chain A	CAT RNA-binding domain	1
+5jgfA02	2	30	250	10	1	1	1	1	1	145	1.83	2.30	2.30.250	2.30.250.10	Roll	Aminopeptidase i, Domain 2	Aminopeptidase i, Domain 2	5
+2im9A02	2	30	260	10	2	1	1	1	1	147	1.67	2.30	2.30.260	2.30.260.10	Roll	putative xylanase like fold	putative xylanase like domain	2
+1g3pA01	2	30	27	10	1	1	1	1	1	87	1.46	2.30	2.30.27	2.30.27.10	Roll	Phage FD Coat Protein, Membrane penetration domain	Phage FD Coat Protein,Membrane penetration domain	3
+2ra9A02	2	30	270	10	1	1	1	1	1	72	1.4	2.30	2.30.270	2.30.270.10	Roll	duf1285 protein fold	duf1285 protein	2
+2vhjA02	2	30	270	20	1	1	1	1	1	62	1.8	2.30	2.30.270	2.30.270.20	Roll	duf1285 protein fold		1
+2pb7A01	2	30	280	10	1	1	2	2	1	177	1.9	2.30	2.30.280	2.30.280.10	Roll	PUA domain-like	SRA-YDG	2
+4f0qD01	2	30	280	20	1	1	1	1	1	255	2.05	2.30	2.30.280	2.30.280.20	Roll	PUA domain-like		2
+4osnA00	2	30	29	100	1	1	1	1	1	110	1.76	2.30	2.30.29	2.30.29.100	Roll	PH-domain like		2
+3fssA01	2	30	29	120	1	1	1	1	1	133	1.43	2.30	2.30.29	2.30.29.120	Roll	PH-domain like		1
+4dixA02	2	30	29	140	1	1	1	1	1	125	1.7	2.30	2.30.29	2.30.29.140	Roll	PH-domain like		1
+4ifsA01	2	30	29	150	1	1	1	2	1	132	1.93	2.30	2.30.29	2.30.29.150	Roll	PH-domain like		3
+2z13A00	2	30	29	170	1	1	1	2	1	117	1.84	2.30	2.30.29	2.30.29.170	Roll	PH-domain like		1
+3u12A00	2	30	29	180	1	1	1	1	1	101	2.08	2.30	2.30.29	2.30.29.180	Roll	PH-domain like	Ubiquitin carboxyl-terminal hydrolase 26/29/37, pleckstrin homology-like domain	1
+4gouA02	2	30	29	200	1	1	1	1	1	156	2.3	2.30	2.30.29	2.30.29.200	Roll	PH-domain like		1
+4khbC00	2	30	29	210	1	1	1	1	1	106	2.4	2.30	2.30.29	2.30.29.210	Roll	PH-domain like	FACT complex subunit Spt16p/Cdc68p	1
+4khbD02	2	30	29	220	1	1	1	1	1	81	2.4	2.30	2.30.29	2.30.29.220	Roll	PH-domain like	Structure-specific recognition protein (SSRP1)	1
+4qxaB00	2	30	29	230	1	1	1	1	1	147	2.3	2.30	2.30.29	2.30.29.230	Roll	PH-domain like		1
+2zkmX01	2	30	29	240	1	1	1	1	1	206	1.62	2.30	2.30.29	2.30.29.240	Roll	PH-domain like		1
+3so6A00	2	30	29	30	27	1	1	1	1	137	1.37	2.30	2.30.29	2.30.29.30	Roll	PH-domain like	Pleckstrin-homology domain (PH domain)/Phosphotyrosine-binding domain (PTB)	97
+3dcxA00	2	30	29	50	1	1	2	5	1	114	2.0	2.30	2.30.29	2.30.29.50	Roll	PH-domain like	Bacterial Pleckstrin homology domain	2
+3a58A01	2	30	29	90	1	1	1	7	1	173	2.6	2.30	2.30.29	2.30.29.90	Roll	PH-domain like		1
+2aj7A00	2	30	290	10	1	2	1	2	1	155	1.67	2.30	2.30.290	2.30.290.10	Roll	BH3618-like	BH3618-like	1
+4fw1A02	2	30	30	10	3	1	1	1	1	54	1.86	2.30	2.30.30	2.30.30.10	Roll	SH3 type barrels.	Integrase, C-terminal domain superfamily, retroviral	2
+2vc8A00	2	30	30	100	2	1	1	1	1	72	1.31	2.30	2.30.30	2.30.30.100	Roll	SH3 type barrels.		30
+3zbdA00	2	30	30	1000	1	1	1	1	1	110	1.49	2.30	2.30.30	2.30.30.1000	Roll	SH3 type barrels.	Replicase polyprotein 1a	1
+4c0fC00	2	30	30	1020	1	1	1	1	1	112	2.4	2.30	2.30.30	2.30.30.1020	Roll	SH3 type barrels.	CCR4-NOT complex subunit 2/3/5, C-terminal domain	3
+4lduA03	2	30	30	1040	1	2	1	1	1	68	2.15	2.30	2.30.30	2.30.30.1040	Roll	SH3 type barrels.		1
+4p5nA00	2	30	30	1060	1	1	1	1	1	74	1.49	2.30	2.30.30	2.30.30.1060	Roll	SH3 type barrels.		1
+1m1fB00	2	30	30	110	1	1	1	1	1	105	1.4	2.30	2.30.30	2.30.30.110	Roll	SH3 type barrels.		6
+3askA02	2	30	30	1150	1	1	1	1	1	151	2.9	2.30	2.30.30	2.30.30.1150	Roll	SH3 type barrels.		1
+4ii1A01	2	30	30	1190	1	1	1	1	1	80	2.65	2.30	2.30.30	2.30.30.1190	Roll	SH3 type barrels.		1
+4mdwA00	2	30	30	1210	1	1	1	1	1	127	2.0	2.30	2.30.30	2.30.30.1210	Roll	SH3 type barrels.	Domain of unknown function DUF1541	1
+2gumB01	2	30	30	1230	1	1	1	1	1	100	2.1	2.30	2.30.30	2.30.30.1230	Roll	SH3 type barrels.		1
+2w02B02	2	30	30	1240	1	1	1	1	1	68	2.2	2.30	2.30.30	2.30.30.1240	Roll	SH3 type barrels.	AscD, thumb domain, four stranded beta-sheet	1
+3zc4F02	2	30	30	1260	1	1	1	1	1	65	2.72	2.30	2.30.30	2.30.30.1260	Roll	SH3 type barrels.		1
+4ak1A02	2	30	30	1270	1	1	1	1	1	64	1.95	2.30	2.30.30	2.30.30.1270	Roll	SH3 type barrels.		1
+1bcoA02	2	30	30	130	1	1	1	1	1	68	2.4	2.30	2.30.30	2.30.30.130	Roll	SH3 type barrels.	Transposase, Mu, C-terminal	1
+6bhdA03	2	30	30	140	11	1	1	1	1	63	1.25	2.30	2.30.30	2.30.30.140	Roll	SH3 type barrels.		36
+1igqB00	2	30	30	150	1	1	1	1	1	57	1.7	2.30	2.30.30	2.30.30.150	Roll	SH3 type barrels.	KorB, C-terminal domain	1
+1m9sA03	2	30	30	170	1	1	1	1	1	75	2.65	2.30	2.30.30	2.30.30.170	Roll	SH3 type barrels.		4
+4b6mB00	2	30	30	190	2	1	1	1	1	79	1.59	2.30	2.30.30	2.30.30.190	Roll	SH3 type barrels.	CAP Gly-rich-like domain	2
+1pg5B02	2	30	30	20	2	2	1	1	1	57	2.6	2.30	2.30.30	2.30.30.20	Roll	SH3 type barrels.	Aspartate carbamoyltransferase regulatory subunit, C-terminal domain	2
+1ts9A00	2	30	30	210	1	1	1	1	1	93	1.7	2.30	2.30.30	2.30.30.210	Roll	SH3 type barrels.	Ribonuclease P/MRP, subunit p29	1
+1ou8A00	2	30	30	220	1	1	1	1	1	106	1.6	2.30	2.30.30	2.30.30.220	Roll	SH3 type barrels.	SspB-like	2
+1hyoA01	2	30	30	230	1	1	1	1	1	113	1.3	2.30	2.30.30	2.30.30.230	Roll	SH3 type barrels.	Fumarylacetoacetase, N-terminal domain	1
+2dyiA02	2	30	30	240	1	1	1	1	1	71	2.0	2.30	2.30.30	2.30.30.240	Roll	SH3 type barrels.	PRC-barrel domain	3
+2ox7A02	2	30	30	290	1	1	1	1	1	68	1.78	2.30	2.30.30	2.30.30.290	Roll	SH3 type barrels.	YopX-like domains	2
+7k9cA01	2	30	30	30	1	1	1	1	1	86	1.0	2.30	2.30.30	2.30.30.30	Roll	SH3 type barrels.		17
+2ox7A01	2	30	30	310	1	1	1	1	1	60	1.78	2.30	2.30.30	2.30.30.310	Roll	SH3 type barrels.	YopX-like domains	1
+3be3A00	2	30	30	320	1	1	1	1	1	75	2.04	2.30	2.30.30	2.30.30.320	Roll	SH3 type barrels.	DUF1653-like domain	1
+1sf9A02	2	30	30	340	1	1	1	1	1	54	1.71	2.30	2.30.30	2.30.30.340	Roll	SH3 type barrels.	Hypothetical protein YfhH like domains	1
+3g1jA00	2	30	30	350	1	1	1	1	1	87	1.7	2.30	2.30.30	2.30.30.350	Roll	SH3 type barrels.	mobile metagenome of vibrio cholerae. Integron cassette protein vch_cass4.	1
+2vb6A01	2	30	30	360	1	1	1	3	1	54	2.3	2.30	2.30.30	2.30.30.360	Roll	SH3 type barrels.	Myosin S1 fragment, N-terminal	2
+3qdfA01	2	30	30	370	1	1	4	1	1	58	2.05	2.30	2.30.30	2.30.30.370	Roll	SH3 type barrels.	FAH	1
+3b08E00	2	30	30	380	1	1	1	1	1	59	1.7	2.30	2.30.30	2.30.30.380	Roll	SH3 type barrels.	Zn-finger domain of Sec23/24	4
+5ycqA00	2	30	30	390	1	1	1	1	1	75	2.5	2.30	2.30.30	2.30.30.390	Roll	SH3 type barrels.	Hemimethylated DNA-binding domain	1
+5o99A00	2	30	30	40	3	1	1	1	1	60	0.87	2.30	2.30.30	2.30.30.40	Roll	SH3 type barrels.	SH3 Domains	44
+1y71A00	2	30	30	430	1	1	1	1	1	107	1.95	2.30	2.30.30	2.30.30.430	Roll	SH3 type barrels.	Kinase associated protein B domain	1
+1o75A02	2	30	30	470	1	1	1	1	1	112	1.95	2.30	2.30.30	2.30.30.470	Roll	SH3 type barrels.	Penicillin-binding protein Tp47, domain B	1
+1r8oB01	2	30	30	480	1	1	1	1	1	66	1.83	2.30	2.30.30	2.30.30.480	Roll	SH3 type barrels.		1
+1w4sA00	2	30	30	490	2	1	1	1	1	146	1.55	2.30	2.30.30	2.30.30.490	Roll	SH3 type barrels.	Bromo adjacent homology (BAH) domain	8
+1dj7B00	2	30	30	50	4	1	1	1	1	73	1.6	2.30	2.30.30	2.30.30.50	Roll	SH3 type barrels.		5
+1zq1A01	2	30	30	520	1	1	1	1	1	76	3.0	2.30	2.30.30	2.30.30.520	Roll	SH3 type barrels.		1
+3urgA02	2	30	30	530	1	1	1	1	1	63	2.0	2.30	2.30.30	2.30.30.530	Roll	SH3 type barrels.	Calcium binding protein CcbP, beta-barrel domain	1
+2p4tA00	2	30	30	60	1	1	1	2	1	58	1.15	2.30	2.30.30	2.30.30.60	Roll	SH3 type barrels.		2
+2x4jA01	2	30	30	600	1	1	1	1	1	102	1.62	2.30	2.30.30	2.30.30.600	Roll	SH3 type barrels.		1
+3kxtA00	2	30	30	610	1	1	1	1	1	56	1.6	2.30	2.30.30	2.30.30.610	Roll	SH3 type barrels.	Chromatin protein Cren7	1
+5a0dB01	2	30	30	670	2	1	1	1	1	100	1.6	2.30	2.30.30	2.30.30.670	Roll	SH3 type barrels.	Thioester domain	3
+2f5tX02	2	30	30	690	1	1	1	1	1	90	1.45	2.30	2.30.30	2.30.30.690	Roll	SH3 type barrels.		1
+1vq8Q00	2	30	30	70	1	1	1	1	1	95	2.2	2.30	2.30.30	2.30.30.70	Roll	SH3 type barrels.	Ribosomal protein L21	1
+2e12A00	2	30	30	720	1	1	1	1	1	93	1.7	2.30	2.30.30	2.30.30.720	Roll	SH3 type barrels.	Protein of unknown function (DUF3247)	1
+3pieC09	2	30	30	750	1	1	1	1	1	99	2.9	2.30	2.30.30	2.30.30.750	Roll	SH3 type barrels.		1
+3teeA02	2	30	30	760	3	1	1	1	1	73	1.95	2.30	2.30.30	2.30.30.760	Roll	SH3 type barrels.		2
+8jx6A02	2	30	30	780	1	1	1	1	1	103	2.1	2.30	2.30.30	2.30.30.780	Roll	SH3 type barrels.		1
+2fhdA02	2	30	30	810	1	1	1	1	1	71	2.4	2.30	2.30.30	2.30.30.810	Roll	SH3 type barrels.		1
+3ossC00	2	30	30	830	2	1	1	1	1	65	2.63	2.30	2.30.30	2.30.30.830	Roll	SH3 type barrels.		1
+2vgmA01	2	30	30	870	2	1	1	3	1	122	2.6	2.30	2.30.30	2.30.30.870	Roll	SH3 type barrels.	Pelota, domain A	4
+2v8iA02	2	30	30	880	1	1	1	1	1	53	1.5	2.30	2.30.30	2.30.30.880	Roll	SH3 type barrels.		1
+6e55A01	2	30	30	90	1	1	1	1	1	74	1.57	2.30	2.30.30	2.30.30.90	Roll	SH3 type barrels.	Ferrous iron transport protein A (FeoA)	7
+3c12A01	2	30	30	910	1	2	1	1	1	51	2.51	2.30	2.30.30	2.30.30.910	Roll	SH3 type barrels.		1
+3e1sA04	2	30	30	940	1	1	1	1	1	69	2.2	2.30	2.30.30	2.30.30.940	Roll	SH3 type barrels.		1
+3r6oA01	2	30	30	980	1	1	1	1	1	58	1.95	2.30	2.30.30	2.30.30.980	Roll	SH3 type barrels.		1
+3rmqA01	2	30	30	990	1	1	1	1	1	54	1.85	2.30	2.30.30	2.30.30.990	Roll	SH3 type barrels.	Malonyl-[acyl-carrier protein] O-methyltransferase, zinc-finger motif	1
+1wruA01	2	30	300	10	1	1	1	1	1	175	2.1	2.30	2.30.300	2.30.300.10	Roll	Phage tail proteins - horseshoe like beta roll fold	Baseplate protein-like domain - beta roll fold	3
+2wzpR01	2	30	300	20	1	1	1	1	1	196	2.6	2.30	2.30.300	2.30.300.20	Roll	Phage tail proteins - horseshoe like beta roll fold	Phage tail base-plate attachment protein, domain D1/D2	1
+1pcfA00	2	30	31	10	6	1	1	1	1	66	1.74	2.30	2.30.31	2.30.31.10	Roll	Transcriptional Co-activator pc4; Chain A	Transcriptional Coactivator Pc4; Chain A	6
+3cm1A00	2	30	31	20	1	1	1	3	1	135	2.6	2.30	2.30.31	2.30.31.20	Roll	Transcriptional Co-activator pc4; Chain A	Sporulation-specific cell division protein SsgB	1
+3mtvA01	2	30	31	30	1	1	1	1	1	80	2.8	2.30	2.30.31	2.30.31.30	Roll	Transcriptional Co-activator pc4; Chain A	Arterivirus nps1beta, nuclease domain	1
+2giaA00	2	30	31	40	2	1	1	1	1	154	1.89	2.30	2.30.31	2.30.31.40	Roll	Transcriptional Co-activator pc4; Chain A		2
+4bf3A00	2	30	31	50	1	1	1	2	1	132	2.37	2.30	2.30.31	2.30.31.50	Roll	Transcriptional Co-activator pc4; Chain A	Borrelia outer surface protein E/F	1
+3doaA01	2	30	310	10	1	2	1	1	1	153	2.81	2.30	2.30.310	2.30.310.10	Roll	ibrinogen binding protein from staphylococcus aureus fold	ibrinogen binding protein from staphylococcus aureus domain	1
+1pv5A00	2	30	320	10	1	1	1	1	1	254	1.75	2.30	2.30.320	2.30.320.10	Roll	Hypothetical protein YwqG fold	YwqG-like	1
+1g31A00	2	30	33	40	1	1	1	1	1	107	2.3	2.30	2.30.33	2.30.33.40	Roll	10 Kd Chaperonin, Protein Cpn10; Chain O	GroES chaperonin	2
+4yx1A00	2	30	330	10	1	1	1	1	1	66	1.35	2.30	2.30.330	2.30.330.10	Roll	Surface presentation of antigens (SPOA)	SpoA-like	6
+1lmlA04	2	30	34	10	1	1	1	1	1	99	1.86	2.30	2.30.34	2.30.34.10	Roll	Leishmanolysin; domain 4	Leishmanolysin domain 4	1
+1yvuA02	2	30	340	10	1	1	1	1	1	92	2.9	2.30	2.30.340	2.30.340.10	Roll	PAZ domain fold	PAZ domain superfamily	1
+4rlqA03	2	30	38	10	4	1	1	1	1	112	1.63	2.30	2.30.38	2.30.38.10	Roll	Luciferase; domain 3	Luciferase; Domain 3	5
+5c98B02	2	30	39	10	1	1	1	1	1	129	1.45	2.30	2.30.39	2.30.39.10	Roll	Alpha-1-antitrypsin; domain 1	Alpha-1-antitrypsin, domain 1	30
+4m51A01	2	30	40	10	2	1	1	1	1	102	1.08	2.30	2.30.40	2.30.40.10	Roll	Urease, subunit C; domain 1	Urease, subunit C, domain 1	49
+1r6jA00	2	30	42	10	5	1	1	1	1	82	0.73	2.30	2.30.42	2.30.42.10	Roll	Pdz3 Domain	PDZ domain	60
+2gefA01	2	30	42	30	1	1	1	1	1	110	2.2	2.30	2.30.42	2.30.42.30	Roll	Pdz3 Domain		1
+4jj0B00	2	30	42	60	1	1	1	1	1	180	1.8	2.30	2.30.42	2.30.42.60	Roll	Pdz3 Domain		1
+1lomA00	2	30	60	10	1	1	3	2	1	101	1.72	2.30	2.30.60	2.30.60.10	Roll	HIV-inactivating Protein, Cyanovirin-n	Cyanovirin-N	1
+5dj7A02	2	40	10	10	3	1	1	1	1	108	0.87	2.40	2.40.10	2.40.10.10	Beta Barrel	Thrombin, subunit H	Trypsin-like serine proteases	142
+3su0A01	2	40	10	120	1	1	1	1	1	112	1.16	2.40	2.40.10	2.40.10.120	Beta Barrel	Thrombin, subunit H		9
+4kbmB01	2	40	10	170	5	1	1	1	1	55	2.11	2.40	2.40.10	2.40.10.170	Beta Barrel	Thrombin, subunit H		2
+2ipqX02	2	40	10	200	1	1	1	1	1	75	2.2	2.40	2.40.10	2.40.10.200	Beta Barrel	Thrombin, subunit H	STY4665 C-terminal domain-like	1
+2pp6A02	2	40	10	210	1	1	1	1	1	63	2.7	2.40	2.40.10	2.40.10.210	Beta Barrel	Thrombin, subunit H	Phage tail proteins (gpFII-like)	1
+4rt0A00	2	40	10	220	1	1	1	2	1	108	1.8	2.40	2.40.10	2.40.10.220	Beta Barrel	Thrombin, subunit H	predicted glycosyltransferase like domains	7
+3u28C00	2	40	10	230	1	1	1	1	1	92	1.9	2.40	2.40.10	2.40.10.230	Beta Barrel	Thrombin, subunit H	Probable tRNA pseudouridine synthase domain	3
+1wdiA02	2	40	10	240	1	2	1	1	1	73	2.1	2.40	2.40.10	2.40.10.240	Beta Barrel	Thrombin, subunit H	QueA-like	2
+5c94A00	2	40	10	250	2	2	1	1	1	116	2.44	2.40	2.40.10	2.40.10.250	Beta Barrel	Thrombin, subunit H	Replicase NSP9	2
+3dsoA00	2	40	10	300	1	1	1	1	1	66	1.55	2.40	2.40.10	2.40.10.300	Beta Barrel	Thrombin, subunit H	Copper resistance protein K	1
+4dt4A02	2	40	10	330	1	1	1	1	1	57	1.35	2.40	2.40.10	2.40.10.330	Beta Barrel	Thrombin, subunit H		1
+2qf4A01	2	40	10	340	1	1	1	1	1	79	1.2	2.40	2.40.10	2.40.10.340	Beta Barrel	Thrombin, subunit H	Rod shape-determining protein MreC, domain 1	2
+2qf4A02	2	40	10	350	1	1	1	1	1	91	1.2	2.40	2.40.10	2.40.10.350	Beta Barrel	Thrombin, subunit H	Rod shape-determining protein MreC, domain 2	2
+3f3bA00	2	40	10	370	1	1	1	1	1	114	2.5	2.40	2.40.10	2.40.10.370	Beta Barrel	Thrombin, subunit H	Protein of unknown function DUF3599	1
+3fo8D02	2	40	10	380	1	1	1	1	1	91	1.8	2.40	2.40.10	2.40.10.380	Beta Barrel	Thrombin, subunit H		1
+3nrlA00	2	40	10	390	1	1	1	1	1	67	1.9	2.40	2.40.10	2.40.10.390	Beta Barrel	Thrombin, subunit H		1
+3w1eA03	2	40	10	410	1	1	1	1	1	86	2.0	2.40	2.40.10	2.40.10.410	Beta Barrel	Thrombin, subunit H	FlgT, C-terminal domain	1
+4q63A00	2	40	10	430	1	1	1	1	1	92	1.95	2.40	2.40.10	2.40.10.430	Beta Barrel	Thrombin, subunit H		1
+2ymsB00	2	40	10	480	1	1	1	1	1	74	2.1	2.40	2.40.10	2.40.10.480	Beta Barrel	Thrombin, subunit H		2
+3ww7A00	2	40	10	500	1	1	2	2	1	82	1.7	2.40	2.40.10	2.40.10.500	Beta Barrel	Thrombin, subunit H		1
+2aegA01	2	40	10	510	1	1	1	1	1	69	2.3	2.40	2.40.10	2.40.10.510	Beta Barrel	Thrombin, subunit H		1
+7l6yA01	2	40	100	10	8	1	1	1	1	206	1.28	2.40	2.40.100	2.40.100.10	Beta Barrel	Cyclophilin	Cyclophilin-like	16
+1zx8A01	2	40	100	20	2	1	1	1	1	122	1.9	2.40	2.40.100	2.40.100.20	Beta Barrel	Cyclophilin		3
+5zw7A02	2	40	110	10	1	1	1	1	1	107	1.3	2.40	2.40.110	2.40.110.10	Beta Barrel	Butyryl-CoA Dehydrogenase, subunit A; domain 2	Butyryl-CoA Dehydrogenase, subunit A, domain 2	29
+3djlA03	2	40	110	20	1	1	1	1	1	156	1.7	2.40	2.40.110	2.40.110.20	Beta Barrel	Butyryl-CoA Dehydrogenase, subunit A; domain 2		1
+1jiwI00	2	40	128	10	3	1	1	1	1	105	1.74	2.40	2.40.128	2.40.128.10	Beta Barrel	Lipocalin		6
+2vdfA00	2	40	128	100	1	1	1	1	1	225	1.95	2.40	2.40.128	2.40.128.100	Beta Barrel	Lipocalin	OPCA outer membrane adhesin/invasin	1
+2x32A00	2	40	128	110	2	1	1	1	1	174	1.55	2.40	2.40.128	2.40.128.110	Beta Barrel	Lipocalin	Lipid/polyisoprenoid-binding, YceI-like	7
+1pbyA02	2	40	128	120	1	1	1	1	1	106	1.7	2.40	2.40.128	2.40.128.120	Beta Barrel	Lipocalin	Quinohemoprotein amine dehydrogenase alpha subunit, domain 2	2
+3kvnA02	2	40	128	130	3	1	1	1	1	308	2.5	2.40	2.40.128	2.40.128.130	Beta Barrel	Lipocalin	Autotransporter beta-domain	5
+3fidA00	2	40	128	140	1	1	1	1	1	296	1.9	2.40	2.40.128	2.40.128.140	Beta Barrel	Lipocalin	Outer membrane protein	1
+1w4tA02	2	40	128	150	3	1	1	1	1	99	1.95	2.40	2.40.128	2.40.128.150	Beta Barrel	Lipocalin	Cysteine proteinases	3
+1ospO01	2	40	128	160	1	1	5	1	1	105	1.95	2.40	2.40.128	2.40.128.160	Beta Barrel	Lipocalin	C1 set domains (antibody constant domain-like)	2
+3mx7A00	2	40	128	180	1	1	1	1	1	90	1.76	2.40	2.40.128	2.40.128.180	Beta Barrel	Lipocalin		1
+2bs6A01	2	40	128	190	1	1	1	13	1	84	1.8	2.40	2.40.128	2.40.128.190	Beta Barrel	Lipocalin		1
+1lf7A00	2	40	128	20	17	1	1	1	1	164	1.2	2.40	2.40.128	2.40.128.20	Beta Barrel	Lipocalin	Calycin beta-barrel core domain	59
+3oe3C00	2	40	128	200	1	1	1	1	1	83	1.51	2.40	2.40.128	2.40.128.200	Beta Barrel	Lipocalin	C-type lysozyme inhibitor	3
+2qmiA02	2	40	128	210	1	1	1	1	1	100	2.2	2.40	2.40.128	2.40.128.210	Beta Barrel	Lipocalin	Pab87 octamerisation domain	1
+3h3iA00	2	40	128	220	1	1	1	1	1	133	2.2	2.40	2.40.128	2.40.128.220	Beta Barrel	Lipocalin		1
+1y9lA00	2	40	128	230	1	1	1	1	1	110	1.5	2.40	2.40.128	2.40.128.230	Beta Barrel	Lipocalin	Pilot protein MxiM	1
+3holA03	2	40	128	240	1	1	1	1	1	89	1.98	2.40	2.40.128	2.40.128.240	Beta Barrel	Lipocalin		2
+3holA01	2	40	128	250	4	2	1	1	1	83	1.98	2.40	2.40.128	2.40.128.250	Beta Barrel	Lipocalin		5
+3jqoA01	2	40	128	260	1	1	1	1	1	137	2.6	2.40	2.40.128	2.40.128.260	Beta Barrel	Lipocalin	Type IV secretion system, VirB10/TraB/TrbI	2
+4zgfA00	2	40	128	270	1	1	1	1	1	140	1.0	2.40	2.40.128	2.40.128.270	Beta Barrel	Lipocalin		2
+4qrlA00	2	40	128	280	2	1	1	1	1	110	1.79	2.40	2.40.128	2.40.128.280	Beta Barrel	Lipocalin		2
+7knlA01	2	40	128	30	5	1	3	3	1	114	1.35	2.40	2.40.128	2.40.128.30	Beta Barrel	Lipocalin	Avidin-like	8
+2z4hA01	2	40	128	300	2	1	1	2	1	79	2.8	2.40	2.40.128	2.40.128.300	Beta Barrel	Lipocalin	NlpE, N-terminal domain	1
+3rbyA02	2	40	128	310	1	1	1	1	1	95	2.3	2.40	2.40.128	2.40.128.310	Beta Barrel	Lipocalin	Protein HRI1, C-terminal domain	1
+3rbyA01	2	40	128	320	1	1	1	1	1	150	2.3	2.40	2.40.128	2.40.128.320	Beta Barrel	Lipocalin	Protein HRI1, N-terminal domain	1
+3rkgA01	2	40	128	330	1	1	1	1	1	94	1.28	2.40	2.40.128	2.40.128.330	Beta Barrel	Lipocalin		1
+3rwxA01	2	40	128	340	1	1	1	1	1	106	2.4	2.40	2.40.128	2.40.128.340	Beta Barrel	Lipocalin		1
+3rwxA02	2	40	128	350	1	1	1	1	1	121	2.4	2.40	2.40.128	2.40.128.350	Beta Barrel	Lipocalin		1
+2ovsA00	2	40	128	380	1	1	1	1	1	115	1.9	2.40	2.40.128	2.40.128.380	Beta Barrel	Lipocalin	T3SS negative regulator GrlR	1
+2zagA02	2	40	128	390	1	1	1	2	1	82	3.0	2.40	2.40.128	2.40.128.390	Beta Barrel	Lipocalin		1
+3d4rE01	2	40	128	400	1	1	1	6	1	82	2.2	2.40	2.40.128	2.40.128.400	Beta Barrel	Lipocalin		1
+3fyfA00	2	40	128	410	1	2	1	1	1	149	2.2	2.40	2.40.128	2.40.128.410	Beta Barrel	Lipocalin		1
+3n91A02	2	40	128	420	1	1	1	1	1	135	2.4	2.40	2.40.128	2.40.128.420	Beta Barrel	Lipocalin		1
+3nbxX04	2	40	128	430	1	1	1	1	1	107	2.91	2.40	2.40.128	2.40.128.430	Beta Barrel	Lipocalin		1
+3p02A02	2	40	128	440	1	1	1	1	1	157	1.55	2.40	2.40.128	2.40.128.440	Beta Barrel	Lipocalin	Uncharacterised protein PF14274, DUF4361	2
+3oblA00	2	40	128	450	1	1	1	1	1	132	1.2	2.40	2.40.128	2.40.128.450	Beta Barrel	Lipocalin		1
+4pj2A00	2	40	128	460	1	1	1	1	1	121	1.24	2.40	2.40.128	2.40.128.460	Beta Barrel	Lipocalin	Periplasmic lysozyme inhibitor of I-type lysozyme	1
+3p24A01	2	40	128	470	1	1	1	1	1	153	1.8	2.40	2.40.128	2.40.128.470	Beta Barrel	Lipocalin		2
+4csbA00	2	40	128	480	1	3	1	1	1	113	1.9	2.40	2.40.128	2.40.128.480	Beta Barrel	Lipocalin	Rhodococcus equi virulence-associated protein	1
+4gzvA00	2	40	128	490	1	1	3	6	1	137	1.95	2.40	2.40.128	2.40.128.490	Beta Barrel	Lipocalin	Uncharacterised protein PF14869 family, DUF4488	1
+1ei5A02	2	40	128	50	2	1	1	1	1	82	1.9	2.40	2.40.128	2.40.128.50	Beta Barrel	Lipocalin		3
+4hwmA00	2	40	128	500	1	1	1	1	1	113	1.38	2.40	2.40.128	2.40.128.500	Beta Barrel	Lipocalin	YedD-like protein	1
+4id2A00	2	40	128	510	1	1	1	1	1	133	2.15	2.40	2.40.128	2.40.128.510	Beta Barrel	Lipocalin	Protein of unknown function DUF4738	1
+4innA00	2	40	128	520	1	1	1	1	1	144	2.6	2.40	2.40.128	2.40.128.520	Beta Barrel	Lipocalin		1
+4jglA00	2	40	128	530	1	1	1	1	1	145	1.25	2.40	2.40.128	2.40.128.530	Beta Barrel	Lipocalin		1
+4kh8A01	2	40	128	540	2	1	1	1	1	163	1.6	2.40	2.40.128	2.40.128.540	Beta Barrel	Lipocalin	Domain of unknown function DUF4822	1
+4lqzA00	2	40	128	570	1	1	1	1	1	128	1.92	2.40	2.40.128	2.40.128.570	Beta Barrel	Lipocalin	Protein of unknown function DUF4909	1
+4mveA00	2	40	128	580	1	1	1	1	1	141	2.11	2.40	2.40.128	2.40.128.580	Beta Barrel	Lipocalin	GXWXG domain	1
+4o4oA00	2	40	128	590	1	1	1	1	1	192	1.95	2.40	2.40.128	2.40.128.590	Beta Barrel	Lipocalin	CpcT/CpeT domain	1
+4whiA00	2	40	128	600	1	1	1	1	1	102	1.7	2.40	2.40.128	2.40.128.600	Beta Barrel	Lipocalin		1
+2ymsA00	2	40	128	630	1	1	1	1	1	124	2.1	2.40	2.40.128	2.40.128.630	Beta Barrel	Lipocalin		1
+3lhnA00	2	40	128	640	1	1	1	2	1	106	1.42	2.40	2.40.128	2.40.128.640	Beta Barrel	Lipocalin		2
+4eqaC00	2	40	128	650	1	1	1	1	1	150	1.6	2.40	2.40.128	2.40.128.650	Beta Barrel	Lipocalin		1
+4l1nA00	2	40	128	660	1	1	1	1	1	159	2.7	2.40	2.40.128	2.40.128.660	Beta Barrel	Lipocalin	Uncharacterised protein PF15525, DUF4652	1
+3kioC01	2	40	128	680	2	1	1	1	1	92	2.9	2.40	2.40.128	2.40.128.680	Beta Barrel	Lipocalin		1
+2o3oA01	2	40	128	690	1	1	1	6	1	119	2.89	2.40	2.40.128	2.40.128.690	Beta Barrel	Lipocalin	YycH protein, domain 3-like	1
+3zh5A00	2	40	128	710	1	1	2	1	1	132	1.8	2.40	2.40.128	2.40.128.710	Beta Barrel	Lipocalin	Surface-adhesin protein E	1
+4r03A00	2	40	128	720	1	1	1	1	1	107	1.5	2.40	2.40.128	2.40.128.720	Beta Barrel	Lipocalin		3
+1jqpA01	2	40	128	80	1	1	2	1	1	112	2.4	2.40	2.40.128	2.40.128.80	Beta Barrel	Lipocalin	Cathepsin C, exclusion domain	1
+1i78B00	2	40	128	90	1	2	1	1	1	287	2.6	2.40	2.40.128	2.40.128.90	Beta Barrel	Lipocalin	OMPT-like	1
+1a1xA00	2	40	15	10	1	1	1	1	1	106	2.0	2.40	2.40.15	2.40.15.10	Beta Barrel	Proto-oncogene - Oncogene Product P14tcl1	TCL1/MTCP1	2
+5dm6H00	2	40	150	20	1	1	5	1	1	134	2.9	2.40	2.40.150	2.40.150.20	Beta Barrel	Ribosomal Protein L14	Ribosomal protein L14/L23	1
+2c9jA00	2	40	155	10	6	1	1	8	1	213	1.35	2.40	2.40.155	2.40.155.10	Beta Barrel	Green Fluorescent Protein	Green fluorescent protein	12
+5dl7A00	2	40	160	10	6	1	1	1	1	402	1.75	2.40	2.40.160	2.40.160.10	Beta Barrel	Porin	Porin	16
+4afkA00	2	40	160	100	1	1	1	1	1	430	1.9	2.40	2.40.160	2.40.160.100	Beta Barrel	Porin		1
+5gv0A00	2	40	160	110	1	1	1	1	1	162	1.5	2.40	2.40.160	2.40.160.110	Beta Barrel	Porin		2
+1zhxA03	2	40	160	120	1	1	1	1	1	191	1.5	2.40	2.40.160	2.40.160.120	Beta Barrel	Porin		1
+2ynkA00	2	40	160	130	1	1	1	1	1	432	2.64	2.40	2.40.160	2.40.160.130	Beta Barrel	Porin	Capsule assembly protein Wzi	1
+3tzgA00	2	40	160	150	1	1	1	1	1	235	2.8	2.40	2.40.160	2.40.160.150	Beta Barrel	Porin		1
+4e1sA00	2	40	160	160	1	1	1	1	1	242	1.86	2.40	2.40.160	2.40.160.160	Beta Barrel	Porin	Inverse autotransporter, beta-domain	1
+4fuvA00	2	40	160	170	1	1	1	1	1	213	2.15	2.40	2.40.160	2.40.160.170	Beta Barrel	Porin		1
+4ghbA00	2	40	160	190	1	1	1	1	1	253	2.32	2.40	2.40.160	2.40.160.190	Beta Barrel	Porin		1
+3gp6A00	2	40	160	20	1	1	1	1	1	155	1.4	2.40	2.40.160	2.40.160.20	Beta Barrel	Porin		9
+1zxuA00	2	40	160	200	1	1	1	1	1	160	1.7	2.40	2.40.160	2.40.160.200	Beta Barrel	Porin	LURP1-related	1
+3cjyA00	2	40	160	210	1	1	1	1	1	249	1.7	2.40	2.40.160	2.40.160.210	Beta Barrel	Porin	Acyl-CoA thioesterase, double hotdog domain	6
+2w4yA00	2	40	160	220	1	1	1	1	1	122	2.9	2.40	2.40.160	2.40.160.220	Beta Barrel	Porin		1
+4fqeA00	2	40	160	40	3	1	1	1	1	170	1.93	2.40	2.40.160	2.40.160.40	Beta Barrel	Porin	monomeric porin ompg	3
+4c00A04	2	40	160	50	4	1	1	1	1	314	2.25	2.40	2.40.160	2.40.160.50	Beta Barrel	Porin	membrane protein fhac: a member of the omp85/tpsb transporter family	5
+3dwoX00	2	40	160	60	2	1	1	1	1	444	2.2	2.40	2.40.160	2.40.160.60	Beta Barrel	Porin	Outer membrane protein transport protein (OMPP1/FadL/TodX)	2
+3dzmB00	2	40	160	70	1	1	1	1	1	204	2.8	2.40	2.40.160	2.40.160.70	Beta Barrel	Porin	outer membrane protein from Thermus thermophilus HB27.	1
+5ee2A00	2	40	160	90	4	1	1	1	1	122	1.95	2.40	2.40.160	2.40.160.90	Beta Barrel	Porin		7
+1a0sP00	2	40	170	10	2	1	1	1	1	413	2.4	2.40	2.40.170	2.40.170.10	Beta Barrel	Maltoporin; Chain A	Porin, LamB type	2
+5fokA02	2	40	170	20	1	1	1	1	1	534	1.9	2.40	2.40.170	2.40.170.20	Beta Barrel	Maltoporin; Chain A	TonB-dependent receptor, beta-barrel domain	11
+4b7hA02	2	40	180	10	6	1	1	1	1	257	1.39	2.40	2.40.180	2.40.180.10	Beta Barrel	Catalase HpII,  Chain A, domain 1	Catalase core domain	4
+1i71A00	2	40	20	10	1	2	1	1	1	83	1.45	2.40	2.40.20	2.40.20.10	Beta Barrel	Plasminogen Kringle 4	Plasminogen Kringle 4	5
+1jb7B00	2	40	200	10	1	1	1	1	1	216	1.86	2.40	2.40.200	2.40.200.10	Beta Barrel	Telomere-binding Protein Beta Subunit; Chain B	Telomere-binding Protein Beta Subunit; Chain	1
+2bf6A02	2	40	220	10	2	1	1	1	1	66	0.97	2.40	2.40.220	2.40.220.10	Beta Barrel	Intramolecular trans-sialidase; domain 3	Intramolecular Trans-sialidase; Domain 3	3
+1fw3A00	2	40	230	10	1	1	1	3	1	249	2.8	2.40	2.40.230	2.40.230.10	Beta Barrel	Outer membrane phospholipase (ompla); Chain C	Phospholipase A1	1
+3aiiA03	2	40	240	10	1	1	1	1	1	89	1.65	2.40	2.40.240	2.40.240.10	Beta Barrel	Ribosomal Protein L25; Chain P	Ribosomal Protein L25; Chain P	11
+3aiiA02	2	40	240	100	1	1	1	1	1	64	1.65	2.40	2.40.240	2.40.240.100	Beta Barrel	Ribosomal Protein L25; Chain P		1
+3pz8C00	2	40	240	130	1	1	2	1	1	81	2.87	2.40	2.40.240	2.40.240.130	Beta Barrel	Ribosomal Protein L25; Chain P		2
+2egvA01	2	40	240	20	2	1	1	1	1	66	1.45	2.40	2.40.240	2.40.240.20	Beta Barrel	Ribosomal Protein L25; Chain P	Hypothetical PUA domain-like; domain 1	9
+2g5dA02	2	40	240	50	2	1	1	1	1	133	1.95	2.40	2.40.240	2.40.240.50	Beta Barrel	Ribosomal Protein L25; Chain P	Barwin-like endoglucanases	4
+1e50B00	2	40	250	10	2	1	1	1	1	130	2.6	2.40	2.40.250	2.40.250.10	Beta Barrel	Polyomavirus Enhancer Binding Protein 2; Chain: A;	Core binding factor, beta subunit	1
+2w1jA00	2	40	260	10	2	1	1	1	1	195	1.24	2.40	2.40.260	2.40.260.10	Beta Barrel	Sortase; Chain: A;	Sortase	12
+1twfB06	2	40	270	10	1	1	1	1	1	223	2.3	2.40	2.40.270	2.40.270.10	Beta Barrel	Dna-directed Rna Polymerase Ii 140kd Polypeptide; Chain: B; Domain 6	DNA-directed RNA polymerase, subunit 2, domain 6	1
+1ow1A00	2	40	290	10	1	1	1	1	1	167	1.8	2.40	2.40.290	2.40.290.10	Beta Barrel	Ku70; Chain: A; Domain 2		3
+3tixB01	2	40	290	20	1	1	1	1	1	148	2.9	2.40	2.40.290	2.40.290.20	Beta Barrel	Ku70; Chain: A; Domain 2		1
+4he6A00	2	40	30	10	8	1	1	1	1	89	1.1	2.40	2.40.30	2.40.30.10	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Translation factors	57
+2d9rA00	2	40	30	100	1	1	1	1	1	83	2.01	2.40	2.40.30	2.40.30.100	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	AF2212/PG0164-like	1
+1v5vA03	2	40	30	110	3	1	1	1	1	75	1.5	2.40	2.40.30	2.40.30.110	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Aminomethyltransferase beta-barrel domains	6
+4rlzA02	2	40	30	120	1	1	1	1	1	110	1.19	2.40	2.40.30	2.40.30.120	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Positive stranded ssRNA viruses	8
+3kewA01	2	40	30	130	2	1	1	1	1	84	2.0	2.40	2.40.30	2.40.30.130	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2
+3bc9A03	2	40	30	140	2	1	1	1	1	93	1.35	2.40	2.40.30	2.40.30.140	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2
+1k28D03	2	40	30	150	1	1	1	2	1	93	2.9	2.40	2.40.30	2.40.30.150	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Bacteriophage T4, Gp27, baseplate hub, domain 3	1
+1nrkA03	2	40	30	160	1	1	1	2	1	118	2.8	2.40	2.40.30	2.40.30.160	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1
+4l8jA02	2	40	30	170	1	1	1	1	1	94	2.06	2.40	2.40.30	2.40.30.170	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Efflux pump adaptor protein, beta barrel domain	7
+3a35A01	2	40	30	20	2	1	1	1	1	92	1.42	2.40	2.40.30	2.40.30.20	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		9
+2x8kA01	2	40	30	200	1	1	1	2	1	105	2.95	2.40	2.40.30	2.40.30.200	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1
+2wzpP01	2	40	30	210	1	1	1	1	1	109	2.6	2.40	2.40.30	2.40.30.210	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1
+2gk6A02	2	40	30	230	1	1	1	1	1	83	2.4	2.40	2.40.30	2.40.30.230	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2
+4xotA03	2	40	30	250	1	1	1	1	1	86	1.06	2.40	2.40.30	2.40.30.250	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1
+2zxiD02	2	40	30	260	1	1	1	1	1	131	2.3	2.40	2.40.30	2.40.30.260	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2
+5eanA01	2	40	30	270	1	1	1	1	1	108	2.36	2.40	2.40.30	2.40.30.270	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2
+4g7wA00	2	40	30	280	1	1	2	1	1	96	2.9	2.40	2.40.30	2.40.30.280	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Vibrio phage CTXphi pIII, N-terminal N1 domain	1
+6f2mA02	2	40	30	290	1	1	1	1	1	87	1.8	2.40	2.40.30	2.40.30.290	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1
+1n08A00	2	40	30	30	3	2	1	1	1	154	1.6	2.40	2.40.30	2.40.30.30	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Riboflavin kinase-like	7
+2xgjA05	2	40	30	300	1	1	1	1	1	130	2.9	2.40	2.40.30	2.40.30.300	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1
+4illB01	2	40	30	310	1	1	1	1	1	116	2.48	2.40	2.40.30	2.40.30.310	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1
+4it4E01	2	40	30	320	1	1	1	3	1	114	2.5	2.40	2.40.30	2.40.30.320	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1
+4ohvA03	2	40	30	330	1	1	1	2	1	87	2.3	2.40	2.40.30	2.40.30.330	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Pre-mRNA cleavage complex subunit Clp1, C-terminal domain	2
+3isxA02	2	40	30	40	1	1	1	1	1	86	1.4	2.40	2.40.30	2.40.30.40	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Peptidase M42, domain 2	9
+2dyiA01	2	40	30	60	1	1	1	1	1	84	2.0	2.40	2.40.30	2.40.30.60	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	RimM	3
+3okxB00	2	40	30	70	3	1	1	1	1	148	1.8	2.40	2.40.30	2.40.30.70	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	YaeB-like	3
+2cw5A02	2	40	30	90	3	2	1	1	1	88	1.94	2.40	2.40.30	2.40.30.90	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Bacterial fluorinating enzyme like	5
+1c5eA00	2	40	300	10	1	1	1	1	1	95	1.1	2.40	2.40.300	2.40.300.10	Beta Barrel	Virus Head Decoration Protein; Chain: A,	Head decoration protein D	2
+1nycA00	2	40	310	10	1	1	1	1	1	111	1.4	2.40	2.40.310	2.40.310.10	Beta Barrel	Staphostatins	beta-Barrel protease inhibitors	1
+5a67A00	2	40	320	10	1	1	1	1	1	206	1.3	2.40	2.40.320	2.40.320.10	Beta Barrel	Hypothetical Protein Pfu-838710-001	Hypothetical Protein Pfu-838710-001	8
+3qtgA02	2	40	33	10	4	1	1	1	1	94	2.2	2.40	2.40.33	2.40.33.10	Beta Barrel	M1 Pyruvate Kinase; Domain 3	PK beta-barrel domain-like	6
+1oruA00	2	40	33	20	2	1	1	1	1	176	1.8	2.40	2.40.33	2.40.33.20	Beta Barrel	M1 Pyruvate Kinase; Domain 3	PK beta-barrel domain-like	3
+2f9hA00	2	40	33	40	1	1	1	1	1	119	1.57	2.40	2.40.33	2.40.33.40	Beta Barrel	M1 Pyruvate Kinase; Domain 3	Phosphotransferase system, glucitol/sorbitol-specific IIA component	1
+4i1kA00	2	40	330	10	1	1	1	1	1	118	1.6	2.40	2.40.330	2.40.330.10	Beta Barrel	At1g16640 B3 domain	DNA-binding pseudobarrel domain	5
+2c1lA02	2	40	330	30	1	1	1	1	1	170	1.9	2.40	2.40.330	2.40.330.30	Beta Barrel	At1g16640 B3 domain		1
+6ethA04	2	40	340	10	1	2	1	2	1	89	1.64	2.40	2.40.340	2.40.340.10	Beta Barrel	Beta-clip	MoeA, C-terminal, domain IV	5
+2q03A00	2	40	350	10	1	1	1	2	1	131	1.8	2.40	2.40.350	2.40.350.10	Beta Barrel	AOC barrel-like	SO1590-like	2
+3v0rA01	2	40	350	20	1	1	1	1	1	120	1.9	2.40	2.40.350	2.40.350.20	Beta Barrel	AOC barrel-like		1
+2in5A00	2	40	360	10	1	1	1	1	1	190	2.3	2.40	2.40.360	2.40.360.10	Beta Barrel	YmcC-like fold	YmcC-like	1
+3fzxA00	2	40	360	20	1	1	1	1	1	201	2.22	2.40	2.40.360	2.40.360.20	Beta Barrel	YmcC-like fold		1
+4beuA01	2	40	37	10	4	1	1	1	1	175	1.15	2.40	2.40.37	2.40.37.10	Beta Barrel	Lyase, Ornithine Decarboxylase; Chain A, domain 1	Lyase, Ornithine Decarboxylase; Chain A, domain 1	24
+4v15A01	2	40	37	20	2	1	1	1	1	144	1.5	2.40	2.40.37	2.40.37.20	Beta Barrel	Lyase, Ornithine Decarboxylase; Chain A, domain 1	D-serine dehydratase-like domain	3
+4kbxA01	2	40	37	30	1	1	1	1	1	224	1.6	2.40	2.40.37	2.40.37.30	Beta Barrel	Lyase, Ornithine Decarboxylase; Chain A, domain 1		1
+2ichA01	2	40	370	10	1	1	1	1	1	178	2.0	2.40	2.40.370	2.40.370.10	Beta Barrel	AttH-like fold	AttH-like domain	2
+7d8gA01	2	40	380	10	1	1	1	1	1	167	1.5	2.40	2.40.380	2.40.380.10	Beta Barrel	FomD barrel-like fold	FomD-like	3
+2o3iA02	2	40	390	10	1	1	1	1	1	130	2.3	2.40	2.40.390	2.40.390.10	Beta Barrel	CV3147-like	CV3147-like	1
+3x2hA00	2	40	40	10	1	1	1	3	1	180	0.99	2.40	2.40.40	2.40.40.10	Beta Barrel	Barwin-like endoglucanases	RlpA-like domain	13
+2e7zA04	2	40	40	20	19	1	1	1	1	161	1.26	2.40	2.40.40	2.40.40.20	Beta Barrel	Barwin-like endoglucanases		20
+4nohA02	2	40	40	60	1	1	1	1	1	91	1.5	2.40	2.40.40	2.40.40.60	Beta Barrel	Barwin-like endoglucanases		1
+4zboC00	2	40	400	10	1	1	1	1	1	252	1.4	2.40	2.40.400	2.40.400.10	Beta Barrel	Acetoacetate decarboxylase-like	Acetoacetate decarboxylase-like	4
+3c8iA00	2	40	410	10	1	1	1	1	1	127	1.95	2.40	2.40.410	2.40.410.10	Beta Barrel	putative membrane protein from Corynebacterium diphtheriae fold	putative membrane protein from Corynebacterium diphtheriae superfamily	1
+3c2qA01	2	40	420	10	1	1	1	1	1	86	2.0	2.40	2.40.420	2.40.420.10	Beta Barrel	conserved putative lor/sdh protein from methanococcus maripaludis s2 fold	conserved putative lor/sdh protein from methanococcus maripaludis s2 domain	1
+4l8jA01	2	40	420	20	1	1	1	1	1	97	2.06	2.40	2.40.420	2.40.420.20	Beta Barrel	conserved putative lor/sdh protein from methanococcus maripaludis s2 fold		4
+3rlfF03	2	40	430	10	1	1	1	1	1	88	2.2	2.40	2.40.430	2.40.430.10	Beta Barrel	Periplasmic binding protein-like II	D-maltodextrin-binding protein, MBP	1
+4lpqA02	2	40	440	10	4	1	1	1	1	124	1.37	2.40	2.40.440	2.40.440.10	Beta Barrel	L,D-transpeptidase catalytic domain-like	L,D-transpeptidase catalytic domain-like	5
+2gmqA00	2	40	450	10	1	1	1	1	1	96	1.76	2.40	2.40.450	2.40.450.10	Beta Barrel	PUA domain-like fold	PUA domain-like domain	1
+2x24A02	2	40	460	10	1	2	1	1	1	66	2.4	2.40	2.40.460	2.40.460.10	Beta Barrel	ClpP/crotonase fold	Biotin dependent carboxylase carboxyltransferase	1
+1ye9A02	2	40	470	10	1	1	1	1	1	112	2.8	2.40	2.40.470	2.40.470.10	Beta Barrel	catalase hpii fold	catalase hpii domain	1
+6oodA01	2	40	480	10	2	1	1	1	1	148	1.5	2.40	2.40.480	2.40.480.10	Beta Barrel	AOC barrel-like	Allene oxide cyclase-like	3
+2b9bA01	2	40	490	10	2	1	1	1	1	114	2.85	2.40	2.40.490	2.40.490.10	Beta Barrel	Head and neck region of the ectodomain of NDV fusion glycoprotein	Newcastle disease virus like domain	1
+1fr3A00	2	40	50	100	3	1	1	1	1	67	1.5	2.40	2.40.50	2.40.50.100	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	RNA polymerase II/Efflux pump adaptor protein, barrel-sandwich hybrid domain	34
+3bs1A00	2	40	50	1020	1	1	1	1	1	103	1.6	2.40	2.40.50	2.40.50.1020	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	LytTr DNA-binding domain	1
+3kf8A00	2	40	50	1040	1	1	1	1	1	208	2.4	2.40	2.40.50	2.40.50.1040	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+4c3iG02	2	40	50	1060	1	1	1	1	1	139	3.0	2.40	2.40.50	2.40.50.1060	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+2jjqA03	2	40	50	1070	1	1	1	1	1	142	1.8	2.40	2.40.50	2.40.50.1070	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		3
+2iciA02	2	40	50	110	7	1	1	1	1	77	1.56	2.40	2.40.50	2.40.50.110	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		22
+1jb3A00	2	40	50	120	1	1	1	1	1	127	1.6	2.40	2.40.50	2.40.50.120	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		4
+4gs3A00	2	40	50	140	3	1	1	1	1	90	1.09	2.40	2.40.50	2.40.50.140	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Nucleic acid-binding proteins	164
+1twfB07	2	40	50	150	1	1	1	1	1	124	2.3	2.40	2.40.50	2.40.50.150	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	RNA polymerase II, Rpb2 subunit, wall domain	3
+4oelB00	2	40	50	170	1	1	1	1	1	69	1.4	2.40	2.40.50	2.40.50.170	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Cysteine proteinases. Chain C	1
+2qdlA02	2	40	50	180	1	1	1	1	1	83	2.2	2.40	2.40.50	2.40.50.180	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	CheA-289, Domain 4	2
+1nnxA00	2	40	50	200	1	1	1	1	1	93	1.45	2.40	2.40.50	2.40.50.200	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Bacterial OB-fold	1
+5l37C00	2	40	50	220	1	1	1	1	1	86	1.6	2.40	2.40.50	2.40.50.220	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	EutN/Ccml	5
+4uhvA04	2	40	50	230	1	1	1	1	1	102	2.0	2.40	2.40.50	2.40.50.230	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Gp5 N-terminal domain	4
+3e3xA03	2	40	50	250	1	1	1	1	1	75	1.95	2.40	2.40.50	2.40.50.250	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	bipa protein	1
+1wthA01	2	40	50	260	1	1	1	1	1	123	2.8	2.40	2.40.50	2.40.50.260	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Nucleic acid-binding protein domain	1
+1qwyA01	2	40	50	290	1	1	1	1	1	62	1.3	2.40	2.40.50	2.40.50.290	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+2qcpX01	2	40	50	320	1	1	1	1	1	75	1.0	2.40	2.40.50	2.40.50.320	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Copper binding periplasmic protein CusF	2
+3go5A01	2	40	50	330	1	1	1	1	1	69	1.4	2.40	2.40.50	2.40.50.330	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+3a54A01	2	40	50	340	1	1	1	1	1	90	1.5	2.40	2.40.50	2.40.50.340	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+2c9oB02	2	40	50	360	1	1	1	1	1	113	2.2	2.40	2.40.50	2.40.50.360	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	RuvBL1 DNA/RNA binding domain	1
+4hcsA00	2	40	50	40	2	1	1	1	1	67	1.28	2.40	2.40.50	2.40.50.40	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		19
+2wkcB00	2	40	50	400	1	1	1	2	1	89	2.6	2.40	2.40.50	2.40.50.400	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Lactococcus phage single-stranded DNA binding protein	1
+2f4iA02	2	40	50	420	1	1	1	1	1	106	2.25	2.40	2.40.50	2.40.50.420	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Envelope glycoprotein gp160, DUF2291, alpha/beta domain	1
+2zxrA01	2	40	50	460	1	1	1	1	1	158	2.15	2.40	2.40.50	2.40.50.460	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+3fvqA03	2	40	50	470	1	1	1	1	1	58	1.9	2.40	2.40.50	2.40.50.470	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+3nppA00	2	40	50	480	1	1	1	1	1	86	2.15	2.40	2.40.50	2.40.50.480	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Protein of unknown function DUF1093	1
+4fnfA00	2	40	50	50	1	1	1	7	1	98	1.75	2.40	2.40.50	2.40.50.50	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+3nqiA01	2	40	50	500	2	1	1	1	1	63	1.87	2.40	2.40.50	2.40.50.500	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	NigD-like N-terminal OB domain	5
+3mxnA01	2	40	50	510	1	1	1	1	1	80	1.55	2.40	2.40.50	2.40.50.510	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+2z4hA02	2	40	50	540	1	1	1	3	1	86	2.8	2.40	2.40.50	2.40.50.540	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	NlpE, C-terminal domain	1
+2xvsA00	2	40	50	550	1	1	1	1	1	166	1.8	2.40	2.40.50	2.40.50.550	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+4da2A01	2	40	50	580	1	1	1	1	1	79	1.8	2.40	2.40.50	2.40.50.580	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		2
+3k59A01	2	40	50	590	1	1	1	1	1	85	1.92	2.40	2.40.50	2.40.50.590	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	DNA polymerase B, N domain, beta-barrel	1
+2ezvA02	2	40	50	610	1	1	1	1	1	70	2.4	2.40	2.40.50	2.40.50.610	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Type II restriction enzyme SfiI, DNA-recognition domain	1
+2bcoA02	2	40	50	630	1	1	1	1	1	62	2.33	2.40	2.40.50	2.40.50.630	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+2id0A02	2	40	50	640	1	1	1	1	1	72	2.35	2.40	2.40.50	2.40.50.640	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+4hn7A00	2	40	50	650	1	1	1	1	1	85	2.35	2.40	2.40.50	2.40.50.650	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+3rd4B00	2	40	50	660	1	1	1	1	1	82	2.9	2.40	2.40.50	2.40.50.660	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+7tuvA01	2	40	50	690	1	1	1	1	1	95	2.23	2.40	2.40.50	2.40.50.690	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		2
+1c48A00	2	40	50	70	1	1	1	2	1	69	1.6	2.40	2.40.50	2.40.50.70	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+7tuvA02	2	40	50	700	2	1	1	1	1	87	2.23	2.40	2.40.50	2.40.50.700	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		3
+3duzA02	2	40	50	710	1	1	1	1	1	54	2.95	2.40	2.40.50	2.40.50.710	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+3iayA01	2	40	50	730	3	1	1	1	1	98	2.0	2.40	2.40.50	2.40.50.730	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		3
+3kbgA02	2	40	50	740	1	1	1	1	1	52	1.75	2.40	2.40.50	2.40.50.740	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Ribosomal protein S4, central domain	2
+3nbiA02	2	40	50	770	1	1	1	1	1	132	2.0	2.40	2.40.50	2.40.50.770	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	RecQ-mediated genome instability protein Rmi1, C-terminal domain	1
+3nswA00	2	40	50	780	1	1	1	1	1	106	1.75	2.40	2.40.50	2.40.50.780	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+3ntkB01	2	40	50	790	1	1	1	1	1	86	1.8	2.40	2.40.50	2.40.50.790	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+3nwsA01	2	40	50	800	1	1	1	2	1	141	2.5	2.40	2.40.50	2.40.50.800	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+3rmhB00	2	40	50	810	1	1	1	1	1	133	1.9	2.40	2.40.50	2.40.50.810	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		2
+4ckbD03	2	40	50	830	1	1	1	1	1	134	2.8	2.40	2.40.50	2.40.50.830	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+4egvA02	2	40	50	840	1	1	1	1	1	75	2.71	2.40	2.40.50	2.40.50.840	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+4hceA00	2	40	50	860	1	1	1	1	1	129	2.3	2.40	2.40.50	2.40.50.860	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+4hspA00	2	40	50	870	1	1	1	1	1	147	2.45	2.40	2.40.50	2.40.50.870	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Protein of unknown function (DUF3299)	1
+4ifdI01	2	40	50	880	1	1	1	1	1	86	2.81	2.40	2.40.50	2.40.50.880	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+5ygbA01	2	40	50	90	2	1	1	1	1	133	1.4	2.40	2.40.50	2.40.50.90	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		10
+3x3nA04	2	40	50	910	1	1	1	2	1	88	2.0	2.40	2.40.50	2.40.50.910	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Type VII secretion system EccB, repeat 3 domain	1
+1mbyA00	2	40	50	930	1	1	1	1	1	75	2.0	2.40	2.40.50	2.40.50.930	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+2i46A00	2	40	50	960	1	1	1	1	1	152	2.7	2.40	2.40.50	2.40.50.960	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+2iw3A05	2	40	50	990	1	1	1	1	1	102	2.4	2.40	2.40.50	2.40.50.990	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1
+4p25D01	2	40	510	10	1	4	1	1	1	194	1.5	2.40	2.40.510	2.40.510.10	Beta Barrel	Nucleoplasmin-like/VP (viral coat and capsid proteins)	Positive stranded ssRNA viruses	3
+1bxoA01	2	40	70	10	5	1	1	1	1	165	0.95	2.40	2.40.70	2.40.70.10	Beta Barrel	Cathepsin D, subunit A; domain 1	Acid Proteases	40
+3eniC00	2	50	10	10	1	1	2	2	1	357	2.2	2.50	2.50.10	2.50.10.10	Clam	Bacteriochlorophyll-a Protein	Bacteriochlorophyll A	1
+3buuB00	2	50	20	10	3	1	1	1	1	214	1.2	2.50	2.50.20	2.50.20.10	Clam	outer membrane lipoprotein receptor (LolB), chain A	Lipoprotein localisation LolA/LolB/LppX	11
+4qa8A00	2	50	20	20	1	1	1	1	1	210	1.1	2.50	2.50.20	2.50.20.20	Clam	outer membrane lipoprotein receptor (LolB), chain A		3
+2zf3C00	2	50	20	30	1	1	1	2	1	182	2.0	2.50	2.50.20	2.50.20.30	Clam	outer membrane lipoprotein receptor (LolB), chain A		1
+4eg9A00	2	50	20	40	1	1	1	2	1	226	1.9	2.50	2.50.20	2.50.20.40	Clam	outer membrane lipoprotein receptor (LolB), chain A		1
+2y69F00	2	60	11	10	1	1	1	2	1	93	1.95	2.60	2.60.11	2.60.11.10	Sandwich	Cytochrome C Oxidase; Chain F	Cytochrome c oxidase, subunit Vb	1
+3gd0A01	2	60	110	10	3	1	1	1	1	250	1.62	2.60	2.60.110	2.60.110.10	Sandwich	Thaumatin	Thaumatin	5
+3eo6A00	2	60	120	10	47	1	1	1	1	101	0.97	2.60	2.60.120	2.60.120.10	Sandwich	Jelly Rolls	Jelly Rolls	196
+4ae2B02	2	60	120	1000	1	1	1	1	1	169	1.68	2.60	2.60.120	2.60.120.1000	Sandwich	Jelly Rolls		1
+4dmiA02	2	60	120	1010	1	1	1	1	1	137	1.5	2.60	2.60.120	2.60.120.1010	Sandwich	Jelly Rolls		1
+2g9gA00	2	60	120	1020	1	1	1	2	1	189	2.0	2.60	2.60.120	2.60.120.1020	Sandwich	Jelly Rolls	PAW domain	1
+4ohvA01	2	60	120	1030	1	1	1	2	1	80	2.3	2.60	2.60.120	2.60.120.1030	Sandwich	Jelly Rolls	Clp1, DNA binding domain	2
+2qkdA02	2	60	120	1040	1	1	1	1	1	140	2.0	2.60	2.60.120	2.60.120.1040	Sandwich	Jelly Rolls	ZPR1, A/B domain	2
+3am2A02	2	60	120	1050	1	1	2	1	1	117	2.51	2.60	2.60.120	2.60.120.1050	Sandwich	Jelly Rolls		1
+2vngA00	2	60	120	1060	1	1	1	1	1	171	1.4	2.60	2.60.120	2.60.120.1060	Sandwich	Jelly Rolls	NPCBM/NEW2 domain	2
+2ypjA00	2	60	120	1070	1	1	2	2	1	122	2.35	2.60	2.60.120	2.60.120.1070	Sandwich	Jelly Rolls		1
+2zoeB02	2	60	120	1080	1	1	1	2	1	151	2.6	2.60	2.60.120	2.60.120.1080	Sandwich	Jelly Rolls		1
+3rwnB00	2	60	120	1120	1	1	1	1	1	154	1.0	2.60	2.60.120	2.60.120.1120	Sandwich	Jelly Rolls	Sf6-type phage tail needle knob	1
+3kd4A03	2	60	120	1130	1	1	1	1	1	135	2.0	2.60	2.60.120	2.60.120.1130	Sandwich	Jelly Rolls		1
+3m7aA01	2	60	120	1140	1	1	1	1	1	131	1.22	2.60	2.60.120	2.60.120.1140	Sandwich	Jelly Rolls	Protein of unknown function DUF192	2
+3rj2X00	2	60	120	1150	1	1	1	1	1	133	2.2	2.60	2.60.120	2.60.120.1150	Sandwich	Jelly Rolls		1
+3w9aA00	2	60	120	1160	1	2	1	3	1	234	1.99	2.60	2.60.120	2.60.120.1160	Sandwich	Jelly Rolls		1
+3zn6A01	2	60	120	1170	1	1	1	1	1	134	1.53	2.60	2.60.120	2.60.120.1170	Sandwich	Jelly Rolls		1
+3zn4A00	2	60	120	1180	1	1	1	1	1	149	1.26	2.60	2.60.120	2.60.120.1180	Sandwich	Jelly Rolls		1
+4ag4A02	2	60	120	1190	1	1	1	1	1	182	2.8	2.60	2.60.120	2.60.120.1190	Sandwich	Jelly Rolls		1
+4aw7A03	2	60	120	1200	1	1	1	1	1	122	1.33	2.60	2.60.120	2.60.120.1200	Sandwich	Jelly Rolls		1
+4w6yA00	2	60	120	1210	1	1	1	1	1	146	1.57	2.60	2.60.120	2.60.120.1210	Sandwich	Jelly Rolls		1
+2vovA00	2	60	120	1220	2	1	1	1	1	289	1.35	2.60	2.60.120	2.60.120.1220	Sandwich	Jelly Rolls		2
+4dnyA00	2	60	120	1230	1	1	1	1	1	109	1.61	2.60	2.60.120	2.60.120.1230	Sandwich	Jelly Rolls		5
+4es8B01	2	60	120	1240	1	1	1	1	1	196	1.58	2.60	2.60.120	2.60.120.1240	Sandwich	Jelly Rolls		1
+4fcaA01	2	60	120	1250	1	1	1	1	1	107	2.06	2.60	2.60.120	2.60.120.1250	Sandwich	Jelly Rolls	Peptidase M60, enhancin-like domain 1	1
+4h3wA02	2	60	120	1260	1	1	1	1	1	141	1.87	2.60	2.60.120	2.60.120.1260	Sandwich	Jelly Rolls		1
+4hfsA00	2	60	120	1270	1	1	1	1	1	200	1.55	2.60	2.60.120	2.60.120.1270	Sandwich	Jelly Rolls		1
+6mw4A01	2	60	120	1290	1	1	1	1	1	130	1.55	2.60	2.60.120	2.60.120.1290	Sandwich	Jelly Rolls		2
+4il7A00	2	60	120	1300	1	1	1	1	1	85	1.4	2.60	2.60.120	2.60.120.1300	Sandwich	Jelly Rolls		1
+4indA02	2	60	120	1310	1	1	1	1	1	112	1.8	2.60	2.60.120	2.60.120.1310	Sandwich	Jelly Rolls		1
+4indA01	2	60	120	1320	1	1	1	1	1	146	1.8	2.60	2.60.120	2.60.120.1320	Sandwich	Jelly Rolls		1
+4indA03	2	60	120	1330	1	1	1	1	1	119	1.8	2.60	2.60.120	2.60.120.1330	Sandwich	Jelly Rolls		1
+4jqrA00	2	60	120	1350	1	1	1	1	1	218	2.05	2.60	2.60.120	2.60.120.1350	Sandwich	Jelly Rolls	Protein of unknown function DUF4465	2
+4k7jA02	2	60	120	1360	1	1	1	1	1	123	1.97	2.60	2.60.120	2.60.120.1360	Sandwich	Jelly Rolls		1
+4kh9A03	2	60	120	1370	1	1	1	1	1	111	2.0	2.60	2.60.120	2.60.120.1370	Sandwich	Jelly Rolls		1
+4kncA02	2	60	120	1380	1	1	1	1	1	117	2.14	2.60	2.60.120	2.60.120.1380	Sandwich	Jelly Rolls	C-terminal carbohydrate-binding module	1
+4kq7A01	2	60	120	1390	1	1	1	1	1	156	1.62	2.60	2.60.120	2.60.120.1390	Sandwich	Jelly Rolls	Protein of unknown function DUF2961	2
+4l9bA02	2	60	120	1400	1	1	1	1	1	213	1.75	2.60	2.60.120	2.60.120.1400	Sandwich	Jelly Rolls	Viral head domain of polysaccharide receptor-binding protein-like	1
+4lr4A01	2	60	120	1420	1	1	1	1	1	174	2.43	2.60	2.60.120	2.60.120.1420	Sandwich	Jelly Rolls		1
+4lr4A02	2	60	120	1430	1	1	1	1	1	165	2.43	2.60	2.60.120	2.60.120.1430	Sandwich	Jelly Rolls		1
+4m0hA01	2	60	120	1440	1	1	2	1	1	133	2.5	2.60	2.60.120	2.60.120.1440	Sandwich	Jelly Rolls		1
+1dgwX00	2	60	120	1450	1	1	1	1	1	76	1.7	2.60	2.60.120	2.60.120.1450	Sandwich	Jelly Rolls		1
+2pn5A08	2	60	120	1540	2	1	1	1	1	111	2.7	2.60	2.60.120	2.60.120.1540	Sandwich	Jelly Rolls		1
+2xjpA01	2	60	120	1560	1	1	1	1	1	224	0.95	2.60	2.60.120	2.60.120.1560	Sandwich	Jelly Rolls		4
+4r4xA02	2	60	120	1570	1	1	1	1	1	188	1.9	2.60	2.60.120	2.60.120.1570	Sandwich	Jelly Rolls	Peptide-N-glycosidase F, N-terminal domain	2
+3u07A02	2	60	120	1600	1	1	1	1	1	115	2.08	2.60	2.60.120	2.60.120.1600	Sandwich	Jelly Rolls		1
+4c91A04	2	60	120	1620	1	1	1	1	1	189	2.14	2.60	2.60.120	2.60.120.1620	Sandwich	Jelly Rolls		1
+2xvoB00	2	60	120	1670	1	1	1	1	1	181	2.08	2.60	2.60.120	2.60.120.1670	Sandwich	Jelly Rolls		1
+4m0wA03	2	60	120	1680	1	1	1	1	1	137	1.4	2.60	2.60.120	2.60.120.1680	Sandwich	Jelly Rolls		3
+3wa5B00	2	60	120	1690	1	1	1	2	1	124	1.9	2.60	2.60.120	2.60.120.1690	Sandwich	Jelly Rolls		1
+1qhdA01	2	60	120	170	1	1	1	1	1	170	1.95	2.60	2.60.120	2.60.120.170	Sandwich	Jelly Rolls		3
+3vgiA00	2	60	120	180	11	1	1	1	1	270	1.07	2.60	2.60.120	2.60.120.180	Sandwich	Jelly Rolls	Glycoside hydrolase family 11/12, catalytic domain	12
+1hx6A02	2	60	120	20	29	1	1	1	1	141	1.65	2.60	2.60.120	2.60.120.20	Sandwich	Jelly Rolls		43
+3zsjA00	2	60	120	200	38	1	1	1	1	138	0.86	2.60	2.60.120	2.60.120.200	Sandwich	Jelly Rolls		131
+4oq8A00	2	60	120	220	1	1	1	1	1	144	1.45	2.60	2.60.120	2.60.120.220	Sandwich	Jelly Rolls	Satellite virus coat domain	2
+1yi9A02	2	60	120	230	1	1	1	2	1	137	1.7	2.60	2.60.120	2.60.120.230	Sandwich	Jelly Rolls		4
+1accA02	2	60	120	240	1	1	1	7	1	191	2.1	2.60	2.60.120	2.60.120.240	Sandwich	Jelly Rolls	Protective antigen, heptamerisation domain	1
+1w0nA00	2	60	120	260	30	1	1	1	1	120	0.8	2.60	2.60.120	2.60.120.260	Sandwich	Jelly Rolls	Galactose-binding domain-like	171
+6nwmA01	2	60	120	280	2	1	1	2	1	155	2.11	2.60	2.60.120	2.60.120.280	Sandwich	Jelly Rolls	Regulatory protein AraC	2
+1nziA01	2	60	120	290	2	1	1	1	1	114	1.5	2.60	2.60.120	2.60.120.290	Sandwich	Jelly Rolls	Spermadhesin, CUB domain	11
+1yi9A01	2	60	120	310	1	1	1	1	1	156	1.7	2.60	2.60.120	2.60.120.310	Sandwich	Jelly Rolls	Copper type II, ascorbate-dependent monooxygenase, N-terminal domain	2
+1ig0A02	2	60	120	320	2	1	1	1	1	130	1.8	2.60	2.60.120	2.60.120.320	Sandwich	Jelly Rolls	Thiamin pyrophosphokinase, thiamin-binding domain	3
+1odmA00	2	60	120	330	4	1	1	1	1	329	1.15	2.60	2.60.120	2.60.120.330	Sandwich	Jelly Rolls	B-lactam Antibiotic, Isopenicillin N Synthase; Chain	17
+1nlqE00	2	60	120	340	1	1	1	1	1	98	1.5	2.60	2.60.120	2.60.120.340	Sandwich	Jelly Rolls	Nucleoplasmin core domain	3
+1s4cC00	2	60	120	370	1	1	1	1	1	147	2.2	2.60	2.60.120	2.60.120.370	Sandwich	Jelly Rolls	YhcH/YjgK/YiaL	1
+1nqjB00	2	60	120	380	1	1	1	1	1	115	1.0	2.60	2.60.120	2.60.120.380	Sandwich	Jelly Rolls		12
+1f35A00	2	60	120	390	1	1	1	1	1	157	2.3	2.60	2.60.120	2.60.120.390	Sandwich	Jelly Rolls	Olfactory marker	1
+2wnvD00	2	60	120	40	3	1	1	1	1	134	1.25	2.60	2.60.120	2.60.120.40	Sandwich	Jelly Rolls		25
+2bv4A00	2	60	120	400	1	2	1	1	1	113	1.0	2.60	2.60.120	2.60.120.400	Sandwich	Jelly Rolls	Calcium-mediated lectin	2
+1jmuB04	2	60	120	420	1	1	1	1	1	207	2.8	2.60	2.60.120	2.60.120.420	Sandwich	Jelly Rolls	Membrane penetration protein mu1, Chain B, domain 4	1
+1gwmA00	2	60	120	430	1	1	1	3	1	153	1.15	2.60	2.60.120	2.60.120.430	Sandwich	Jelly Rolls	Galactose-binding lectin	15
+1vmfC00	2	60	120	460	1	2	1	1	1	135	1.46	2.60	2.60.120	2.60.120.460	Sandwich	Jelly Rolls	YjbQ-like	3
+1xsqA00	2	60	120	480	1	2	1	2	1	152	1.6	2.60	2.60.120	2.60.120.480	Sandwich	Jelly Rolls	Ureidoglycolate hydrolase	1
+1pm4A00	2	60	120	510	1	1	1	1	1	117	1.75	2.60	2.60.120	2.60.120.510	Sandwich	Jelly Rolls	Mitogen Ypm	1
+1x8mA01	2	60	120	520	1	1	1	3	1	122	2.6	2.60	2.60.120	2.60.120.520	Sandwich	Jelly Rolls	pectin degrading enzyme 5-keto 4- deoxyuronate isomerase, domain 1	1
+1y4wA02	2	60	120	560	3	1	1	1	1	162	1.55	2.60	2.60.120	2.60.120.560	Sandwich	Jelly Rolls	Exo-inulinase; domain 1	19
+4o65A00	2	60	120	570	1	1	1	1	1	153	1.8	2.60	2.60.120	2.60.120.570	Sandwich	Jelly Rolls	Particulate methane monooxygenase, b subunit. Chain: A, domain 1	2
+2f4lA01	2	60	120	580	1	1	1	1	1	147	2.5	2.60	2.60.120	2.60.120.580	Sandwich	Jelly Rolls	Acetamidase/Formamidase-like domains	1
+2iuwA00	2	60	120	590	2	1	1	1	1	204	1.5	2.60	2.60.120	2.60.120.590	Sandwich	Jelly Rolls	Alpha-ketoglutarate-dependent dioxygenase AlkB-like	9
+2p3yA04	2	60	120	600	1	1	1	1	1	171	1.8	2.60	2.60.120	2.60.120.600	Sandwich	Jelly Rolls	Domain of unknown function DUF1214, C-terminal domain	1
+3bywC00	2	60	120	610	1	1	1	1	1	158	2.35	2.60	2.60.120	2.60.120.610	Sandwich	Jelly Rolls	arabinofuranosyltransferase like domain	1
+2rdqA00	2	60	120	620	1	1	1	1	1	265	1.31	2.60	2.60.120	2.60.120.620	Sandwich	Jelly Rolls	q2cbj1_9rhob like domain	36
+3cbnA00	2	60	120	630	1	1	1	1	1	142	1.63	2.60	2.60.120	2.60.120.630	Sandwich	Jelly Rolls	mth639 domain like	1
+1qexA02	2	60	120	640	1	1	1	1	1	103	2.3	2.60	2.60.120	2.60.120.640	Sandwich	Jelly Rolls	gp9	1
+3k2oA01	2	60	120	650	9	1	1	1	1	286	1.75	2.60	2.60.120	2.60.120.650	Sandwich	Jelly Rolls	Cupin	15
+2df7A02	2	60	120	660	1	1	1	1	1	140	2.6	2.60	2.60.120	2.60.120.660	Sandwich	Jelly Rolls	icosahedral virus	1
+1yq5A00	2	60	120	670	1	1	1	1	1	142	2.0	2.60	2.60.120	2.60.120.670	Sandwich	Jelly Rolls	Minor capsid protein.	1
+1o6uA02	2	60	120	680	1	1	3	4	1	104	2.05	2.60	2.60.120	2.60.120.680	Sandwich	Jelly Rolls	GOLD domain	2
+2pmwB02	2	60	120	690	1	1	1	3	1	208	2.3	2.60	2.60.120	2.60.120.690	Sandwich	Jelly Rolls	Proprotein convertase subtilisin/kexin type 9	2
+1s2kA00	2	60	120	700	1	2	1	1	1	199	2.0	2.60	2.60.120	2.60.120.700	Sandwich	Jelly Rolls	Peptidase G1	1
+2vvdA00	2	60	120	720	1	1	1	2	1	161	2.26	2.60	2.60.120	2.60.120.720	Sandwich	Jelly Rolls		1
+2vvfA01	2	60	120	730	1	1	1	1	1	141	2.5	2.60	2.60.120	2.60.120.730	Sandwich	Jelly Rolls		2
+2zx2A01	2	60	120	740	1	1	2	1	1	96	1.8	2.60	2.60.120	2.60.120.740	Sandwich	Jelly Rolls	Rhamnose-binding lectin domain (RBL)	1
+3gf6A00	2	60	120	750	1	1	1	1	1	214	1.69	2.60	2.60.120	2.60.120.750	Sandwich	Jelly Rolls	Protein of unknown function DUF3845	1
+2wq4A01	2	60	120	760	1	1	1	1	1	127	1.42	2.60	2.60.120	2.60.120.760	Sandwich	Jelly Rolls		1
+2vveA01	2	60	120	770	1	1	1	1	1	93	1.77	2.60	2.60.120	2.60.120.770	Sandwich	Jelly Rolls		1
+4fo9A01	2	60	120	780	1	1	2	1	1	144	2.39	2.60	2.60.120	2.60.120.780	Sandwich	Jelly Rolls	PINIT domain	2
+3nkgA00	2	60	120	790	1	1	1	1	1	168	2.0	2.60	2.60.120	2.60.120.790	Sandwich	Jelly Rolls		1
+4mloA01	2	60	120	810	1	1	1	1	1	159	1.65	2.60	2.60.120	2.60.120.810	Sandwich	Jelly Rolls		1
+3gbwA00	2	60	120	820	1	1	1	1	1	159	1.32	2.60	2.60.120	2.60.120.820	Sandwich	Jelly Rolls	PHR domain	3
+3ghmA03	2	60	120	830	1	1	1	1	1	142	2.6	2.60	2.60.120	2.60.120.830	Sandwich	Jelly Rolls		1
+2x8kA03	2	60	120	860	1	1	1	1	1	111	2.95	2.60	2.60.120	2.60.120.860	Sandwich	Jelly Rolls		1
+3ecqA01	2	60	120	870	1	1	1	1	1	183	2.9	2.60	2.60.120	2.60.120.870	Sandwich	Jelly Rolls		1
+2wzpP03	2	60	120	880	1	1	1	1	1	127	2.6	2.60	2.60.120	2.60.120.880	Sandwich	Jelly Rolls		1
+3hbzA02	2	60	120	890	1	2	1	1	1	240	2.05	2.60	2.60.120	2.60.120.890	Sandwich	Jelly Rolls	BT2081, beta-jelly-roll domain	1
+5c33A00	2	60	120	920	1	1	1	1	1	179	1.21	2.60	2.60.120	2.60.120.920	Sandwich	Jelly Rolls	SPRY domain	17
+3ptyA02	2	60	120	940	1	1	1	1	1	178	2.0	2.60	2.60.120	2.60.120.940	Sandwich	Jelly Rolls	EmbC, C-terminal domain, subdomain 2	1
+5j09A00	2	60	120	950	1	1	1	1	1	171	2.0	2.60	2.60.120	2.60.120.950	Sandwich	Jelly Rolls	Circovirus capsid protein	2
+7u6rA01	2	60	120	960	3	1	1	1	1	268	2.5	2.60	2.60.120	2.60.120.960	Sandwich	Jelly Rolls	Spike glycoprotein, N-terminal domain	1
+5vqfD01	2	60	120	970	1	1	1	1	1	226	2.9	2.60	2.60.120	2.60.120.970	Sandwich	Jelly Rolls		1
+3zx7A01	2	60	120	980	1	1	1	1	1	156	2.84	2.60	2.60.120	2.60.120.980	Sandwich	Jelly Rolls		1
+4a7kA02	2	60	120	990	1	1	1	1	1	301	2.0	2.60	2.60.120	2.60.120.990	Sandwich	Jelly Rolls		1
+1dmhA00	2	60	130	10	5	3	1	1	1	309	1.7	2.60	2.60.130	2.60.130.10	Sandwich	Protocatechuate 3,4-Dioxygenase, subunit A	Aromatic compound dioxygenase	6
+2e5yA01	2	60	15	10	1	1	1	1	1	88	1.92	2.60	2.60.15	2.60.15.10	Sandwich	ATP Synthase; domain 1	F0F1 ATP synthase delta/epsilon subunit, N-terminal	5
+3s7vC00	2	60	175	10	3	2	1	1	1	268	2.55	2.60	2.60.175	2.60.175.10	Sandwich	Polyomavirus Vp1; Chain A	Capsid protein VP1,Polyomavirus	1
+4iauA01	2	60	20	10	5	1	1	1	1	76	0.99	2.60	2.60.20	2.60.20.10	Sandwich	Gamma-B Crystallin; domain 1	Crystallins	16
+3ujzA03	2	60	20	40	1	1	1	1	1	98	2.5	2.60	2.60.20	2.60.20.40	Sandwich	Gamma-B Crystallin; domain 1		1
+4r9pA00	2	60	200	10	1	1	1	1	1	210	1.59	2.60	2.60.200	2.60.200.10	Sandwich	Tumour Suppressor Smad4		6
+5e50A01	2	60	200	20	4	1	1	2	1	100	1.38	2.60	2.60.200	2.60.200.20	Sandwich	Tumour Suppressor Smad4		24
+1z0sA02	2	60	200	30	2	1	1	1	1	125	1.7	2.60	2.60.200	2.60.200.30	Sandwich	Tumour Suppressor Smad4	Probable inorganic polyphosphate/atp-NAD kinase; domain 2	7
+2bonA02	2	60	200	40	1	1	1	1	1	149	1.9	2.60	2.60.200	2.60.200.40	Sandwich	Tumour Suppressor Smad4		5
+4a4yA01	2	60	200	50	1	1	1	1	1	98	1.57	2.60	2.60.200	2.60.200.50	Sandwich	Tumour Suppressor Smad4		1
+4ku0D00	2	60	200	60	1	1	1	1	1	96	1.15	2.60	2.60.200	2.60.200.60	Sandwich	Tumour Suppressor Smad4		2
+3a5pA00	2	60	200	70	1	1	1	1	1	103	1.82	2.60	2.60.200	2.60.200.70	Sandwich	Tumour Suppressor Smad4		1
+4ca1B02	2	60	210	10	5	1	1	1	1	132	1.58	2.60	2.60.210	2.60.210.10	Sandwich	Apoptosis, Tumor Necrosis Factor Receptor Associated Protein 2; Chain A	Apoptosis, Tumor Necrosis Factor Receptor Associated Protein 2; Chain A	7
+4d6gA03	2	60	220	10	2	1	1	1	1	130	1.24	2.60	2.60.220	2.60.220.10	Sandwich	Chondroitinase Ac; Chain A, domain 3	Polysaccharide lyase family 8-like, C-terminal	10
+3u7vA02	2	60	220	20	1	2	1	1	1	139	1.8	2.60	2.60.220	2.60.220.20	Sandwich	Chondroitinase Ac; Chain A, domain 3	putative beta-Galactosidase from caulobacter crescentus	1
+3f59D00	2	60	220	30	1	1	1	1	1	154	2.0	2.60	2.60.220	2.60.220.30	Sandwich	Chondroitinase Ac; Chain A, domain 3		2
+4dlqA03	2	60	220	50	1	1	1	1	1	198	1.85	2.60	2.60.220	2.60.220.50	Sandwich	Chondroitinase Ac; Chain A, domain 3		3
+1cq3A00	2	60	240	10	1	1	1	1	1	224	1.85	2.60	2.60.240	2.60.240.10	Sandwich	Viral Chemokine Inhibitor; Chain A	Major secreted virus protein	2
+3on9A00	2	60	240	20	1	1	1	1	1	160	1.57	2.60	2.60.240	2.60.240.20	Sandwich	Viral Chemokine Inhibitor; Chain A		1
+4hkjD00	2	60	240	30	1	1	1	1	1	183	3.0	2.60	2.60.240	2.60.240.30	Sandwich	Viral Chemokine Inhibitor; Chain A		1
+1gmuA02	2	60	260	20	2	1	1	1	1	71	1.5	2.60	2.60.260	2.60.260.20	Sandwich	HSP40/DNAj peptide-binding domain	Urease metallochaperone UreE, N-terminal domain	13
+3c5xC00	2	60	260	50	1	1	1	1	1	81	2.2	2.60	2.60.260	2.60.260.50	Sandwich	HSP40/DNAj peptide-binding domain	Flavivirus polyprotein propeptide domain	1
+1x99A00	2	60	270	20	2	2	2	1	1	141	1.4	2.60	2.60.270	2.60.270.20	Sandwich	Mutm (Fpg) Protein; Chain: A, domain 2	Cytolysin/lectin	2
+3a57A00	2	60	270	30	1	1	1	1	1	154	1.5	2.60	2.60.270	2.60.270.30	Sandwich	Mutm (Fpg) Protein; Chain: A, domain 2	Vibrio parahaemolyticus thermostable direct hemolysin	1
+4oebA00	2	60	270	50	1	1	2	1	1	134	1.85	2.60	2.60.270	2.60.270.50	Sandwich	Mutm (Fpg) Protein; Chain: A, domain 2		2
+3s6pA03	2	60	270	70	1	1	1	1	1	142	2.5	2.60	2.60.270	2.60.270.70	Sandwich	Mutm (Fpg) Protein; Chain: A, domain 2		2
+1nc7A00	2	60	290	11	1	1	1	1	1	110	1.55	2.60	2.60.290	2.60.290.11	Sandwich	Hypothetical Protein Tm1070; Chain: A	TM1070-like	2
+4h3wA01	2	60	290	20	1	1	1	1	1	112	1.87	2.60	2.60.290	2.60.290.20	Sandwich	Hypothetical Protein Tm1070; Chain: A	Protein of unknown function (DUF4621), C-terminal domain	1
+1maeL00	2	60	30	10	2	1	1	84	1	124	2.8	2.60	2.60.30	2.60.30.10	Sandwich	Electron Transport Ethylamine Dehydrogenase	Methylamine/Aralkylamine dehydrogenase light chain	1
+2qgoA00	2	60	300	12	2	1	1	1	1	114	2.04	2.60	2.60.300	2.60.300.12	Sandwich	Hypothetical Protein Aq_1857; Chain: A;	HesB-like domain	4
+1js8B02	2	60	310	10	1	1	1	1	1	105	2.3	2.60	2.60.310	2.60.310.10	Sandwich	Hemocyanin; Chain: A, domain 2	Haemocyanin C-terminal domain	1
+3w6wB02	2	60	310	20	1	1	1	1	1	136	1.39	2.60	2.60.310	2.60.310.20	Sandwich	Hemocyanin; Chain: A, domain 2		1
+3ld7A00	2	60	320	10	1	1	1	1	1	85	1.55	2.60	2.60.320	2.60.320.10	Sandwich	mini-chromosome maintenance (MCM) complex, domain 2	N-utilization substance G protein NusG, insert domain	4
+2yq2A01	2	60	320	20	1	1	1	1	1	88	2.58	2.60	2.60.320	2.60.320.20	Sandwich	mini-chromosome maintenance (MCM) complex, domain 2	Pestivirus envelope glycoprotein E2, domain A	1
+4a0tA03	2	60	320	30	1	1	1	1	1	90	1.9	2.60	2.60.320	2.60.320.30	Sandwich	mini-chromosome maintenance (MCM) complex, domain 2		1
+1n7vA02	2	60	330	10	1	1	1	1	1	123	2.2	2.60	2.60.330	2.60.330.10	Sandwich	receptor-binding protein prd1-p2, domain 2	receptor-binding protein prd1-p2, domain 2	1
+2qxlB05	2	60	34	10	7	1	2	1	1	127	2.41	2.60	2.60.34	2.60.34.10	Sandwich	Substrate Binding Domain Of DNAk; Chain A, domain 1	Substrate Binding Domain Of DNAk; Chain A, domain 1	2
+5r0dB01	2	60	34	20	1	1	1	1	1	143	1.27	2.60	2.60.34	2.60.34.20	Sandwich	Substrate Binding Domain Of DNAk; Chain A, domain 1		1
+4mqdA00	2	60	34	30	1	1	1	1	1	129	2.16	2.60	2.60.34	2.60.34.30	Sandwich	Substrate Binding Domain Of DNAk; Chain A, domain 1	Competence, DNA-entry nuclease inhibitor, ComJ	1
+1n7zA01	2	60	340	10	1	1	1	1	1	155	2.0	2.60	2.60.340	2.60.340.10	Sandwich	baseplate structural protein gp8, domain 1	baseplate structural protein gp8, domain 1	1
+6nzsA01	2	60	350	10	2	1	1	1	1	203	1.4	2.60	2.60.350	2.60.350.10	Sandwich	Dex49a from penicillium minioluteum complex, domain 1	Dextranase, N-terminal	3
+3og2A03	2	60	390	10	1	1	1	1	1	89	1.2	2.60	2.60.390	2.60.390.10	Sandwich	beta-galactosidase, domain 3	Beta-galactosidase, domain 3	2
+1u2hA00	2	60	40	10	8	1	1	1	1	96	0.96	2.60	2.60.40	2.60.40.10	Sandwich	Immunoglobulin-like	Immunoglobulins	702
+1f00I02	2	60	40	1080	2	1	1	1	1	89	1.9	2.60	2.60.40	2.60.40.1080	Sandwich	Immunoglobulin-like		5
+3bfqG00	2	60	40	1090	2	1	1	3	1	132	1.34	2.60	2.60.40	2.60.40.1090	Sandwich	Immunoglobulin-like	Fimbrial-type adhesion domain	12
+3v0dA02	2	60	40	1110	2	1	1	1	1	143	1.1	2.60	2.60.40	2.60.40.1110	Sandwich	Immunoglobulin-like		7
+5aq0B00	2	60	40	1120	1	1	1	1	1	82	0.95	2.60	2.60.40	2.60.40.1120	Sandwich	Immunoglobulin-like	Carboxypeptidase-like, regulatory domain	10
+4j3vA01	2	60	40	1130	2	1	1	1	1	110	1.45	2.60	2.60.40	2.60.40.1130	Sandwich	Immunoglobulin-like	Rab geranylgeranyltransferase alpha-subunit, insert domain	4
+2x9zA02	2	60	40	1140	1	1	1	1	1	113	1.3	2.60	2.60.40	2.60.40.1140	Sandwich	Immunoglobulin-like	Collagen-binding surface protein Cna, B-type domain	9
+2g30A01	2	60	40	1150	1	1	1	1	1	117	1.6	2.60	2.60.40	2.60.40.1150	Sandwich	Immunoglobulin-like		1
+3l81A01	2	60	40	1170	2	1	1	1	1	140	1.6	2.60	2.60.40	2.60.40.1170	Sandwich	Immunoglobulin-like	Mu homology domain, subdomain B	5
+2e4tA01	2	60	40	1180	18	1	1	1	1	121	0.96	2.60	2.60.40	2.60.40.1180	Sandwich	Immunoglobulin-like	Golgi alpha-mannosidase II	137
+2ivfC00	2	60	40	1190	1	1	1	1	1	214	1.88	2.60	2.60.40	2.60.40.1190	Sandwich	Immunoglobulin-like		4
+1im3D00	2	60	40	1200	1	1	1	1	1	95	2.2	2.60	2.60.40	2.60.40.1200	Sandwich	Immunoglobulin-like		1
+4qi3A00	2	60	40	1210	1	1	1	1	1	207	1.4	2.60	2.60.40	2.60.40.1210	Sandwich	Immunoglobulin-like	Cellobiose dehydrogenase, cytochrome domain	3
+3bc9A01	2	60	40	1220	2	1	1	1	1	93	1.35	2.60	2.60.40	2.60.40.1220	Sandwich	Immunoglobulin-like		11
+1kyfA01	2	60	40	1230	2	1	1	1	1	134	1.22	2.60	2.60.40	2.60.40.1230	Sandwich	Immunoglobulin-like	Gamma-adaptin ear (GAE) domain	4
+1lmiA00	2	60	40	1240	1	1	1	1	1	131	1.5	2.60	2.60.40	2.60.40.1240	Sandwich	Immunoglobulin-like		3
+1jzdC00	2	60	40	1250	1	1	1	3	1	118	2.3	2.60	2.60.40	2.60.40.1250	Sandwich	Immunoglobulin-like	Thiol:disulfide interchange protein DsbD, N-terminal domain	1
+1ifrA00	2	60	40	1260	1	1	1	5	1	113	1.4	2.60	2.60.40	2.60.40.1260	Sandwich	Immunoglobulin-like	Lamin Tail domain	1
+1o75A04	2	60	40	1270	1	1	1	1	1	82	1.95	2.60	2.60.40	2.60.40.1270	Sandwich	Immunoglobulin-like	Penicillin-binding protein Tp47, domain D	1
+2y7lA01	2	60	40	1280	3	1	2	1	1	161	1.49	2.60	2.60.40	2.60.40.1280	Sandwich	Immunoglobulin-like		11
+3irpX02	2	60	40	1290	4	1	1	1	1	148	1.5	2.60	2.60.40	2.60.40.1290	Sandwich	Immunoglobulin-like		10
+1o75A03	2	60	40	1300	1	1	1	1	1	128	1.95	2.60	2.60.40	2.60.40.1300	Sandwich	Immunoglobulin-like	Penicillin-binding protein Tp47, domain C	1
+2wnkA01	2	60	40	1320	2	1	1	1	1	117	1.55	2.60	2.60.40	2.60.40.1320	Sandwich	Immunoglobulin-like	SRS domain	6
+1mkfA01	2	60	40	1330	1	1	1	1	1	199	2.1	2.60	2.60.40	2.60.40.1330	Sandwich	Immunoglobulin-like		1
+1mkfA02	2	60	40	1340	1	1	1	1	1	172	2.1	2.60	2.60.40	2.60.40.1340	Sandwich	Immunoglobulin-like	Chemokine-binding protein M3-like	1
+3bvxA05	2	60	40	1360	1	1	1	1	1	96	1.1	2.60	2.60.40	2.60.40.1360	Sandwich	Immunoglobulin-like		3
+1j8rA00	2	60	40	1370	1	1	1	2	1	193	1.8	2.60	2.60.40	2.60.40.1370	Sandwich	Immunoglobulin-like	Bacterial adhesin receptor binding domain	1
+1lxmA04	2	60	40	1380	1	1	1	1	1	76	2.2	2.60	2.60.40	2.60.40.1380	Sandwich	Immunoglobulin-like	E set domains; domain 4	1
+1m6uA00	2	60	40	1390	1	1	1	2	1	265	2.3	2.60	2.60.40	2.60.40.1390	Sandwich	Immunoglobulin-like	NDT80 DNA-binding domain	1
+1n9pA00	2	60	40	1400	1	1	1	1	1	189	1.8	2.60	2.60.40	2.60.40.1400	Sandwich	Immunoglobulin-like	G protein-activated inward rectifier potassium channel 1	1
+1o9zA00	2	60	40	1410	1	1	2	2	1	170	1.75	2.60	2.60.40	2.60.40.1410	Sandwich	Immunoglobulin-like	Bacterial adhesins - F17c-type	1
+4hscX04	2	60	40	1430	1	2	1	1	1	110	2.1	2.60	2.60.40	2.60.40.1430	Sandwich	Immunoglobulin-like	Perfringolysin, domain 4	2
+3fcsA02	2	60	40	1460	2	1	1	1	1	154	2.55	2.60	2.60.40	2.60.40.1460	Sandwich	Immunoglobulin-like	Integrin domains. Chain A, domain 2	4
+5hdwA00	2	60	40	1470	2	1	1	1	1	131	2.0	2.60	2.60.40	2.60.40.1470	Sandwich	Immunoglobulin-like	ApaG domain	3
+1pzdA01	2	60	40	1480	1	1	2	1	1	156	2.31	2.60	2.60.40	2.60.40.1480	Sandwich	Immunoglobulin-like	Coatomer, gamma subunit, appendage domain	1
+1rocA00	2	60	40	1490	1	1	1	1	1	155	1.5	2.60	2.60.40	2.60.40.1490	Sandwich	Immunoglobulin-like	Histone chaperone ASF1-like	2
+2cm5A00	2	60	40	150	5	1	1	1	1	141	1.28	2.60	2.60.40	2.60.40.150	Sandwich	Immunoglobulin-like	C2 domain	35
+1uhvA01	2	60	40	1500	2	1	1	1	1	156	2.1	2.60	2.60.40	2.60.40.1500	Sandwich	Immunoglobulin-like	Glycosyl hydrolase domain; family 39	3
+1yukB01	2	60	40	1510	10	1	1	1	1	78	1.8	2.60	2.60.40	2.60.40.1510	Sandwich	Immunoglobulin-like	ntegrin, alpha v. Chain A, domain 3	8
+3wkyB03	2	60	40	1520	2	1	1	1	1	238	1.8	2.60	2.60.40	2.60.40.1520	Sandwich	Immunoglobulin-like	Hemocyanin, C-terminal domain	4
+3fcsA04	2	60	40	1530	1	1	1	1	1	169	2.55	2.60	2.60.40	2.60.40.1530	Sandwich	Immunoglobulin-like	ntegrin, alpha v. Chain A, domain 4	2
+1xakA00	2	60	40	1550	1	1	1	1	1	68	1.8	2.60	2.60.40	2.60.40.1550	Sandwich	Immunoglobulin-like	SARS coronavirus X4	1
+2axwA01	2	60	40	1570	1	1	1	1	1	118	1.05	2.60	2.60.40	2.60.40.1570	Sandwich	Immunoglobulin-like	Dr adhesin	2
+3rfrA03	2	60	40	1580	1	1	2	1	1	136	2.68	2.60	2.60.40	2.60.40.1580	Sandwich	Immunoglobulin-like	Particulate methane monooxygenase, b subunit. Chain: A, domain 3	2
+2hsiA01	2	60	40	1590	1	1	1	1	1	82	1.9	2.60	2.60.40	2.60.40.1590	Sandwich	Immunoglobulin-like	Peptidoglycan hydrolase domains	1
+2huhA01	2	60	40	1600	1	1	1	1	1	133	1.54	2.60	2.60.40	2.60.40.1600	Sandwich	Immunoglobulin-like	Smr-associated-like	1
+2p3yA03	2	60	40	1610	1	1	1	1	1	144	1.8	2.60	2.60.40	2.60.40.1610	Sandwich	Immunoglobulin-like	Domain of unknown function DUF1254	1
+4c47A01	2	60	40	1620	1	1	1	1	1	122	2.45	2.60	2.60.40	2.60.40.1620	Sandwich	Immunoglobulin-like	Lipoprotein YajI-like	1
+3fbqA01	2	60	40	1630	1	1	1	1	1	144	2.71	2.60	2.60.40	2.60.40.1630	Sandwich	Immunoglobulin-like	bacillus anthracis domain	1
+3fbqA02	2	60	40	1640	1	1	1	1	1	139	2.71	2.60	2.60.40	2.60.40.1640	Sandwich	Immunoglobulin-like	Conserved domain protein.	1
+1uunA01	2	60	40	1650	1	1	1	1	1	132	2.5	2.60	2.60.40	2.60.40.1650	Sandwich	Immunoglobulin-like	Porin MspA (Ig-like beta-sandwich domain)	1
+2zxeB02	2	60	40	1660	1	1	1	1	1	230	2.4	2.60	2.60.40	2.60.40.1660	Sandwich	Immunoglobulin-like	Na, k-atpase alpha subunit.	1
+2nutB03	2	60	40	1670	1	1	2	1	1	133	2.3	2.60	2.60.40	2.60.40.1670	Sandwich	Immunoglobulin-like	beta-sandwich domain of Sec23/24	4
+1qexA03	2	60	40	1680	1	1	1	1	1	114	2.3	2.60	2.60.40	2.60.40.1680	Sandwich	Immunoglobulin-like	4-oxalocrotonate tautomerase-like	1
+4gipD03	2	60	40	1690	1	1	1	1	1	57	2.0	2.60	2.60.40	2.60.40.1690	Sandwich	Immunoglobulin-like	Head and neck region of the ectodomain of NDV fusion glycoprotein	1
+2dewX02	2	60	40	1700	1	2	1	1	1	159	2.1	2.60	2.60.40	2.60.40.1700	Sandwich	Immunoglobulin-like	Protein-arginine deiminase, central domain	1
+1xf1A03	2	60	40	1710	1	1	1	1	1	129	1.9	2.60	2.60.40	2.60.40.1710	Sandwich	Immunoglobulin-like	Subtilisin-like superfamily	1
+3b34A01	2	60	40	1730	2	2	1	1	1	180	1.3	2.60	2.60.40	2.60.40.1730	Sandwich	Immunoglobulin-like	tricorn interacting facor f3 domain	11
+6t8iA01	2	60	40	1740	1	1	1	1	1	142	1.4	2.60	2.60.40	2.60.40.1740	Sandwich	Immunoglobulin-like	hypothetical protein (bacova_03559)	4
+3weoA01	2	60	40	1760	3	2	1	1	1	257	1.45	2.60	2.60.40	2.60.40.1760	Sandwich	Immunoglobulin-like	glycosyl hydrolase (family 31)	11
+4m4pA02	2	60	40	1770	1	1	1	1	1	59	2.08	2.60	2.60.40	2.60.40.1770	Sandwich	Immunoglobulin-like	ephrin a2 ectodomain	2
+1osyA00	2	60	40	1790	1	1	1	2	1	114	1.7	2.60	2.60.40	2.60.40.1790	Sandwich	Immunoglobulin-like	Fungal immunomodulatory protein Fve	1
+2g2nC00	2	60	40	180	3	2	1	1	1	112	1.65	2.60	2.60.40	2.60.40.180	Sandwich	Immunoglobulin-like	Transthyretin/hydroxyisourate hydrolase domain	5
+1r6vA01	2	60	40	1800	1	1	1	1	1	125	1.7	2.60	2.60.40	2.60.40.1800	Sandwich	Immunoglobulin-like		1
+2f0cA02	2	60	40	1830	1	1	1	1	1	104	1.65	2.60	2.60.40	2.60.40.1830	Sandwich	Immunoglobulin-like	Phage tail base-plate Siphoviridae RBP, head domain	2
+3b34A04	2	60	40	1840	2	1	1	1	1	102	1.3	2.60	2.60.40	2.60.40.1840	Sandwich	Immunoglobulin-like	Aminopeptidase N, middle-beta domain	4
+2iteA00	2	60	40	1850	1	1	1	4	1	119	1.6	2.60	2.60.40	2.60.40.1850	Sandwich	Immunoglobulin-like		5
+4n2kA01	2	60	40	1860	1	1	1	1	1	119	1.57	2.60	2.60.40	2.60.40.1860	Sandwich	Immunoglobulin-like	Protein-arginine deiminase, N-terminal domain	2
+3up1B01	2	60	40	1870	1	1	2	1	1	93	2.15	2.60	2.60.40	2.60.40.1870	Sandwich	Immunoglobulin-like		1
+3dtdD00	2	60	40	1880	1	1	1	1	1	145	2.35	2.60	2.60.40	2.60.40.1880	Sandwich	Immunoglobulin-like	Invasion associated locus B (IalB) protein	1
+3zjaA01	2	60	40	1890	1	1	1	1	1	106	1.48	2.60	2.60.40	2.60.40.1890	Sandwich	Immunoglobulin-like	PCu(A)C copper chaperone	1
+4fkeA03	2	60	40	1910	2	1	2	1	1	87	1.85	2.60	2.60.40	2.60.40.1910	Sandwich	Immunoglobulin-like		5
+1zldA00	2	60	40	1920	1	1	1	1	1	102	1.65	2.60	2.60.40	2.60.40.1920	Sandwich	Immunoglobulin-like	Proteinaceous host-selective toxin ToxA	1
+4kh9B02	2	60	40	1930	1	1	1	1	1	113	2.0	2.60	2.60.40	2.60.40.1930	Sandwich	Immunoglobulin-like	Macroglobulin (MG2) domain	9
+5hccB03	2	60	40	1940	2	1	1	1	1	121	2.59	2.60	2.60.40	2.60.40.1940	Sandwich	Immunoglobulin-like		3
+1yg9A01	2	60	40	1960	1	1	1	1	1	74	1.3	2.60	2.60.40	2.60.40.1960	Sandwich	Immunoglobulin-like		1
+3rlsB00	2	60	40	1970	3	1	1	1	1	144	1.7	2.60	2.60.40	2.60.40.1970	Sandwich	Immunoglobulin-like	YEATS domain	3
+2wy3B00	2	60	40	1990	1	1	1	1	1	137	1.8	2.60	2.60.40	2.60.40.1990	Sandwich	Immunoglobulin-like		1
+1ok0A00	2	60	40	20	1	1	1	1	1	74	0.93	2.60	2.60.40	2.60.40.20	Sandwich	Immunoglobulin-like	Alpha-amylase inhibitor	1
+4n3tA00	2	60	40	200	4	1	1	2	1	153	1.4	2.60	2.60.40	2.60.40.200	Sandwich	Immunoglobulin-like	Superoxide dismutase, copper/zinc binding domain	9
+2x12A01	2	60	40	2010	1	1	1	1	1	189	2.9	2.60	2.60.40	2.60.40.2010	Sandwich	Immunoglobulin-like		1
+3m86A00	2	60	40	2020	1	1	1	1	1	111	1.65	2.60	2.60.40	2.60.40.2020	Sandwich	Immunoglobulin-like		2
+3fq4B01	2	60	40	2030	2	1	1	1	1	116	1.49	2.60	2.60.40	2.60.40.2030	Sandwich	Immunoglobulin-like	CalX-beta domain	4
+2hb0B02	2	60	40	2040	2	1	1	1	1	178	2.3	2.60	2.60.40	2.60.40.2040	Sandwich	Immunoglobulin-like	CFA/I fimbrial subunit E, pilin domain	2
+2wb7A02	2	60	40	2050	1	1	1	1	1	155	2.6	2.60	2.60.40	2.60.40.2050	Sandwich	Immunoglobulin-like		1
+3hn5A02	2	60	40	2060	1	1	1	1	1	112	1.7	2.60	2.60.40	2.60.40.2060	Sandwich	Immunoglobulin-like		5
+2xetB00	2	60	40	2070	1	1	1	1	1	88	1.6	2.60	2.60.40	2.60.40.2070	Sandwich	Immunoglobulin-like	PapC, C-terminal domain	2
+2ccvA00	2	60	40	2080	1	1	1	1	1	99	1.3	2.60	2.60.40	2.60.40.2080	Sandwich	Immunoglobulin-like		3
+3gf8A02	2	60	40	2090	2	1	1	1	1	120	2.2	2.60	2.60.40	2.60.40.2090	Sandwich	Immunoglobulin-like		4
+3gf8A01	2	60	40	2100	2	1	1	1	1	154	2.2	2.60	2.60.40	2.60.40.2100	Sandwich	Immunoglobulin-like		4
+2ww8A02	2	60	40	2110	1	1	1	1	1	198	1.9	2.60	2.60.40	2.60.40.2110	Sandwich	Immunoglobulin-like		1
+2ra1A05	2	60	40	2120	1	1	1	1	1	86	2.41	2.60	2.60.40	2.60.40.2120	Sandwich	Immunoglobulin-like		1
+3d34B01	2	60	40	2130	1	1	1	1	1	168	1.8	2.60	2.60.40	2.60.40.2130	Sandwich	Immunoglobulin-like	F-spondin domain	2
+5n9bA01	2	60	40	2160	1	1	1	1	1	137	1.9	2.60	2.60.40	2.60.40.2160	Sandwich	Immunoglobulin-like	Interleukin-17 receptor A/B, fibronectin-III-like domain 1	1
+7me5A01	2	60	40	2170	2	1	1	1	1	134	2.0	2.60	2.60.40	2.60.40.2170	Sandwich	Immunoglobulin-like	Wnt, WIF domain	1
+3dohA01	2	60	40	2180	1	1	1	1	1	135	2.6	2.60	2.60.40	2.60.40.2180	Sandwich	Immunoglobulin-like		1
+2zyrA02	2	60	40	2190	1	1	1	1	1	94	1.77	2.60	2.60.40	2.60.40.2190	Sandwich	Immunoglobulin-like		1
+2zyrB03	2	60	40	2200	1	1	1	1	1	143	1.77	2.60	2.60.40	2.60.40.2200	Sandwich	Immunoglobulin-like		1
+2wyhA05	2	60	40	2210	1	1	1	1	1	134	1.9	2.60	2.60.40	2.60.40.2210	Sandwich	Immunoglobulin-like		2
+2wyhA07	2	60	40	2220	1	1	1	1	1	77	1.9	2.60	2.60.40	2.60.40.2220	Sandwich	Immunoglobulin-like		2
+3esmA00	2	60	40	2230	1	1	1	1	1	136	1.65	2.60	2.60.40	2.60.40.2230	Sandwich	Immunoglobulin-like	Uncharacterised protein YcnI-like PF07987, DUF1775	1
+3hlkA01	2	60	40	2240	1	1	1	1	1	133	2.1	2.60	2.60.40	2.60.40.2240	Sandwich	Immunoglobulin-like	Acyl-CoA thioester hydrolase/BAAT N-terminal domain	1
+3isrA02	2	60	40	2250	1	1	1	1	1	97	1.9	2.60	2.60.40	2.60.40.2250	Sandwich	Immunoglobulin-like		1
+3lsoA03	2	60	40	2260	1	1	1	1	1	155	2.75	2.60	2.60.40	2.60.40.2260	Sandwich	Immunoglobulin-like		1
+3lsoA01	2	60	40	2270	1	1	1	1	1	167	2.75	2.60	2.60.40	2.60.40.2270	Sandwich	Immunoglobulin-like		1
+2wtpA00	2	60	40	2280	1	1	1	1	1	93	1.5	2.60	2.60.40	2.60.40.2280	Sandwich	Immunoglobulin-like	Heavy-metal resistance protein CzcE	1
+2mcmA00	2	60	40	230	1	1	1	1	1	112	1.5	2.60	2.60.40	2.60.40.230	Sandwich	Immunoglobulin-like	Neocarzinostatin-like	2
+2zwsA02	2	60	40	2300	1	1	1	1	1	134	1.4	2.60	2.60.40	2.60.40.2300	Sandwich	Immunoglobulin-like	Neutral/alkaline non-lysosomal ceramidase, C-terminal domain	2
+3i6sA04	2	60	40	2310	1	2	1	1	1	110	2.5	2.60	2.60.40	2.60.40.2310	Sandwich	Immunoglobulin-like		1
+3wdhA01	2	60	40	2320	1	1	1	1	1	96	1.75	2.60	2.60.40	2.60.40.2320	Sandwich	Immunoglobulin-like		2
+4ftdA01	2	60	40	2340	1	1	1	1	1	92	1.91	2.60	2.60.40	2.60.40.2340	Sandwich	Immunoglobulin-like		3
+3isyA00	2	60	40	2360	1	1	1	1	1	115	2.61	2.60	2.60.40	2.60.40.2360	Sandwich	Immunoglobulin-like	Intracellular proteinase inhibitor BsuPI	1
+3k6oA02	2	60	40	2370	1	1	1	1	1	132	2.0	2.60	2.60.40	2.60.40.2370	Sandwich	Immunoglobulin-like	NigD-like, C-terminal beta sandwich domain	5
+2xbzA00	2	60	40	2380	1	1	1	4	1	129	2.65	2.60	2.60.40	2.60.40.2380	Sandwich	Immunoglobulin-like		1
+3n6yA01	2	60	40	2390	1	1	1	1	1	109	1.5	2.60	2.60.40	2.60.40.2390	Sandwich	Immunoglobulin-like		1
+3n40P04	2	60	40	2400	1	1	1	1	1	73	2.17	2.60	2.60.40	2.60.40.2400	Sandwich	Immunoglobulin-like	Alphavirus E2 glycoprotein, domain C	1
+2xskA00	2	60	40	2420	1	1	1	1	1	92	1.7	2.60	2.60.40	2.60.40.2420	Sandwich	Immunoglobulin-like		1
+2y7lA02	2	60	40	2430	1	1	1	1	1	151	1.49	2.60	2.60.40	2.60.40.2430	Sandwich	Immunoglobulin-like	Agglutinin-like protein, N-terminal domain, N2 subdomain	1
+4bfoA00	2	60	40	2440	1	1	1	1	1	106	1.18	2.60	2.60.40	2.60.40.2440	Sandwich	Immunoglobulin-like	Carbohydrate binding type-21 domain	1
+2covG00	2	60	40	2450	1	1	1	1	1	88	1.25	2.60	2.60.40	2.60.40.2450	Sandwich	Immunoglobulin-like	Beta-1,3-xylanase, CBM31 domain	1
+2fsdA00	2	60	40	2460	1	1	1	1	1	110	2.3	2.60	2.60.40	2.60.40.2460	Sandwich	Immunoglobulin-like	Phage bIL170 RBP, head domain	1
+2ox5B00	2	60	40	2470	1	1	1	5	1	108	1.98	2.60	2.60.40	2.60.40.2470	Sandwich	Immunoglobulin-like	SoxY domain	2
+3lzqA00	2	60	40	2480	1	1	1	1	1	157	1.41	2.60	2.60.40	2.60.40.2480	Sandwich	Immunoglobulin-like	Periplasmic metal-binding protein Tp34-type	2
+2opcA00	2	60	40	2510	1	1	1	1	1	115	1.43	2.60	2.60.40	2.60.40.2510	Sandwich	Immunoglobulin-like		1
+2hb0A01	2	60	40	2520	1	1	1	1	1	177	2.3	2.60	2.60.40	2.60.40.2520	Sandwich	Immunoglobulin-like	CFA/I fimbrial subunit E, adhesin domain	1
+2nykA02	2	60	40	2530	1	1	1	1	1	87	2.1	2.60	2.60.40	2.60.40.2530	Sandwich	Immunoglobulin-like		1
+2zf8A01	2	60	40	2540	1	1	1	1	1	154	2.85	2.60	2.60.40	2.60.40.2540	Sandwich	Immunoglobulin-like		1
+2xwxA03	2	60	40	2550	1	1	1	1	1	98	1.8	2.60	2.60.40	2.60.40.2550	Sandwich	Immunoglobulin-like		1
+3py9A04	2	60	40	2560	1	1	1	1	1	78	2.2	2.60	2.60.40	2.60.40.2560	Sandwich	Immunoglobulin-like		1
+4rdbA01	2	60	40	2580	1	1	1	1	1	145	1.45	2.60	2.60.40	2.60.40.2580	Sandwich	Immunoglobulin-like		6
+3r4rA02	2	60	40	2590	1	1	1	1	1	125	2.38	2.60	2.60.40	2.60.40.2590	Sandwich	Immunoglobulin-like		1
+3rfzB04	2	60	40	2610	1	1	1	1	1	91	2.8	2.60	2.60.40	2.60.40.2610	Sandwich	Immunoglobulin-like	Outer membrane usher protein FimD, plug domain	1
+4k4kA01	2	60	40	2620	1	1	1	2	1	125	1.67	2.60	2.60.40	2.60.40.2620	Sandwich	Immunoglobulin-like	Fimbrillin-like	5
+4k4kA02	2	60	40	2630	1	1	1	1	1	128	1.67	2.60	2.60.40	2.60.40.2630	Sandwich	Immunoglobulin-like		4
+4adiB04	2	60	40	2650	1	1	1	1	1	88	1.8	2.60	2.60.40	2.60.40.2650	Sandwich	Immunoglobulin-like	Rubella membrane glycoprotein E1, domain 3	1
+4d8oA03	2	60	40	2660	1	1	1	1	1	126	2.2	2.60	2.60.40	2.60.40.2660	Sandwich	Immunoglobulin-like		1
+4dguA02	2	60	40	2670	1	1	1	1	1	104	2.37	2.60	2.60.40	2.60.40.2670	Sandwich	Immunoglobulin-like		1
+4dguA01	2	60	40	2680	1	1	1	1	1	111	2.37	2.60	2.60.40	2.60.40.2680	Sandwich	Immunoglobulin-like		1
+4dixA01	2	60	40	2700	1	1	1	1	1	87	1.7	2.60	2.60.40	2.60.40.2700	Sandwich	Immunoglobulin-like		1
+4ak1A01	2	60	40	2710	1	1	1	1	1	95	1.95	2.60	2.60.40	2.60.40.2710	Sandwich	Immunoglobulin-like	BT4661 domain 1	1
+4ak2A01	2	60	40	2720	1	1	1	1	1	117	1.35	2.60	2.60.40	2.60.40.2720	Sandwich	Immunoglobulin-like		1
+4ak2A02	2	60	40	2730	1	1	1	1	1	170	1.35	2.60	2.60.40	2.60.40.2730	Sandwich	Immunoglobulin-like		1
+2futA03	2	60	40	2750	1	1	1	2	1	95	2.3	2.60	2.60.40	2.60.40.2750	Sandwich	Immunoglobulin-like		1
+2ed6A01	2	60	40	2770	1	1	1	1	1	154	2.0	2.60	2.60.40	2.60.40.2770	Sandwich	Immunoglobulin-like	WSSV envelope protein-like	2
+3vvvA00	2	60	40	2840	1	1	1	1	1	108	1.35	2.60	2.60.40	2.60.40.2840	Sandwich	Immunoglobulin-like		1
+7s7rA01	2	60	40	2860	4	1	1	1	1	140	1.77	2.60	2.60.40	2.60.40.2860	Sandwich	Immunoglobulin-like		4
+8owfA01	2	60	40	290	1	1	1	1	1	111	1.3	2.60	2.60.40	2.60.40.290	Sandwich	Immunoglobulin-like		4
+4ph8A00	2	60	40	2910	1	1	1	1	1	150	1.55	2.60	2.60.40	2.60.40.2910	Sandwich	Immunoglobulin-like		1
+2o5nA01	2	60	40	2920	1	1	1	2	1	100	2.4	2.60	2.60.40	2.60.40.2920	Sandwich	Immunoglobulin-like		2
+2pn5A01	2	60	40	2950	1	1	1	1	1	93	2.7	2.60	2.60.40	2.60.40.2950	Sandwich	Immunoglobulin-like		1
+2x3aA01	2	60	40	2970	1	1	1	1	1	128	2.0	2.60	2.60.40	2.60.40.2970	Sandwich	Immunoglobulin-like		1
+2xc8A00	2	60	40	2980	1	1	1	1	1	118	2.35	2.60	2.60.40	2.60.40.2980	Sandwich	Immunoglobulin-like		1
+2yjlA00	2	60	40	2990	1	1	1	1	1	108	1.81	2.60	2.60.40	2.60.40.2990	Sandwich	Immunoglobulin-like		1
+2yq2A02	2	60	40	3000	1	1	1	1	1	76	2.58	2.60	2.60.40	2.60.40.3000	Sandwich	Immunoglobulin-like	Pestivirus envelope glycoprotein E2, domain B	1
+2z4tA01	2	60	40	3010	1	2	1	1	1	92	2.5	2.60	2.60.40	2.60.40.3010	Sandwich	Immunoglobulin-like		1
+2zaiB03	2	60	40	3020	1	1	1	2	1	107	2.7	2.60	2.60.40	2.60.40.3020	Sandwich	Immunoglobulin-like		1
+2zaiA04	2	60	40	3030	1	1	1	2	1	132	2.7	2.60	2.60.40	2.60.40.3030	Sandwich	Immunoglobulin-like		1
+3klqA01	2	60	40	3050	3	1	1	1	1	119	1.9	2.60	2.60.40	2.60.40.3050	Sandwich	Immunoglobulin-like		3
+3bwsA01	2	60	40	3070	1	1	1	1	1	83	1.99	2.60	2.60.40	2.60.40.3070	Sandwich	Immunoglobulin-like		1
+3sd2A01	2	60	40	3080	3	1	1	1	1	75	1.4	2.60	2.60.40	2.60.40.3080	Sandwich	Immunoglobulin-like		3
+3e38A02	2	60	40	3090	1	1	1	1	1	78	2.2	2.60	2.60.40	2.60.40.3090	Sandwich	Immunoglobulin-like		1
+4p04A01	2	60	40	3100	1	1	1	1	1	106	1.95	2.60	2.60.40	2.60.40.3100	Sandwich	Immunoglobulin-like	Arylsulphate sulphotransferase monomer, N-terminal domain	1
+3fcgB00	2	60	40	3110	2	1	1	1	1	71	2.85	2.60	2.60.40	2.60.40.3110	Sandwich	Immunoglobulin-like	Outer membrane usher protein	1
+4a37A01	2	60	40	3120	1	1	1	1	1	113	1.6	2.60	2.60.40	2.60.40.3120	Sandwich	Immunoglobulin-like		2
+4f2mE00	2	60	40	3130	4	1	1	2	1	148	3.0	2.60	2.60.40	2.60.40.3130	Sandwich	Immunoglobulin-like	Coronavirus S1 glycoprotein, central receptor binding domain (RBD)	1
+3kd4A01	2	60	40	3140	1	1	1	1	1	205	2.0	2.60	2.60.40	2.60.40.3140	Sandwich	Immunoglobulin-like		1
+3liuA01	2	60	40	3160	1	1	1	1	1	118	2.05	2.60	2.60.40	2.60.40.3160	Sandwich	Immunoglobulin-like		1
+3lyrA00	2	60	40	3180	1	1	1	1	1	204	2.51	2.60	2.60.40	2.60.40.3180	Sandwich	Immunoglobulin-like	Transcription factor COE1, DNA-binding domain	1
+2xqyA03	2	60	40	3190	1	1	1	1	1	133	2.05	2.60	2.60.40	2.60.40.3190	Sandwich	Immunoglobulin-like	Herpesvirus glycoprotein H, C-terminal domain	3
+3n40P02	2	60	40	3200	2	1	1	1	1	217	2.17	2.60	2.60.40	2.60.40.3200	Sandwich	Immunoglobulin-like	Alphavirus E2 glycoprotein, A domain	2
+3d4gE03	2	60	40	3210	1	2	1	1	1	101	2.3	2.60	2.60.40	2.60.40.3210	Sandwich	Immunoglobulin-like	Zona pellucida, ZP-N domain	1
+3nqiA02	2	60	40	3220	1	1	1	1	1	167	1.87	2.60	2.60.40	2.60.40.3220	Sandwich	Immunoglobulin-like		1
+3o0lA00	2	60	40	3230	1	1	1	2	1	107	1.81	2.60	2.60.40	2.60.40.3230	Sandwich	Immunoglobulin-like		2
+3oc5A02	2	60	40	3240	1	1	1	2	1	141	2.4	2.60	2.60.40	2.60.40.3240	Sandwich	Immunoglobulin-like	Vibrio cholerae toxin co-regulated pilus biosynthesis protein F, C-terminal domain	1
+3p1vA01	2	60	40	3250	1	1	1	1	1	137	1.93	2.60	2.60.40	2.60.40.3250	Sandwich	Immunoglobulin-like	Peptidase M64, N-terminal domain	1
+3qc5X01	2	60	40	3260	1	1	1	1	1	146	1.4	2.60	2.60.40	2.60.40.3260	Sandwich	Immunoglobulin-like		1
+3qs2A00	2	60	40	3290	1	1	1	1	1	173	1.78	2.60	2.60.40	2.60.40.3290	Sandwich	Immunoglobulin-like	Fimbrial protein EcpA	1
+3u4kA00	2	60	40	3310	1	1	1	1	1	159	3.0	2.60	2.60.40	2.60.40.3310	Sandwich	Immunoglobulin-like		1
+3u6xS00	2	60	40	3320	1	1	1	1	1	105	2.6	2.60	2.60.40	2.60.40.3320	Sandwich	Immunoglobulin-like		1
+3uafA00	2	60	40	3330	1	1	1	1	1	117	2.01	2.60	2.60.40	2.60.40.3330	Sandwich	Immunoglobulin-like		2
+3uc2A00	2	60	40	3340	1	1	1	1	1	123	2.09	2.60	2.60.40	2.60.40.3340	Sandwich	Immunoglobulin-like	Domain of unknown function DUF4426	1
+3uh8A00	2	60	40	3350	1	1	1	1	1	118	2.3	2.60	2.60.40	2.60.40.3350	Sandwich	Immunoglobulin-like		1
+3uoaB02	2	60	40	3360	1	1	1	1	1	136	1.75	2.60	2.60.40	2.60.40.3360	Sandwich	Immunoglobulin-like		1
+3up6A02	2	60	40	3380	1	1	1	1	1	155	2.8	2.60	2.60.40	2.60.40.3380	Sandwich	Immunoglobulin-like		1
+3waiA02	2	60	40	3390	1	1	1	1	1	93	1.9	2.60	2.60.40	2.60.40.3390	Sandwich	Immunoglobulin-like		1
+1a3qA01	2	60	40	340	1	1	1	1	1	179	2.1	2.60	2.60.40	2.60.40.340	Sandwich	Immunoglobulin-like	Rel homology domain (RHD), DNA-binding domain	3
+3zghA00	2	60	40	3400	1	1	1	1	1	177	2.0	2.60	2.60.40	2.60.40.3400	Sandwich	Immunoglobulin-like		1
+3zn6A02	2	60	40	3410	1	1	1	1	1	87	1.53	2.60	2.60.40	2.60.40.3410	Sandwich	Immunoglobulin-like		1
+4apxB01	2	60	40	3430	2	1	1	1	1	120	1.65	2.60	2.60.40	2.60.40.3430	Sandwich	Immunoglobulin-like		1
+4aq1A03	2	60	40	3440	1	1	1	1	1	115	2.42	2.60	2.60.40	2.60.40.3440	Sandwich	Immunoglobulin-like		1
+4aq1A04	2	60	40	3450	1	1	1	1	1	127	2.42	2.60	2.60.40	2.60.40.3450	Sandwich	Immunoglobulin-like		1
+4aq1A05	2	60	40	3460	1	1	1	1	1	110	2.42	2.60	2.60.40	2.60.40.3460	Sandwich	Immunoglobulin-like		1
+4b9gA00	2	60	40	3480	1	1	1	1	1	146	1.04	2.60	2.60.40	2.60.40.3480	Sandwich	Immunoglobulin-like		2
+4bhuA00	2	60	40	3490	1	1	1	1	1	123	1.91	2.60	2.60.40	2.60.40.3490	Sandwich	Immunoglobulin-like		1
+1svbA04	2	60	40	350	4	1	2	2	1	96	1.9	2.60	2.60.40	2.60.40.350	Sandwich	Immunoglobulin-like		4
+4binA01	2	60	40	3500	1	1	1	1	1	116	2.49	2.60	2.60.40	2.60.40.3500	Sandwich	Immunoglobulin-like		1
+7altB01	2	60	40	3510	1	1	1	1	1	158	2.03	2.60	2.60.40	2.60.40.3510	Sandwich	Immunoglobulin-like		4
+4e5xG00	2	60	40	3530	1	1	1	1	1	99	1.95	2.60	2.60.40	2.60.40.3530	Sandwich	Immunoglobulin-like		2
+4ecnA01	2	60	40	3540	1	1	1	1	1	101	2.8	2.60	2.60.40	2.60.40.3540	Sandwich	Immunoglobulin-like	Domain of unknown function DUF4458	2
+4ei0A01	2	60	40	3550	1	1	1	1	1	139	2.0	2.60	2.60.40	2.60.40.3550	Sandwich	Immunoglobulin-like	Domain of unknown function DUF4466	1
+4epsA02	2	60	40	3570	1	1	1	1	1	122	1.85	2.60	2.60.40	2.60.40.3570	Sandwich	Immunoglobulin-like		1
+4es8B02	2	60	40	3580	1	1	1	1	1	101	1.58	2.60	2.60.40	2.60.40.3580	Sandwich	Immunoglobulin-like		1
+4f8lA00	2	60	40	3590	1	2	1	1	1	138	1.5	2.60	2.60.40	2.60.40.3590	Sandwich	Immunoglobulin-like		1
+6s5xA01	2	60	40	3600	1	2	1	1	1	75	1.7	2.60	2.60.40	2.60.40.3600	Sandwich	Immunoglobulin-like		2
+4fchA02	2	60	40	3610	1	1	1	1	1	104	1.3	2.60	2.60.40	2.60.40.3610	Sandwich	Immunoglobulin-like		1
+4fchA01	2	60	40	3620	1	1	1	1	1	109	1.3	2.60	2.60.40	2.60.40.3620	Sandwich	Immunoglobulin-like		3
+4fd0A01	2	60	40	3630	1	1	2	1	1	79	2.07	2.60	2.60.40	2.60.40.3630	Sandwich	Immunoglobulin-like		1
+4fe9A01	2	60	40	3640	1	1	1	1	1	120	2.0	2.60	2.60.40	2.60.40.3640	Sandwich	Immunoglobulin-like		1
+4fgmA01	2	60	40	3650	1	1	1	1	1	171	2.39	2.60	2.60.40	2.60.40.3650	Sandwich	Immunoglobulin-like		1
+4fx5A01	2	60	40	3670	1	1	1	1	1	141	1.73	2.60	2.60.40	2.60.40.3670	Sandwich	Immunoglobulin-like		1
+4g2aA01	2	60	40	3680	1	1	1	1	1	229	2.33	2.60	2.60.40	2.60.40.3680	Sandwich	Immunoglobulin-like		1
+4gpvA02	2	60	40	3690	1	1	1	1	1	185	1.67	2.60	2.60.40	2.60.40.3690	Sandwich	Immunoglobulin-like		4
+4gqzA00	2	60	40	3700	1	1	1	4	1	152	1.8	2.60	2.60.40	2.60.40.3700	Sandwich	Immunoglobulin-like		1
+3turB01	2	60	40	3710	3	1	2	1	1	127	1.72	2.60	2.60.40	2.60.40.3710	Sandwich	Immunoglobulin-like		2
+4gucA00	2	60	40	3720	1	1	1	1	1	114	1.4	2.60	2.60.40	2.60.40.3720	Sandwich	Immunoglobulin-like		1
+4h40A01	2	60	40	3730	1	1	1	1	1	156	2.57	2.60	2.60.40	2.60.40.3730	Sandwich	Immunoglobulin-like	Fimbrillin-like	1
+4h40A02	2	60	40	3740	1	1	1	1	1	139	2.57	2.60	2.60.40	2.60.40.3740	Sandwich	Immunoglobulin-like		1
+4h4nA00	2	60	40	3750	1	1	1	1	1	62	1.1	2.60	2.60.40	2.60.40.3750	Sandwich	Immunoglobulin-like		1
+4hd5A01	2	60	40	3760	1	1	2	1	1	97	1.9	2.60	2.60.40	2.60.40.3760	Sandwich	Immunoglobulin-like		1
+4hj1B03	2	60	40	3770	1	1	1	1	1	90	1.9	2.60	2.60.40	2.60.40.3770	Sandwich	Immunoglobulin-like		2
+3vynA01	2	60	40	3780	2	1	1	2	1	87	2.5	2.60	2.60.40	2.60.40.3780	Sandwich	Immunoglobulin-like		1
+4i9xA00	2	60	40	3790	1	1	1	1	1	181	2.1	2.60	2.60.40	2.60.40.3790	Sandwich	Immunoglobulin-like		1
+2yeqA01	2	60	40	380	2	1	1	1	1	109	1.93	2.60	2.60.40	2.60.40.380	Sandwich	Immunoglobulin-like	Purple acid phosphatase-like, N-terminal	2
+4iefA00	2	60	40	3800	1	1	1	1	1	192	2.3	2.60	2.60.40	2.60.40.3800	Sandwich	Immunoglobulin-like		1
+4iu2B01	2	60	40	3810	1	1	1	3	1	117	2.0	2.60	2.60.40	2.60.40.3810	Sandwich	Immunoglobulin-like		1
+4jdeA01	2	60	40	3820	1	1	1	1	1	137	1.9	2.60	2.60.40	2.60.40.3820	Sandwich	Immunoglobulin-like		1
+4jg9A00	2	60	40	3830	1	1	1	1	1	135	2.43	2.60	2.60.40	2.60.40.3830	Sandwich	Immunoglobulin-like		1
+5uv8A01	2	60	40	3850	1	1	1	1	1	67	2.7	2.60	2.60.40	2.60.40.3850	Sandwich	Immunoglobulin-like		1
+4k15A00	2	60	40	3860	1	1	1	3	1	137	2.75	2.60	2.60.40	2.60.40.3860	Sandwich	Immunoglobulin-like		1
+4kh9A01	2	60	40	3870	1	1	1	1	1	131	2.0	2.60	2.60.40	2.60.40.3870	Sandwich	Immunoglobulin-like	Uncharacterised protein PF16024, DUF4785	1
+4kkpA01	2	60	40	3880	2	1	1	2	1	118	2.5	2.60	2.60.40	2.60.40.3880	Sandwich	Immunoglobulin-like		2
+4l3aA03	2	60	40	3890	2	1	1	1	1	112	2.59	2.60	2.60.40	2.60.40.3890	Sandwich	Immunoglobulin-like		1
+4lb8A02	2	60	40	3900	1	1	1	1	1	136	2.49	2.60	2.60.40	2.60.40.3900	Sandwich	Immunoglobulin-like		1
+4lzkA00	2	60	40	3910	1	1	1	4	1	157	1.89	2.60	2.60.40	2.60.40.3910	Sandwich	Immunoglobulin-like	Inclusion body protein	3
+4m8rA01	2	60	40	3920	1	1	1	1	1	100	2.5	2.60	2.60.40	2.60.40.3920	Sandwich	Immunoglobulin-like		1
+4mkmA01	2	60	40	3930	1	1	2	1	1	145	1.75	2.60	2.60.40	2.60.40.3930	Sandwich	Immunoglobulin-like		2
+4mtmA01	2	60	40	3940	1	1	1	1	1	96	1.37	2.60	2.60.40	2.60.40.3940	Sandwich	Immunoglobulin-like		2
+4n0rA03	2	60	40	3950	1	1	1	1	1	107	1.8	2.60	2.60.40	2.60.40.3950	Sandwich	Immunoglobulin-like		1
+4n6qA00	2	60	40	3960	1	1	1	1	1	178	1.79	2.60	2.60.40	2.60.40.3960	Sandwich	Immunoglobulin-like	Velvet domain	2
+4ncdA02	2	60	40	3970	1	1	1	1	1	88	2.04	2.60	2.60.40	2.60.40.3970	Sandwich	Immunoglobulin-like		1
+4ojdH03	2	60	40	3980	1	1	1	1	1	104	2.26	2.60	2.60.40	2.60.40.3980	Sandwich	Immunoglobulin-like	Cell-cell fusogen EFF/AFF, domain 3	1
+2zahA02	2	60	40	4030	1	1	1	1	1	128	2.81	2.60	2.60.40	2.60.40.4030	Sandwich	Immunoglobulin-like		2
+2yo3A02	2	60	40	4050	1	1	1	1	1	54	2.0	2.60	2.60.40	2.60.40.4050	Sandwich	Immunoglobulin-like		1
+2zotC00	2	60	40	4060	1	1	1	3	1	140	2.7	2.60	2.60.40	2.60.40.4060	Sandwich	Immunoglobulin-like	Reeler domain	1
+4zzfA02	2	60	40	4070	1	1	1	1	1	96	2.17	2.60	2.60.40	2.60.40.4070	Sandwich	Immunoglobulin-like		2
+3nk4A02	2	60	40	4100	1	1	1	1	1	161	2.0	2.60	2.60.40	2.60.40.4100	Sandwich	Immunoglobulin-like	Zona pellucida, ZP-C domain	3
+3nrfA00	2	60	40	4110	1	1	1	1	1	101	1.5	2.60	2.60.40	2.60.40.4110	Sandwich	Immunoglobulin-like	Protein of unknown function DUF4354	1
+3owrA00	2	60	40	4120	1	1	1	3	1	126	1.81	2.60	2.60.40	2.60.40.4120	Sandwich	Immunoglobulin-like		1
+4fl4F02	2	60	40	4130	1	1	1	1	1	157	2.8	2.60	2.60.40	2.60.40.4130	Sandwich	Immunoglobulin-like		1
+6ef7A00	2	60	40	4140	1	1	1	1	1	124	1.03	2.60	2.60.40	2.60.40.4140	Sandwich	Immunoglobulin-like		3
+3rx9A00	2	60	40	4150	1	1	1	1	1	130	1.35	2.60	2.60.40	2.60.40.4150	Sandwich	Immunoglobulin-like	Type VI secretion system, lipoprotein SciN	3
+4eaeA00	2	60	40	4170	1	1	1	1	1	182	1.32	2.60	2.60.40	2.60.40.4170	Sandwich	Immunoglobulin-like		1
+4oq1A01	2	60	40	4180	1	1	1	1	1	121	1.85	2.60	2.60.40	2.60.40.4180	Sandwich	Immunoglobulin-like		1
+3u2gA01	2	60	40	4190	1	1	1	1	1	141	2.3	2.60	2.60.40	2.60.40.4190	Sandwich	Immunoglobulin-like		1
+4e9sA02	2	60	40	420	2	1	1	1	1	152	1.06	2.60	2.60.40	2.60.40.420	Sandwich	Immunoglobulin-like	Cupredoxins -  blue copper proteins	85
+1g8kC01	2	60	40	4210	1	1	1	1	1	116	1.64	2.60	2.60.40	2.60.40.4210	Sandwich	Immunoglobulin-like		1
+1rgxA02	2	60	40	4230	1	1	1	1	1	64	1.79	2.60	2.60.40	2.60.40.4230	Sandwich	Immunoglobulin-like	Resistin head domain	1
+2y5pA00	2	60	40	4270	1	1	1	1	1	72	1.3	2.60	2.60.40	2.60.40.4270	Sandwich	Immunoglobulin-like	Listeria-Bacteroides repeat domain	1
+2ztbA02	2	60	40	4280	1	1	1	1	1	99	2.38	2.60	2.60.40	2.60.40.4280	Sandwich	Immunoglobulin-like		1
+3hxlA02	2	60	40	4290	1	1	1	1	1	90	1.9	2.60	2.60.40	2.60.40.4290	Sandwich	Immunoglobulin-like		1
+3i57A02	2	60	40	4300	1	1	1	1	1	109	1.8	2.60	2.60.40	2.60.40.4300	Sandwich	Immunoglobulin-like		3
+3n40P03	2	60	40	4310	1	1	1	1	1	55	2.17	2.60	2.60.40	2.60.40.4310	Sandwich	Immunoglobulin-like	Alphavirus E2 glycoprotein, domain B	1
+3p8aA02	2	60	40	4320	1	1	1	1	1	89	1.95	2.60	2.60.40	2.60.40.4320	Sandwich	Immunoglobulin-like		1
+3vhxF00	2	60	40	4330	1	1	1	1	1	102	2.81	2.60	2.60.40	2.60.40.4330	Sandwich	Immunoglobulin-like	Kinesin-like protein Kif23, Arf6-interacting domain	1
+3vsmA03	2	60	40	4340	1	1	1	1	1	94	2.0	2.60	2.60.40	2.60.40.4340	Sandwich	Immunoglobulin-like		1
+3x1lB03	2	60	40	4350	1	1	1	1	1	105	2.1	2.60	2.60.40	2.60.40.4350	Sandwich	Immunoglobulin-like		1
+4apmA03	2	60	40	4360	1	1	1	1	1	57	2.3	2.60	2.60.40	2.60.40.4360	Sandwich	Immunoglobulin-like		1
+4bjjB00	2	60	40	4370	1	1	1	1	1	85	2.4	2.60	2.60.40	2.60.40.4370	Sandwich	Immunoglobulin-like		1
+4k59A00	2	60	40	4380	1	1	1	2	1	66	2.22	2.60	2.60.40	2.60.40.4380	Sandwich	Immunoglobulin-like	Translational regulator CsrA	1
+4nx9A02	2	60	40	4390	1	1	1	1	1	120	2.1	2.60	2.60.40	2.60.40.4390	Sandwich	Immunoglobulin-like		1
+4q0yA00	2	60	40	4400	1	1	1	1	1	129	1.7	2.60	2.60.40	2.60.40.4400	Sandwich	Immunoglobulin-like		1
+1wapA00	2	60	40	50	1	1	3	1	1	68	1.8	2.60	2.60.40	2.60.40.50	Sandwich	Immunoglobulin-like	TRAP-like	1
+1fi8C00	2	60	40	550	2	1	1	1	1	78	2.2	2.60	2.60.40	2.60.40.550	Sandwich	Immunoglobulin-like	Ecotin	2
+4apxB02	2	60	40	60	22	1	1	1	1	118	1.65	2.60	2.60.40	2.60.40.60	Sandwich	Immunoglobulin-like	Cadherins	58
+1bf5A02	2	60	40	630	2	1	2	1	1	143	2.9	2.60	2.60.40	2.60.40.630	Sandwich	Immunoglobulin-like	STAT transcription factor, DNA-binding domain	1
+4geiA00	2	60	40	640	1	1	2	1	1	144	1.5	2.60	2.60.40	2.60.40.640	Sandwich	Immunoglobulin-like		5
+2xtsA02	2	60	40	650	1	1	1	1	1	130	1.33	2.60	2.60.40	2.60.40.650	Sandwich	Immunoglobulin-like		5
+5aozA00	2	60	40	680	2	1	1	1	1	138	1.14	2.60	2.60.40	2.60.40.680	Sandwich	Immunoglobulin-like		14
+1ayoA00	2	60	40	690	1	1	1	1	1	130	1.9	2.60	2.60.40	2.60.40.690	Sandwich	Immunoglobulin-like	Alpha-macroglobulin, receptor-binding domain	2
+1f0lA03	2	60	40	700	1	1	1	1	1	154	1.55	2.60	2.60.40	2.60.40.700	Sandwich	Immunoglobulin-like	Diphtheria toxin, receptor-binding domain	1
+4b97A00	2	60	40	710	1	2	1	1	1	151	1.28	2.60	2.60.40	2.60.40.710	Sandwich	Immunoglobulin-like	Endoglucanase-like	8
+1t4wA00	2	60	40	720	3	1	1	1	1	196	2.1	2.60	2.60.40	2.60.40.720	Sandwich	Immunoglobulin-like		2
+1dfxA00	2	60	40	730	5	1	1	1	1	125	1.9	2.60	2.60.40	2.60.40.730	Sandwich	Immunoglobulin-like	SOR catalytic domain	4
+4uzgA01	2	60	40	740	1	1	1	1	1	156	1.06	2.60	2.60.40	2.60.40.740	Sandwich	Immunoglobulin-like		23
+4jcwA02	2	60	40	760	2	1	1	1	1	90	1.75	2.60	2.60.40	2.60.40.760	Sandwich	Immunoglobulin-like	Expansin, cellulose-binding-like domain	5
+1nepA00	2	60	40	770	3	1	1	1	1	130	1.7	2.60	2.60.40	2.60.40.770	Sandwich	Immunoglobulin-like		4
+3ztdF01	2	60	40	780	1	1	1	118	1	90	2.79	2.60	2.60.40	2.60.40.780	Sandwich	Immunoglobulin-like	von Hippel-Lindau disease tumour suppressor,  beta domain	1
+3glaA00	2	60	40	790	2	1	1	1	1	97	1.64	2.60	2.60.40	2.60.40.790	Sandwich	Immunoglobulin-like		19
+1h6fA00	2	60	40	820	2	1	1	1	1	184	1.7	2.60	2.60.40	2.60.40.820	Sandwich	Immunoglobulin-like	Transcription factor, T-box	1
+1cfmA01	2	60	40	830	1	1	1	3	1	191	2.0	2.60	2.60.40	2.60.40.830	Sandwich	Immunoglobulin-like	Cytochrome f large domain	1
+1g4mA01	2	60	40	840	1	1	1	1	1	171	1.9	2.60	2.60.40	2.60.40.840	Sandwich	Immunoglobulin-like		1
+4k91A02	2	60	410	10	1	3	1	1	1	91	2.05	2.60	2.60.410	2.60.410.10	Sandwich	Peptidoglycan synthesis regulatory factor (PBP3), Domain 2	D-Ala-D-Ala carboxypeptidase, C-terminal domain	4
+6gszA05	2	60	420	10	1	1	1	1	1	82	1.38	2.60	2.60.420	2.60.420.10	Sandwich	Maltose phosphorylase, domain 3	Maltose phosphorylase, domain 3	7
+2p84A01	2	60	430	10	1	1	1	1	1	60	1.8	2.60	2.60.430	2.60.430.10	Sandwich	YopX-like fold	YopX-like domain	1
+2oezA01	2	60	440	10	1	1	1	1	1	75	1.97	2.60	2.60.440	2.60.440.10	Sandwich	YacF-like	YacF-like domains	1
+2r19A00	2	60	450	10	1	1	1	1	1	135	2.16	2.60	2.60.450	2.60.450.10	Sandwich	lipopolysaccharide transport protein A fold	Lipopolysaccharide (LPS) transport protein A like domain	3
+4ld1A00	2	60	450	20	1	1	1	1	1	157	1.44	2.60	2.60.450	2.60.450.20	Sandwich	lipopolysaccharide transport protein A fold		2
+2qzbA00	2	60	460	10	1	1	1	1	1	145	2.1	2.60	2.60.460	2.60.460.10	Sandwich	protein yfey like fold	protein yfey like domain	1
+2qtsA02	2	60	470	10	1	1	1	1	1	178	1.9	2.60	2.60.470	2.60.470.10	Sandwich	Acid-sensing ion channels like fold	Acid-sensing ion channels like domains	1
+3g74A00	2	60	480	10	1	1	2	1	1	82	2.43	2.60	2.60.480	2.60.480.10	Sandwich	eubacterium ventriosum atcc fold	eubacterium ventriosum atcc domain	1
+5f1cA02	2	60	490	10	1	3	1	1	1	284	2.9	2.60	2.60.490	2.60.490.10	Sandwich	atp-gated p2x4 ion channel fold	atp-gated p2x4 ion channel domain	1
+1ywmA01	2	60	500	10	1	1	1	1	1	98	1.86	2.60	2.60.500	2.60.500.10	Sandwich	Surface Active Protein fold	Surface Active Protein domain	1
+1es6A02	2	60	510	10	1	1	2	1	1	99	2.0	2.60	2.60.510	2.60.510.10	Sandwich	EV matrix protein fold	EV matrix protein	1
+1gkuB07	2	60	510	20	1	1	1	1	1	102	2.7	2.60	2.60.510	2.60.510.20	Sandwich	EV matrix protein fold		2
+1zruC01	2	60	520	10	1	1	1	1	1	130	1.73	2.60	2.60.520	2.60.520.10	Sandwich	Triple-stranded beta-helix	Phage fibre proteins	2
+6gedA01	2	60	530	10	4	1	1	1	1	282	1.79	2.60	2.60.530	2.60.530.10	Sandwich	Major cell-surface adhesin PAc	Major cell-surface adhesin PAc	3
+1f8nA01	2	60	60	20	1	1	1	2	1	143	1.4	2.60	2.60.60	2.60.60.20	Sandwich	Lipoxygenase-1	PLAT/LH2 domain	7
+2qngA01	2	60	60	30	1	1	1	1	1	163	1.4	2.60	2.60.60	2.60.60.30	Sandwich	Lipoxygenase-1	sav2460 like domains	1
+2xfdA00	2	60	60	40	1	1	1	1	1	109	1.19	2.60	2.60.60	2.60.60.40	Sandwich	Lipoxygenase-1		1
+1jk4A00	2	60	9	10	1	1	2	1	1	79	2.3	2.60	2.60.9	2.60.9.10	Sandwich	Neurophysin II; Chain A	Neurohypophysial hormone domain	1
+2bzvA00	2	60	90	10	4	2	1	1	1	148	1.15	2.60	2.60.90	2.60.90.10	Sandwich	Adenovirus Type 5 Fiber Protein (Receptor Binding Domain)	Adenovirus pIV-related, attachment domain	6
+1kkeA02	2	60	90	20	1	1	1	4	1	141	2.6	2.60	2.60.90	2.60.90.20	Sandwich	Adenovirus Type 5 Fiber Protein (Receptor Binding Domain)	Virus attachment protein , globular domain	1
+2iumA00	2	60	90	30	1	1	1	1	1	211	1.6	2.60	2.60.90	2.60.90.30	Sandwich	Adenovirus Type 5 Fiber Protein (Receptor Binding Domain)	Fiber protein 1, C-terminal domain	2
+2vrsA03	2	60	90	40	1	1	1	1	1	132	1.75	2.60	2.60.90	2.60.90.40	Sandwich	Adenovirus Type 5 Fiber Protein (Receptor Binding Domain)		1
+3zpeA00	2	60	90	50	1	1	1	1	1	138	2.2	2.60	2.60.90	2.60.90.50	Sandwich	Adenovirus Type 5 Fiber Protein (Receptor Binding Domain)		1
+1svbA01	2	60	98	10	1	1	1	1	1	136	1.9	2.60	2.60.98	2.60.98.10	Sandwich	Tick-borne Encephalitis virus Glycoprotein; domain 1	Tick-borne Encephalitis virus Glycoprotein, domain 1	3
+1wlgA02	2	60	98	20	1	1	1	1	1	140	1.8	2.60	2.60.98	2.60.98.20	Sandwich	Tick-borne Encephalitis virus Glycoprotein; domain 1	Flagellar hook protein FlgE	2
+4adiA01	2	60	98	30	1	1	1	1	1	77	1.8	2.60	2.60.98	2.60.98.30	Sandwich	Tick-borne Encephalitis virus Glycoprotein; domain 1	Rubella membrane glycoprotein E1, domain 1	1
+3u2gA02	2	60	98	40	1	1	1	1	1	128	2.3	2.60	2.60.98	2.60.98.40	Sandwich	Tick-borne Encephalitis virus Glycoprotein; domain 1	DU1608 C-terminal domain	1
+4hj1A01	2	60	98	50	1	1	1	1	1	166	1.9	2.60	2.60.98	2.60.98.50	Sandwich	Tick-borne Encephalitis virus Glycoprotein; domain 1		1
+4ojdH01	2	60	98	60	1	1	1	1	1	164	2.26	2.60	2.60.98	2.60.98.60	Sandwich	Tick-borne Encephalitis virus Glycoprotein; domain 1	Cell-cell fusogen EFF/AFF, domain 1	1
+1dymA00	2	70	100	10	2	1	1	5	1	397	1.75	2.70	2.70.100	2.70.100.10	Distorted Sandwich	1,4-Beta-D-Glucan Cellobiohydrolase I; Chain A	Glycoside hydrolase, family 7, domain	2
+1gp0A00	2	70	130	10	1	1	1	1	1	133	1.4	2.70	2.70.130	2.70.130.10	Distorted Sandwich	Cation-dependent Mannose-6-phosphate Receptor; Chain A	Mannose-6-phosphate receptor binding domain	11
+2hc8A00	2	70	150	10	4	1	1	1	1	113	1.65	2.70	2.70.150	2.70.150.10	Distorted Sandwich	Calcium-transporting ATPase, cytoplasmic transduction domain A	Calcium-transporting ATPase, cytoplasmic transduction domain A	4
+4c08A02	2	70	160	11	1	1	1	1	1	183	1.34	2.70	2.70.160	2.70.160.11	Distorted Sandwich	Hnrnp arginine n-methyltransferase1	Hnrnp arginine n-methyltransferase1	15
+4uxuA00	2	70	170	10	3	1	1	1	1	210	1.71	2.70	2.70.170	2.70.170.10	Distorted Sandwich	Acetylcholine Binding Protein; Chain: A,	Neurotransmitter-gated ion-channel ligand-binding domain	7
+1njhA00	2	70	180	10	1	1	1	1	1	105	1.7	2.70	2.70.180	2.70.180.10	Distorted Sandwich	Protein Yojf; Chain: A;	Hypothetical protein YojF	1
+2vldB01	2	70	180	20	1	1	2	1	1	117	2.6	2.70	2.70.180	2.70.180.20	Distorted Sandwich	Protein Yojf; Chain: A;		1
+2gaiA03	2	70	20	10	2	1	1	1	1	123	1.7	2.70	2.70.20	2.70.20.10	Distorted Sandwich	Topoisomerase I; domain 3	Topoisomerase I, domain 3	5
+1h2cA00	2	70	20	20	2	1	1	1	1	125	1.6	2.70	2.70.20	2.70.20.20	Distorted Sandwich	Topoisomerase I; domain 3	Matrix protein VP40, N-terminal domain	1
+2vqpA01	2	70	20	30	1	1	1	1	1	121	1.6	2.70	2.70.20	2.70.20.30	Distorted Sandwich	Topoisomerase I; domain 3	HRSV-S2 matrix protein, N-terminal domain	1
+3f1jA00	2	70	20	40	1	1	1	2	1	138	2.65	2.70	2.70.20	2.70.20.40	Distorted Sandwich	Topoisomerase I; domain 3	Borna disease virus, matrix protein	1
+4g1lA01	2	70	20	50	1	1	1	1	1	163	2.21	2.70	2.70.20	2.70.20.50	Distorted Sandwich	Topoisomerase I; domain 3	Viral matrix protein, N-terminal domain	1
+4g1gA02	2	70	20	60	1	1	1	1	1	169	2.2	2.70	2.70.20	2.70.20.60	Distorted Sandwich	Topoisomerase I; domain 3	Viral matrix protein, C-terminal domain	1
+1lnzA01	2	70	210	12	1	3	1	1	1	152	2.6	2.70	2.70.210	2.70.210.12	Distorted Sandwich	Spo0b-associated Gtp-binding Protein; Chain: A,	GTP1/OBG domain	1
+1g13A00	2	70	220	10	1	1	1	2	1	160	2.0	2.70	2.70.220	2.70.220.10	Distorted Sandwich	Ganglioside M2 Activator Protein; Chain: A,	Ganglioside GM2 activator	1
+6lsaC01	2	70	230	10	2	1	1	1	1	208	2.2	2.70	2.70.230	2.70.230.10	Distorted Sandwich	Glycoprotein D; Chain: A;		2
+4i0nA00	2	70	240	10	5	1	1	1	1	264	1.8	2.70	2.70.240	2.70.240.10	Distorted Sandwich	Leukocidin-like	Leukocidin/porin MspA	6
+1xezA02	2	70	240	20	1	1	1	1	1	399	2.3	2.70	2.70.240	2.70.240.20	Distorted Sandwich	Leukocidin-like	Leukocidin/Hemolysin toxin, cytolysin domain	1
+1n7vA03	2	70	250	10	1	1	1	1	1	232	2.2	2.70	2.70.250	2.70.250.10	Distorted Sandwich	receptor-binding protein prd1-p2, domain 3	receptor-binding protein prd1-p2, domain 3	1
+1euwA00	2	70	40	10	1	1	1	1	1	136	1.05	2.70	2.70.40	2.70.40.10	Distorted Sandwich	Deoxyuridine 5'-Triphosphate Nucleotidohydrolase; Chain A	Deoxyuridine triphosphatase (dUTPase)	20
+1tulA00	2	70	40	20	1	1	1	1	1	102	2.2	2.70	2.70.40	2.70.40.20	Distorted Sandwich	Deoxyuridine 5'-Triphosphate Nucleotidohydrolase; Chain A	Baculovirus telokin-like protein 20	1
+1kshB00	2	70	50	40	1	1	1	3	1	141	1.8	2.70	2.70.50	2.70.50.40	Distorted Sandwich	Coagulation Factor XIII; Chain A, domain 1	GMP phosphodiesterase, delta subunit	2
+4a02A00	2	70	50	50	1	1	1	1	1	166	0.95	2.70	2.70.50	2.70.50.50	Distorted Sandwich	Coagulation Factor XIII; Chain A, domain 1	chitin-binding protein cbp21	7
+2r5oA01	2	70	50	60	1	1	1	1	1	151	1.3	2.70	2.70.50	2.70.50.60	Distorted Sandwich	Coagulation Factor XIII; Chain A, domain 1	abc- transporter (atp binding component) like domain	2
+4eisA00	2	70	50	70	3	3	1	1	1	223	1.37	2.70	2.70.50	2.70.50.70	Distorted Sandwich	Coagulation Factor XIII; Chain A, domain 1		8
+3kysA00	2	70	50	80	2	1	3	4	1	207	2.8	2.70	2.70.50	2.70.50.80	Distorted Sandwich	Coagulation Factor XIII; Chain A, domain 1		1
+1qwyA02	2	70	70	10	2	1	1	1	1	172	1.3	2.70	2.70.70	2.70.70.10	Distorted Sandwich	Glucose Permease (Domain IIA)	Glucose Permease (Domain IIA)	13
+5tipA01	2	70	9	10	2	1	1	1	1	188	2.0	2.70	2.70.9	2.70.9.10	Distorted Sandwich	Adenovirus Type 2 Hexon; domain 4	Adenovirus Type 2 Hexon, domain 4	2
+5tipA02	2	70	9	20	1	1	1	1	1	215	2.0	2.70	2.70.9	2.70.9.20	Distorted Sandwich	Adenovirus Type 2 Hexon; domain 4	Major capsid protein Vp54	1
+1hx6B01	2	70	9	30	1	1	1	1	1	233	1.65	2.70	2.70.9	2.70.9.30	Distorted Sandwich	Adenovirus Type 2 Hexon; domain 4	Viral coat protein p3	1
+1rwhA02	2	70	98	10	1	1	1	1	1	271	1.25	2.70	2.70.98	2.70.98.10	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5		40
+3vsmA02	2	70	98	100	1	1	1	1	1	192	2.0	2.70	2.70.98	2.70.98.100	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5	Baculovirus E66 occlusion-derived virus envelope protein, domain 2	1
+4j5tA01	2	70	98	110	1	1	1	1	1	310	2.04	2.70	2.70.98	2.70.98.110	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5	Glycosyl hydrolase family 63, N-terminal domain	1
+1n9eA01	2	70	98	20	4	1	1	2	1	502	1.65	2.70	2.70.98	2.70.98.20	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5	Copper amine oxidase, catalytic domain	6
+3bvxA04	2	70	98	30	1	1	1	1	1	280	1.1	2.70	2.70.98	2.70.98.30	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5	Golgi alpha-mannosidase II; domain 4	7
+1v7wA01	2	70	98	40	1	2	1	1	1	302	1.6	2.70	2.70.98	2.70.98.40	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5	Glycoside hydrolase, family 65, N-terminal domain	8
+2eabB01	2	70	98	50	1	1	1	1	1	248	1.12	2.70	2.70.98	2.70.98.50	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5	putative glycoside hydrolase family protein from bacillus halodurans	4
+2yfoA01	2	70	98	60	1	1	1	1	1	308	1.35	2.70	2.70.98	2.70.98.60	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5	alpha-galactosidase from lactobacil brevis	5
+4fnvA02	2	70	98	70	2	1	1	1	1	282	1.6	2.70	2.70.98	2.70.98.70	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5		7
+3blcA00	2	70	98	90	1	1	1	4	1	276	2.5	2.70	2.70.98	2.70.98.90	Distorted Sandwich	Beta-galactosidase; Chain A, domain 5		1
+3nbcA00	2	80	10	50	1	1	1	1	1	148	1.01	2.80	2.80.10	2.80.10.50	Trefoil	Trefoil (Acidic Fibroblast Growth Factor, subunit A)		98
+4h75A00	2	80	10	70	1	1	1	2	1	199	2.1	2.80	2.80.10	2.80.10.70	Trefoil	Trefoil (Acidic Fibroblast Growth Factor, subunit A)	Spindlin/Ssty	1
+1yu0A02	2	80	20	10	1	1	1	1	1	146	1.56	2.80	2.80.20	2.80.20.10	Trefoil	Tail fiber receptor-binding protein	Tail fiber receptor-binding protein	1
+4tkcA00	2	90	10	10	2	1	1	1	1	118	1.29	2.90	2.90.10	2.90.10.10	Orthogonal Prism	Agglutinin, subunit A	Bulb-type lectin domain	9
+4le7A01	2	90	10	30	1	1	1	1	1	172	2.09	2.90	2.90.10	2.90.10.30	Orthogonal Prism	Agglutinin, subunit A		1
+1z1yA01	2	90	20	10	1	2	1	1	1	152	2.0	2.90	2.90.20	2.90.20.10	Orthogonal Prism	Plasmodium vivax P25 fold	Plasmodium vivax P25 domain	2

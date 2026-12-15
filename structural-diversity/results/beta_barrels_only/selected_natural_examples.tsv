@@ -1,0 +1,5 @@
+domain_id	matrix_index	class	architecture	topology	homology	S35	S60	S95	S100	S100_count	length	resolution	architecture_code	topology_code	homology_code	architecture_name	topology_name	homology_name	superfamily_population	UMAP1	UMAP2	pdb_id	example_name
+3su0A01	302	2	40	10	120	1	1	1	1	1	112	1.16	2.4	2.40.10	2.40.10.120	Beta Barrel	Thrombin, subunit H		9	3.5308325	-2.930804	3SU0	3SU0
+2x32A00	328	2	40	128	110	2	1	1	1	1	174	1.55	2.4	2.40.128	2.40.128.110	Beta Barrel	Lipocalin	Lipid/polyisoprenoid-binding, YceI-like	7	5.823466	1.2996849	2X32	YceI-like (2X32)
+2c9jA00	387	2	40	155	10	6	1	1	8	1	213	1.35	2.4	2.40.155	2.40.155.10	Beta Barrel	Green Fluorescent Protein	Green fluorescent protein	12	4.4688144	1.0989119	2C9J	GFP (2C9J)
+3bs1A00	484	2	40	50	1020	1	1	1	1	1	103	1.6	2.4	2.40.50	2.40.50.1020	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	LytTr DNA-binding domain	1	1.2805899	-2.124566	3BS1	3BS1

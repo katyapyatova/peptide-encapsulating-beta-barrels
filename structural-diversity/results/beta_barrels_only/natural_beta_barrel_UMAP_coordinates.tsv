@@ -1,0 +1,245 @@
+domain_id	matrix_index	class	architecture	topology	homology	S35	S60	S95	S100	S100_count	length	resolution	architecture_code	topology_code	homology_code	architecture_name	topology_name	homology_name	superfamily_population	UMAP1	UMAP2
+5dj7A02	301	2	40	10	10	3	1	1	1	1	108	0.87	2.4	2.40.10	2.40.10.10	Beta Barrel	Thrombin, subunit H	Trypsin-like serine proteases	142	4.0641932	-3.3850977
+3su0A01	302	2	40	10	120	1	1	1	1	1	112	1.16	2.4	2.40.10	2.40.10.120	Beta Barrel	Thrombin, subunit H		9	3.5308325	-2.930804
+4kbmB01	303	2	40	10	170	5	1	1	1	1	55	2.11	2.4	2.40.10	2.40.10.170	Beta Barrel	Thrombin, subunit H		2	2.201497	-1.9234755
+2ipqX02	304	2	40	10	200	1	1	1	1	1	75	2.2	2.4	2.40.10	2.40.10.200	Beta Barrel	Thrombin, subunit H	STY4665 C-terminal domain-like	1	3.907844	-4.352167
+2pp6A02	305	2	40	10	210	1	1	1	1	1	63	2.7	2.4	2.40.10	2.40.10.210	Beta Barrel	Thrombin, subunit H	Phage tail proteins (gpFII-like)	1	3.7199545	-3.2040167
+4rt0A00	306	2	40	10	220	1	1	1	2	1	108	1.8	2.4	2.40.10	2.40.10.220	Beta Barrel	Thrombin, subunit H	predicted glycosyltransferase like domains	7	4.023461	-3.4786096
+3u28C00	307	2	40	10	230	1	1	1	1	1	92	1.9	2.4	2.40.10	2.40.10.230	Beta Barrel	Thrombin, subunit H	Probable tRNA pseudouridine synthase domain	3	3.4712055	-4.324326
+1wdiA02	308	2	40	10	240	1	2	1	1	1	73	2.1	2.4	2.40.10	2.40.10.240	Beta Barrel	Thrombin, subunit H	QueA-like	2	4.071031	-3.291122
+5c94A00	309	2	40	10	250	2	2	1	1	1	116	2.44	2.4	2.40.10	2.40.10.250	Beta Barrel	Thrombin, subunit H	Replicase NSP9	2	4.020527	-3.0793734
+3dsoA00	310	2	40	10	300	1	1	1	1	1	66	1.55	2.4	2.40.10	2.40.10.300	Beta Barrel	Thrombin, subunit H	Copper resistance protein K	1	3.442134	-2.2858834
+4dt4A02	311	2	40	10	330	1	1	1	1	1	57	1.35	2.4	2.40.10	2.40.10.330	Beta Barrel	Thrombin, subunit H		1	2.9472864	-3.510249
+2qf4A01	312	2	40	10	340	1	1	1	1	1	79	1.2	2.4	2.40.10	2.40.10.340	Beta Barrel	Thrombin, subunit H	Rod shape-determining protein MreC, domain 1	2	3.6549442	-4.656707
+2qf4A02	313	2	40	10	350	1	1	1	1	1	91	1.2	2.4	2.40.10	2.40.10.350	Beta Barrel	Thrombin, subunit H	Rod shape-determining protein MreC, domain 2	2	3.8075352	-3.148634
+3f3bA00	314	2	40	10	370	1	1	1	1	1	114	2.5	2.4	2.40.10	2.40.10.370	Beta Barrel	Thrombin, subunit H	Protein of unknown function DUF3599	1	3.9230824	-3.1940875
+3fo8D02	315	2	40	10	380	1	1	1	1	1	91	1.8	2.4	2.40.10	2.40.10.380	Beta Barrel	Thrombin, subunit H		1	4.513356	-4.393656
+3nrlA00	316	2	40	10	390	1	1	1	1	1	67	1.9	2.4	2.40.10	2.40.10.390	Beta Barrel	Thrombin, subunit H		1	2.722555	-3.9027014
+3w1eA03	317	2	40	10	410	1	1	1	1	1	86	2.0	2.4	2.40.10	2.40.10.410	Beta Barrel	Thrombin, subunit H	FlgT, C-terminal domain	1	3.921429	-4.429499
+4q63A00	318	2	40	10	430	1	1	1	1	1	92	1.95	2.4	2.40.10	2.40.10.430	Beta Barrel	Thrombin, subunit H		1	4.0636163	-3.4648366
+2ymsB00	319	2	40	10	480	1	1	1	1	1	74	2.1	2.4	2.40.10	2.40.10.480	Beta Barrel	Thrombin, subunit H		2	3.0571797	-1.2466186
+3ww7A00	320	2	40	10	500	1	1	2	2	1	82	1.7	2.4	2.40.10	2.40.10.500	Beta Barrel	Thrombin, subunit H		1	3.0831478	-1.2406027
+2aegA01	321	2	40	10	510	1	1	1	1	1	69	2.3	2.4	2.40.10	2.40.10.510	Beta Barrel	Thrombin, subunit H		1	1.9902581	-2.1609795
+7l6yA01	322	2	40	100	10	8	1	1	1	1	206	1.28	2.4	2.40.100	2.40.100.10	Beta Barrel	Cyclophilin	Cyclophilin-like	16	4.3710375	-2.329423
+1zx8A01	323	2	40	100	20	2	1	1	1	1	122	1.9	2.4	2.40.100	2.40.100.20	Beta Barrel	Cyclophilin		3	4.346399	-2.3807654
+5zw7A02	324	2	40	110	10	1	1	1	1	1	107	1.3	2.4	2.40.110	2.40.110.10	Beta Barrel	Butyryl-CoA Dehydrogenase, subunit A; domain 2	Butyryl-CoA Dehydrogenase, subunit A, domain 2	29	3.1966782	-3.789371
+3djlA03	325	2	40	110	20	1	1	1	1	1	156	1.7	2.4	2.40.110	2.40.110.20	Beta Barrel	Butyryl-CoA Dehydrogenase, subunit A; domain 2		1	3.2011278	-3.7065856
+1jiwI00	326	2	40	128	10	3	1	1	1	1	105	1.74	2.4	2.40.128	2.40.128.10	Beta Barrel	Lipocalin		6	4.889866	-0.09729236
+2vdfA00	327	2	40	128	100	1	1	1	1	1	225	1.95	2.4	2.40.128	2.40.128.100	Beta Barrel	Lipocalin	OPCA outer membrane adhesin/invasin	1	5.4411125	2.1572354
+2x32A00	328	2	40	128	110	2	1	1	1	1	174	1.55	2.4	2.40.128	2.40.128.110	Beta Barrel	Lipocalin	Lipid/polyisoprenoid-binding, YceI-like	7	5.823466	1.2996849
+1pbyA02	329	2	40	128	120	1	1	1	1	1	106	1.7	2.4	2.40.128	2.40.128.120	Beta Barrel	Lipocalin	Quinohemoprotein amine dehydrogenase alpha subunit, domain 2	2	5.44605	0.7610544
+3kvnA02	330	2	40	128	130	3	1	1	1	1	308	2.5	2.4	2.40.128	2.40.128.130	Beta Barrel	Lipocalin	Autotransporter beta-domain	5	5.2175784	2.4781752
+3fidA00	331	2	40	128	140	1	1	1	1	1	296	1.9	2.4	2.40.128	2.40.128.140	Beta Barrel	Lipocalin	Outer membrane protein	1	5.341349	2.6939206
+1w4tA02	332	2	40	128	150	3	1	1	1	1	99	1.95	2.4	2.40.128	2.40.128.150	Beta Barrel	Lipocalin	Cysteine proteinases	3	5.739538	0.7692419
+1ospO01	333	2	40	128	160	1	1	5	1	1	105	1.95	2.4	2.40.128	2.40.128.160	Beta Barrel	Lipocalin	C1 set domains (antibody constant domain-like)	2	5.00025	0.9192142
+3mx7A00	334	2	40	128	180	1	1	1	1	1	90	1.76	2.4	2.40.128	2.40.128.180	Beta Barrel	Lipocalin		1	4.7474465	0.42387757
+2bs6A01	335	2	40	128	190	1	1	1	13	1	84	1.8	2.4	2.40.128	2.40.128.190	Beta Barrel	Lipocalin		1	3.1973643	-1.0009983
+1lf7A00	336	2	40	128	20	17	1	1	1	1	164	1.2	2.4	2.40.128	2.40.128.20	Beta Barrel	Lipocalin	Calycin beta-barrel core domain	59	5.5051765	0.10088511
+3oe3C00	337	2	40	128	200	1	1	1	1	1	83	1.51	2.4	2.40.128	2.40.128.200	Beta Barrel	Lipocalin	C-type lysozyme inhibitor	3	5.123161	0.5809967
+2qmiA02	338	2	40	128	210	1	1	1	1	1	100	2.2	2.4	2.40.128	2.40.128.210	Beta Barrel	Lipocalin	Pab87 octamerisation domain	1	5.2752943	0.29707313
+3h3iA00	339	2	40	128	220	1	1	1	1	1	133	2.2	2.4	2.40.128	2.40.128.220	Beta Barrel	Lipocalin		1	5.756356	1.006191
+1y9lA00	340	2	40	128	230	1	1	1	1	1	110	1.5	2.4	2.40.128	2.40.128.230	Beta Barrel	Lipocalin	Pilot protein MxiM	1	5.481374	-0.3105781
+3holA03	341	2	40	128	240	1	1	1	1	1	89	1.98	2.4	2.40.128	2.40.128.240	Beta Barrel	Lipocalin		2	6.0077066	1.0431832
+3holA01	342	2	40	128	250	4	2	1	1	1	83	1.98	2.4	2.40.128	2.40.128.250	Beta Barrel	Lipocalin		5	5.9325113	1.1841835
+3jqoA01	343	2	40	128	260	1	1	1	1	1	137	2.6	2.4	2.40.128	2.40.128.260	Beta Barrel	Lipocalin	Type IV secretion system, VirB10/TraB/TrbI	2	4.924512	1.4155884
+4zgfA00	344	2	40	128	270	1	1	1	1	1	140	1.0	2.4	2.40.128	2.40.128.270	Beta Barrel	Lipocalin		2	5.6822443	-0.25298563
+4qrlA00	345	2	40	128	280	2	1	1	1	1	110	1.79	2.4	2.40.128	2.40.128.280	Beta Barrel	Lipocalin		2	5.751528	-0.10076914
+7knlA01	346	2	40	128	30	5	1	3	3	1	114	1.35	2.4	2.40.128	2.40.128.30	Beta Barrel	Lipocalin	Avidin-like	8	5.123931	0.8769591
+2z4hA01	347	2	40	128	300	2	1	1	2	1	79	2.8	2.4	2.40.128	2.40.128.300	Beta Barrel	Lipocalin	NlpE, N-terminal domain	1	5.042791	0.2929777
+3rbyA02	348	2	40	128	310	1	1	1	1	1	95	2.3	2.4	2.40.128	2.40.128.310	Beta Barrel	Lipocalin	Protein HRI1, C-terminal domain	1	5.2204742	0.5376159
+3rbyA01	349	2	40	128	320	1	1	1	1	1	150	2.3	2.4	2.40.128	2.40.128.320	Beta Barrel	Lipocalin	Protein HRI1, N-terminal domain	1	5.3995137	0.7867113
+3rkgA01	350	2	40	128	330	1	1	1	1	1	94	1.28	2.4	2.40.128	2.40.128.330	Beta Barrel	Lipocalin		1	6.1307006	0.94818264
+3rwxA01	351	2	40	128	340	1	1	1	1	1	106	2.4	2.4	2.40.128	2.40.128.340	Beta Barrel	Lipocalin		1	5.5295553	0.9633634
+3rwxA02	352	2	40	128	350	1	1	1	1	1	121	2.4	2.4	2.40.128	2.40.128.350	Beta Barrel	Lipocalin		1	5.3837466	1.2824235
+2ovsA00	353	2	40	128	380	1	1	1	1	1	115	1.9	2.4	2.40.128	2.40.128.380	Beta Barrel	Lipocalin	T3SS negative regulator GrlR	1	5.820347	0.34406233
+2zagA02	354	2	40	128	390	1	1	1	2	1	82	3.0	2.4	2.40.128	2.40.128.390	Beta Barrel	Lipocalin		1	4.708618	1.3395308
+3d4rE01	355	2	40	128	400	1	1	1	6	1	82	2.2	2.4	2.40.128	2.40.128.400	Beta Barrel	Lipocalin		1	3.6785083	-2.2080345
+3fyfA00	356	2	40	128	410	1	2	1	1	1	149	2.2	2.4	2.40.128	2.40.128.410	Beta Barrel	Lipocalin		1	5.4114404	1.0098763
+3n91A02	357	2	40	128	420	1	1	1	1	1	135	2.4	2.4	2.40.128	2.40.128.420	Beta Barrel	Lipocalin		1	6.011587	1.1471771
+3nbxX04	358	2	40	128	430	1	1	1	1	1	107	2.91	2.4	2.40.128	2.40.128.430	Beta Barrel	Lipocalin		1	4.9070935	-0.5288299
+3p02A02	359	2	40	128	440	1	1	1	1	1	157	1.55	2.4	2.40.128	2.40.128.440	Beta Barrel	Lipocalin	Uncharacterised protein PF14274, DUF4361	2	6.0474467	1.2298939
+3oblA00	360	2	40	128	450	1	1	1	1	1	132	1.2	2.4	2.40.128	2.40.128.450	Beta Barrel	Lipocalin		1	5.8461924	0.60435146
+4pj2A00	361	2	40	128	460	1	1	1	1	1	121	1.24	2.4	2.40.128	2.40.128.460	Beta Barrel	Lipocalin	Periplasmic lysozyme inhibitor of I-type lysozyme	1	2.9964156	-1.0607213
+3p24A01	362	2	40	128	470	1	1	1	1	1	153	1.8	2.4	2.40.128	2.40.128.470	Beta Barrel	Lipocalin		2	4.9300427	0.802725
+4csbA00	363	2	40	128	480	1	3	1	1	1	113	1.9	2.4	2.40.128	2.40.128.480	Beta Barrel	Lipocalin	Rhodococcus equi virulence-associated protein	1	4.355435	0.9291695
+4gzvA00	364	2	40	128	490	1	1	3	6	1	137	1.95	2.4	2.40.128	2.40.128.490	Beta Barrel	Lipocalin	Uncharacterised protein PF14869 family, DUF4488	1	5.6542096	-0.0661368
+1ei5A02	365	2	40	128	50	2	1	1	1	1	82	1.9	2.4	2.40.128	2.40.128.50	Beta Barrel	Lipocalin		3	5.161136	0.35102326
+4hwmA00	366	2	40	128	500	1	1	1	1	1	113	1.38	2.4	2.40.128	2.40.128.500	Beta Barrel	Lipocalin	YedD-like protein	1	5.508405	-0.08328014
+4id2A00	367	2	40	128	510	1	1	1	1	1	133	2.15	2.4	2.40.128	2.40.128.510	Beta Barrel	Lipocalin	Protein of unknown function DUF4738	1	3.101873	-0.88906133
+4innA00	368	2	40	128	520	1	1	1	1	1	144	2.6	2.4	2.40.128	2.40.128.520	Beta Barrel	Lipocalin		1	5.424099	0.33820102
+4jglA00	369	2	40	128	530	1	1	1	1	1	145	1.25	2.4	2.40.128	2.40.128.530	Beta Barrel	Lipocalin		1	5.6014805	-0.099884845
+4kh8A01	370	2	40	128	540	2	1	1	1	1	163	1.6	2.4	2.40.128	2.40.128.540	Beta Barrel	Lipocalin	Domain of unknown function DUF4822	1	5.6022253	-0.16701046
+4lqzA00	371	2	40	128	570	1	1	1	1	1	128	1.92	2.4	2.40.128	2.40.128.570	Beta Barrel	Lipocalin	Protein of unknown function DUF4909	1	5.3942766	-0.4293441
+4mveA00	372	2	40	128	580	1	1	1	1	1	141	2.11	2.4	2.40.128	2.40.128.580	Beta Barrel	Lipocalin	GXWXG domain	1	5.6997576	0.18559529
+4o4oA00	373	2	40	128	590	1	1	1	1	1	192	1.95	2.4	2.40.128	2.40.128.590	Beta Barrel	Lipocalin	CpcT/CpeT domain	1	5.4495044	1.9235334
+4whiA00	374	2	40	128	600	1	1	1	1	1	102	1.7	2.4	2.40.128	2.40.128.600	Beta Barrel	Lipocalin		1	5.0043025	0.10647104
+2ymsA00	375	2	40	128	630	1	1	1	1	1	124	2.1	2.4	2.40.128	2.40.128.630	Beta Barrel	Lipocalin		1	2.935922	-1.1411948
+3lhnA00	376	2	40	128	640	1	1	1	2	1	106	1.42	2.4	2.40.128	2.40.128.640	Beta Barrel	Lipocalin		2	5.178567	-0.03813453
+4eqaC00	377	2	40	128	650	1	1	1	1	1	150	1.6	2.4	2.40.128	2.40.128.650	Beta Barrel	Lipocalin		1	2.892599	-0.9821893
+4l1nA00	378	2	40	128	660	1	1	1	1	1	159	2.7	2.4	2.40.128	2.40.128.660	Beta Barrel	Lipocalin	Uncharacterised protein PF15525, DUF4652	1	2.8670843	-1.0471677
+3kioC01	379	2	40	128	680	2	1	1	1	1	92	2.9	2.4	2.40.128	2.40.128.680	Beta Barrel	Lipocalin		1	5.2623224	-0.272523
+2o3oA01	380	2	40	128	690	1	1	1	6	1	119	2.89	2.4	2.40.128	2.40.128.690	Beta Barrel	Lipocalin	YycH protein, domain 3-like	1	2.9167562	-1.1059315
+3zh5A00	381	2	40	128	710	1	1	2	1	1	132	1.8	2.4	2.40.128	2.40.128.710	Beta Barrel	Lipocalin	Surface-adhesin protein E	1	4.909372	1.7707918
+4r03A00	382	2	40	128	720	1	1	1	1	1	107	1.5	2.4	2.40.128	2.40.128.720	Beta Barrel	Lipocalin		3	4.9648986	2.2438605
+1jqpA01	383	2	40	128	80	1	1	2	1	1	112	2.4	2.4	2.40.128	2.40.128.80	Beta Barrel	Lipocalin	Cathepsin C, exclusion domain	1	5.6316795	0.51769924
+1i78B00	384	2	40	128	90	1	2	1	1	1	287	2.6	2.4	2.40.128	2.40.128.90	Beta Barrel	Lipocalin	OMPT-like	1	5.5071096	2.0223277
+1a1xA00	385	2	40	15	10	1	1	1	1	1	106	2.0	2.4	2.40.15	2.40.15.10	Beta Barrel	Proto-oncogene - Oncogene Product P14tcl1	TCL1/MTCP1	2	3.1103067	-2.7854192
+5dm6H00	386	2	40	150	20	1	1	5	1	1	134	2.9	2.4	2.40.150	2.40.150.20	Beta Barrel	Ribosomal Protein L14	Ribosomal protein L14/L23	1	2.258129	-2.3020964
+2c9jA00	387	2	40	155	10	6	1	1	8	1	213	1.35	2.4	2.40.155	2.40.155.10	Beta Barrel	Green Fluorescent Protein	Green fluorescent protein	12	4.4688144	1.0989119
+5dl7A00	388	2	40	160	10	6	1	1	1	1	402	1.75	2.4	2.40.160	2.40.160.10	Beta Barrel	Porin	Porin	16	5.3129773	3.2685874
+4afkA00	389	2	40	160	100	1	1	1	1	1	430	1.9	2.4	2.40.160	2.40.160.100	Beta Barrel	Porin		1	5.303892	3.285264
+5gv0A00	390	2	40	160	110	1	1	1	1	1	162	1.5	2.4	2.40.160	2.40.160.110	Beta Barrel	Porin		2	5.8341475	0.8828567
+1zhxA03	391	2	40	160	120	1	1	1	1	1	191	1.5	2.4	2.40.160	2.40.160.120	Beta Barrel	Porin		1	5.27364	2.8160303
+2ynkA00	392	2	40	160	130	1	1	1	1	1	432	2.64	2.4	2.40.160	2.40.160.130	Beta Barrel	Porin	Capsule assembly protein Wzi	1	5.112218	3.213709
+3tzgA00	393	2	40	160	150	1	1	1	1	1	235	2.8	2.4	2.40.160	2.40.160.150	Beta Barrel	Porin		1	5.245294	3.0717115
+4e1sA00	394	2	40	160	160	1	1	1	1	1	242	1.86	2.4	2.40.160	2.40.160.160	Beta Barrel	Porin	Inverse autotransporter, beta-domain	1	5.414273	2.712473
+4fuvA00	395	2	40	160	170	1	1	1	1	1	213	2.15	2.4	2.40.160	2.40.160.170	Beta Barrel	Porin		1	5.5960464	1.4500458
+4ghbA00	396	2	40	160	190	1	1	1	1	1	253	2.32	2.4	2.40.160	2.40.160.190	Beta Barrel	Porin		1	5.401848	3.201528
+3gp6A00	397	2	40	160	20	1	1	1	1	1	155	1.4	2.4	2.40.160	2.40.160.20	Beta Barrel	Porin		9	5.4613943	1.240193
+1zxuA00	398	2	40	160	200	1	1	1	1	1	160	1.7	2.4	2.40.160	2.40.160.200	Beta Barrel	Porin	LURP1-related	1	5.4795537	2.771174
+3cjyA00	399	2	40	160	210	1	1	1	1	1	249	1.7	2.4	2.40.160	2.40.160.210	Beta Barrel	Porin	Acyl-CoA thioesterase, double hotdog domain	6	4.359502	0.9987978
+2w4yA00	400	2	40	160	220	1	1	1	1	1	122	2.9	2.4	2.40.160	2.40.160.220	Beta Barrel	Porin		1	5.108071	1.2564462
+4fqeA00	401	2	40	160	40	3	1	1	1	1	170	1.93	2.4	2.40.160	2.40.160.40	Beta Barrel	Porin	monomeric porin ompg	3	5.459298	2.578525
+4c00A04	402	2	40	160	50	4	1	1	1	1	314	2.25	2.4	2.40.160	2.40.160.50	Beta Barrel	Porin	membrane protein fhac: a member of the omp85/tpsb transporter family	5	5.149998	3.213988
+3dwoX00	403	2	40	160	60	2	1	1	1	1	444	2.2	2.4	2.40.160	2.40.160.60	Beta Barrel	Porin	Outer membrane protein transport protein (OMPP1/FadL/TodX)	2	5.1627817	2.9164135
+3dzmB00	404	2	40	160	70	1	1	1	1	1	204	2.8	2.4	2.40.160	2.40.160.70	Beta Barrel	Porin	outer membrane protein from Thermus thermophilus HB27.	1	5.5507584	1.6590167
+5ee2A00	405	2	40	160	90	4	1	1	1	1	122	1.95	2.4	2.40.160	2.40.160.90	Beta Barrel	Porin		7	5.516208	0.94274825
+1a0sP00	406	2	40	170	10	2	1	1	1	1	413	2.4	2.4	2.40.170	2.40.170.10	Beta Barrel	Maltoporin; Chain A	Porin, LamB type	2	5.3050537	3.3300085
+5fokA02	407	2	40	170	20	1	1	1	1	1	534	1.9	2.4	2.40.170	2.40.170.20	Beta Barrel	Maltoporin; Chain A	TonB-dependent receptor, beta-barrel domain	11	5.487268	3.1766136
+4b7hA02	408	2	40	180	10	6	1	1	1	1	257	1.39	2.4	2.40.180	2.40.180.10	Beta Barrel	Catalase HpII,  Chain A, domain 1	Catalase core domain	4	4.8091154	0.41929838
+1i71A00	409	2	40	20	10	1	2	1	1	1	83	1.45	2.4	2.40.20	2.40.20.10	Beta Barrel	Plasminogen Kringle 4	Plasminogen Kringle 4	5	2.4142427	-2.705752
+1jb7B00	410	2	40	200	10	1	1	1	1	1	216	1.86	2.4	2.40.200	2.40.200.10	Beta Barrel	Telomere-binding Protein Beta Subunit; Chain B	Telomere-binding Protein Beta Subunit; Chain	1	0.015152184	-2.5605545
+2bf6A02	411	2	40	220	10	2	1	1	1	1	66	0.97	2.4	2.40.220	2.40.220.10	Beta Barrel	Intramolecular trans-sialidase; domain 3	Intramolecular Trans-sialidase; Domain 3	3	4.740575	-0.07187025
+1fw3A00	412	2	40	230	10	1	1	1	3	1	249	2.8	2.4	2.40.230	2.40.230.10	Beta Barrel	Outer membrane phospholipase (ompla); Chain C	Phospholipase A1	1	5.599244	2.4621947
+3aiiA03	413	2	40	240	10	1	1	1	1	1	89	1.65	2.4	2.40.240	2.40.240.10	Beta Barrel	Ribosomal Protein L25; Chain P	Ribosomal Protein L25; Chain P	11	1.9372518	-1.9907297
+3aiiA02	414	2	40	240	100	1	1	1	1	1	64	1.65	2.4	2.40.240	2.40.240.100	Beta Barrel	Ribosomal Protein L25; Chain P		1	3.2528093	-3.3974037
+3pz8C00	415	2	40	240	130	1	1	2	1	1	81	2.87	2.4	2.40.240	2.40.240.130	Beta Barrel	Ribosomal Protein L25; Chain P		2	3.5763571	-3.8148656
+2egvA01	416	2	40	240	20	2	1	1	1	1	66	1.45	2.4	2.40.240	2.40.240.20	Beta Barrel	Ribosomal Protein L25; Chain P	Hypothetical PUA domain-like; domain 1	9	3.3554585	-3.4707096
+2g5dA02	417	2	40	240	50	2	1	1	1	1	133	1.95	2.4	2.40.240	2.40.240.50	Beta Barrel	Ribosomal Protein L25; Chain P	Barwin-like endoglucanases	4	3.1571453	-3.3845232
+1e50B00	418	2	40	250	10	2	1	1	1	1	130	2.6	2.4	2.40.250	2.40.250.10	Beta Barrel	Polyomavirus Enhancer Binding Protein 2; Chain: A;	Core binding factor, beta subunit	1	4.9251747	1.2957642
+2w1jA00	419	2	40	260	10	2	1	1	1	1	195	1.24	2.4	2.40.260	2.40.260.10	Beta Barrel	Sortase; Chain: A;	Sortase	12	3.7518914	-3.220509
+1twfB06	420	2	40	270	10	1	1	1	1	1	223	2.3	2.4	2.40.270	2.40.270.10	Beta Barrel	Dna-directed Rna Polymerase Ii 140kd Polypeptide; Chain: B; Domain 6	DNA-directed RNA polymerase, subunit 2, domain 6	1	3.6062846	-4.8300753
+1ow1A00	421	2	40	290	10	1	1	1	1	1	167	1.8	2.4	2.40.290	2.40.290.10	Beta Barrel	Ku70; Chain: A; Domain 2		3	4.2014546	-2.9429374
+3tixB01	422	2	40	290	20	1	1	1	1	1	148	2.9	2.4	2.40.290	2.40.290.20	Beta Barrel	Ku70; Chain: A; Domain 2		1	4.2979493	-2.8346848
+4he6A00	423	2	40	30	10	8	1	1	1	1	89	1.1	2.4	2.40.30	2.40.30.10	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Translation factors	57	3.4580817	-4.833076
+2d9rA00	424	2	40	30	100	1	1	1	1	1	83	2.01	2.4	2.40.30	2.40.30.100	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	AF2212/PG0164-like	1	3.7198107	-4.7813067
+1v5vA03	425	2	40	30	110	3	1	1	1	1	75	1.5	2.4	2.40.30	2.40.30.110	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Aminomethyltransferase beta-barrel domains	6	4.4817767	-4.2110868
+4rlzA02	426	2	40	30	120	1	1	1	1	1	110	1.19	2.4	2.40.30	2.40.30.120	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Positive stranded ssRNA viruses	8	3.6811342	-4.113618
+3kewA01	427	2	40	30	130	2	1	1	1	1	84	2.0	2.4	2.40.30	2.40.30.130	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2	3.8914485	-4.570498
+3bc9A03	428	2	40	30	140	2	1	1	1	1	93	1.35	2.4	2.40.30	2.40.30.140	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2	3.4339314	-2.5101604
+1k28D03	429	2	40	30	150	1	1	1	2	1	93	2.9	2.4	2.40.30	2.40.30.150	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Bacteriophage T4, Gp27, baseplate hub, domain 3	1	3.5795863	-3.2988584
+1nrkA03	430	2	40	30	160	1	1	1	2	1	118	2.8	2.4	2.40.30	2.40.30.160	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1	4.1480665	-4.066601
+4l8jA02	431	2	40	30	170	1	1	1	1	1	94	2.06	2.4	2.40.30	2.40.30.170	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Efflux pump adaptor protein, beta barrel domain	7	3.709433	-4.1407137
+3a35A01	432	2	40	30	20	2	1	1	1	1	92	1.42	2.4	2.40.30	2.40.30.20	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		9	3.6862173	-4.7145596
+2x8kA01	433	2	40	30	200	1	1	1	2	1	105	2.95	2.4	2.40.30	2.40.30.200	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1	3.9818466	-3.2321193
+2wzpP01	434	2	40	30	210	1	1	1	1	1	109	2.6	2.4	2.40.30	2.40.30.210	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1	3.9643903	-3.0757647
+2gk6A02	435	2	40	30	230	1	1	1	1	1	83	2.4	2.4	2.40.30	2.40.30.230	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2	3.585989	-4.3810406
+4xotA03	436	2	40	30	250	1	1	1	1	1	86	1.06	2.4	2.40.30	2.40.30.250	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1	3.77168	-4.891851
+2zxiD02	437	2	40	30	260	1	1	1	1	1	131	2.3	2.4	2.40.30	2.40.30.260	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2	4.6578436	-4.338599
+5eanA01	438	2	40	30	270	1	1	1	1	1	108	2.36	2.4	2.40.30	2.40.30.270	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		2	3.9796236	-4.3707952
+4g7wA00	439	2	40	30	280	1	1	2	1	1	96	2.9	2.4	2.40.30	2.40.30.280	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Vibrio phage CTXphi pIII, N-terminal N1 domain	1	3.916879	-3.7915995
+6f2mA02	440	2	40	30	290	1	1	1	1	1	87	1.8	2.4	2.40.30	2.40.30.290	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1	3.8069434	-4.18511
+1n08A00	441	2	40	30	30	3	2	1	1	1	154	1.6	2.4	2.40.30	2.40.30.30	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Riboflavin kinase-like	7	3.279358	-4.516006
+2xgjA05	442	2	40	30	300	1	1	1	1	1	130	2.9	2.4	2.40.30	2.40.30.300	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1	1.8374367	-2.4838488
+4illB01	443	2	40	30	310	1	1	1	1	1	116	2.48	2.4	2.40.30	2.40.30.310	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1	4.6827106	-4.3150244
+4it4E01	444	2	40	30	320	1	1	1	3	1	114	2.5	2.4	2.40.30	2.40.30.320	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3		1	6.0710154	0.3063996
+4ohvA03	445	2	40	30	330	1	1	1	2	1	87	2.3	2.4	2.40.30	2.40.30.330	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Pre-mRNA cleavage complex subunit Clp1, C-terminal domain	2	4.2745957	-4.2654
+3isxA02	446	2	40	30	40	1	1	1	1	1	86	1.4	2.4	2.40.30	2.40.30.40	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Peptidase M42, domain 2	9	3.2335591	-4.701516
+2dyiA01	447	2	40	30	60	1	1	1	1	1	84	2.0	2.4	2.40.30	2.40.30.60	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	RimM	3	3.214546	-4.857866
+3okxB00	448	2	40	30	70	3	1	1	1	1	148	1.8	2.4	2.40.30	2.40.30.70	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	YaeB-like	3	3.83558	-4.3703685
+2cw5A02	449	2	40	30	90	3	2	1	1	1	88	1.94	2.4	2.40.30	2.40.30.90	Beta Barrel	Elongation Factor Tu (Ef-tu); domain 3	Bacterial fluorinating enzyme like	5	3.4954097	-5.0194902
+1c5eA00	450	2	40	300	10	1	1	1	1	1	95	1.1	2.4	2.40.300	2.40.300.10	Beta Barrel	Virus Head Decoration Protein; Chain: A,	Head decoration protein D	2	2.380134	-3.4146805
+1nycA00	451	2	40	310	10	1	1	1	1	1	111	1.4	2.4	2.40.310	2.40.310.10	Beta Barrel	Staphostatins	beta-Barrel protease inhibitors	1	5.320118	0.10734702
+5a67A00	452	2	40	320	10	1	1	1	1	1	206	1.3	2.4	2.40.320	2.40.320.10	Beta Barrel	Hypothetical Protein Pfu-838710-001	Hypothetical Protein Pfu-838710-001	8	5.7964234	0.42704067
+3qtgA02	453	2	40	33	10	4	1	1	1	1	94	2.2	2.4	2.40.33	2.40.33.10	Beta Barrel	M1 Pyruvate Kinase; Domain 3	PK beta-barrel domain-like	6	3.42844	-4.5960994
+1oruA00	454	2	40	33	20	2	1	1	1	1	176	1.8	2.4	2.40.33	2.40.33.20	Beta Barrel	M1 Pyruvate Kinase; Domain 3	PK beta-barrel domain-like	3	3.239264	-4.47963
+2f9hA00	455	2	40	33	40	1	1	1	1	1	119	1.57	2.4	2.40.33	2.40.33.40	Beta Barrel	M1 Pyruvate Kinase; Domain 3	Phosphotransferase system, glucitol/sorbitol-specific IIA component	1	3.277901	-4.423538
+4i1kA00	456	2	40	330	10	1	1	1	1	1	118	1.6	2.4	2.40.330	2.40.330.10	Beta Barrel	At1g16640 B3 domain	DNA-binding pseudobarrel domain	5	4.0699263	-4.94389
+2c1lA02	457	2	40	330	30	1	1	1	1	1	170	1.9	2.4	2.40.330	2.40.330.30	Beta Barrel	At1g16640 B3 domain		1	4.2029657	-5.071675
+6ethA04	458	2	40	340	10	1	2	1	2	1	89	1.64	2.4	2.40.340	2.40.340.10	Beta Barrel	Beta-clip	MoeA, C-terminal, domain IV	5	2.048659	-3.2919047
+2q03A00	459	2	40	350	10	1	1	1	2	1	131	1.8	2.4	2.40.350	2.40.350.10	Beta Barrel	AOC barrel-like	SO1590-like	2	4.7642083	1.5571469
+3v0rA01	460	2	40	350	20	1	1	1	1	1	120	1.9	2.4	2.40.350	2.40.350.20	Beta Barrel	AOC barrel-like		1	4.791788	1.1456454
+2in5A00	461	2	40	360	10	1	1	1	1	1	190	2.3	2.4	2.40.360	2.40.360.10	Beta Barrel	YmcC-like fold	YmcC-like	1	5.3645515	2.4957387
+3fzxA00	462	2	40	360	20	1	1	1	1	1	201	2.22	2.4	2.40.360	2.40.360.20	Beta Barrel	YmcC-like fold		1	5.326357	2.7173462
+4beuA01	463	2	40	37	10	4	1	1	1	1	175	1.15	2.4	2.40.37	2.40.37.10	Beta Barrel	Lyase, Ornithine Decarboxylase; Chain A, domain 1	Lyase, Ornithine Decarboxylase; Chain A, domain 1	24	3.789268	-5.157708
+4v15A01	464	2	40	37	20	2	1	1	1	1	144	1.5	2.4	2.40.37	2.40.37.20	Beta Barrel	Lyase, Ornithine Decarboxylase; Chain A, domain 1	D-serine dehydratase-like domain	3	3.7182248	-5.1728263
+4kbxA01	465	2	40	37	30	1	1	1	1	1	224	1.6	2.4	2.40.37	2.40.37.30	Beta Barrel	Lyase, Ornithine Decarboxylase; Chain A, domain 1		1	3.6909828	-5.212837
+2ichA01	466	2	40	370	10	1	1	1	1	1	178	2.0	2.4	2.40.370	2.40.370.10	Beta Barrel	AttH-like fold	AttH-like domain	2	5.8869333	1.5182633
+7d8gA01	467	2	40	380	10	1	1	1	1	1	167	1.5	2.4	2.40.380	2.40.380.10	Beta Barrel	FomD barrel-like fold	FomD-like	3	4.994748	0.6703046
+2o3iA02	468	2	40	390	10	1	1	1	1	1	130	2.3	2.4	2.40.390	2.40.390.10	Beta Barrel	CV3147-like	CV3147-like	1	2.135986	-3.7733705
+3x2hA00	469	2	40	40	10	1	1	1	3	1	180	0.99	2.4	2.40.40	2.40.40.10	Beta Barrel	Barwin-like endoglucanases	RlpA-like domain	13	3.6814015	-5.053266
+2e7zA04	470	2	40	40	20	19	1	1	1	1	161	1.26	2.4	2.40.40	2.40.40.20	Beta Barrel	Barwin-like endoglucanases		20	3.9757853	-4.914615
+4nohA02	471	2	40	40	60	1	1	1	1	1	91	1.5	2.4	2.40.40	2.40.40.60	Beta Barrel	Barwin-like endoglucanases		1	3.555777	-3.897226
+4zboC00	472	2	40	400	10	1	1	1	1	1	252	1.4	2.4	2.40.400	2.40.400.10	Beta Barrel	Acetoacetate decarboxylase-like	Acetoacetate decarboxylase-like	4	5.782542	1.8261683
+3c8iA00	473	2	40	410	10	1	1	1	1	1	127	1.95	2.4	2.40.410	2.40.410.10	Beta Barrel	putative membrane protein from Corynebacterium diphtheriae fold	putative membrane protein from Corynebacterium diphtheriae superfamily	1	0.76102936	-3.3052769
+3c2qA01	474	2	40	420	10	1	1	1	1	1	86	2.0	2.4	2.40.420	2.40.420.10	Beta Barrel	conserved putative lor/sdh protein from methanococcus maripaludis s2 fold	conserved putative lor/sdh protein from methanococcus maripaludis s2 domain	1	3.2477808	-5.1200747
+4l8jA01	475	2	40	420	20	1	1	1	1	1	97	2.06	2.4	2.40.420	2.40.420.20	Beta Barrel	conserved putative lor/sdh protein from methanococcus maripaludis s2 fold		4	2.6177897	-4.122963
+3rlfF03	476	2	40	430	10	1	1	1	1	1	88	2.2	2.4	2.40.430	2.40.430.10	Beta Barrel	Periplasmic binding protein-like II	D-maltodextrin-binding protein, MBP	1	4.6304407	1.0721201
+4lpqA02	477	2	40	440	10	4	1	1	1	1	124	1.37	2.4	2.40.440	2.40.440.10	Beta Barrel	L,D-transpeptidase catalytic domain-like	L,D-transpeptidase catalytic domain-like	5	4.163307	-2.1283188
+2gmqA00	478	2	40	450	10	1	1	1	1	1	96	1.76	2.4	2.40.450	2.40.450.10	Beta Barrel	PUA domain-like fold	PUA domain-like domain	1	3.5079057	-3.4713984
+2x24A02	479	2	40	460	10	1	2	1	1	1	66	2.4	2.4	2.40.460	2.40.460.10	Beta Barrel	ClpP/crotonase fold	Biotin dependent carboxylase carboxyltransferase	1	2.837478	-3.4107382
+1ye9A02	480	2	40	470	10	1	1	1	1	1	112	2.8	2.4	2.40.470	2.40.470.10	Beta Barrel	catalase hpii fold	catalase hpii domain	1	4.5992284	0.2704425
+6oodA01	481	2	40	480	10	2	1	1	1	1	148	1.5	2.4	2.40.480	2.40.480.10	Beta Barrel	AOC barrel-like	Allene oxide cyclase-like	3	4.7992773	1.4269935
+2b9bA01	482	2	40	490	10	2	1	1	1	1	114	2.85	2.4	2.40.490	2.40.490.10	Beta Barrel	Head and neck region of the ectodomain of NDV fusion glycoprotein	Newcastle disease virus like domain	1	4.4919505	-0.44013706
+1fr3A00	483	2	40	50	100	3	1	1	1	1	67	1.5	2.4	2.40.50	2.40.50.100	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	RNA polymerase II/Efflux pump adaptor protein, barrel-sandwich hybrid domain	34	1.2927518	-2.9340384
+3bs1A00	484	2	40	50	1020	1	1	1	1	1	103	1.6	2.4	2.40.50	2.40.50.1020	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	LytTr DNA-binding domain	1	1.2805899	-2.124566
+3kf8A00	485	2	40	50	1040	1	1	1	1	1	208	2.4	2.4	2.40.50	2.40.50.1040	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	-0.09339321	-2.3656788
+4c3iG02	486	2	40	50	1060	1	1	1	1	1	139	3.0	2.4	2.40.50	2.40.50.1060	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.24432668	-3.296128
+2jjqA03	487	2	40	50	1070	1	1	1	1	1	142	1.8	2.4	2.40.50	2.40.50.1070	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		3	4.4358544	0.4662593
+2iciA02	488	2	40	50	110	7	1	1	1	1	77	1.56	2.4	2.40.50	2.40.50.110	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		22	0.13799207	-3.134989
+1jb3A00	489	2	40	50	120	1	1	1	1	1	127	1.6	2.4	2.40.50	2.40.50.120	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		4	0.623143	-2.5731447
+4gs3A00	490	2	40	50	140	3	1	1	1	1	90	1.09	2.4	2.40.50	2.40.50.140	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Nucleic acid-binding proteins	164	0.50300705	-2.6082995
+1twfB07	491	2	40	50	150	1	1	1	1	1	124	2.3	2.4	2.40.50	2.40.50.150	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	RNA polymerase II, Rpb2 subunit, wall domain	3	3.378012	-2.9469097
+4oelB00	492	2	40	50	170	1	1	1	1	1	69	1.4	2.4	2.40.50	2.40.50.170	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Cysteine proteinases. Chain C	1	1.4337858	-1.9986887
+2qdlA02	493	2	40	50	180	1	1	1	1	1	83	2.2	2.4	2.40.50	2.40.50.180	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	CheA-289, Domain 4	2	0.3031911	-3.3544807
+1nnxA00	494	2	40	50	200	1	1	1	1	1	93	1.45	2.4	2.40.50	2.40.50.200	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Bacterial OB-fold	1	-0.04002219	-2.1227345
+5l37C00	495	2	40	50	220	1	1	1	1	1	86	1.6	2.4	2.40.50	2.40.50.220	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	EutN/Ccml	5	0.6917741	-2.7774396
+4uhvA04	496	2	40	50	230	1	1	1	1	1	102	2.0	2.4	2.40.50	2.40.50.230	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Gp5 N-terminal domain	4	0.53510314	-3.0956807
+3e3xA03	497	2	40	50	250	1	1	1	1	1	75	1.95	2.4	2.40.50	2.40.50.250	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	bipa protein	1	4.4226847	-4.3795214
+1wthA01	498	2	40	50	260	1	1	1	1	1	123	2.8	2.4	2.40.50	2.40.50.260	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Nucleic acid-binding protein domain	1	0.36479294	-2.99518
+1qwyA01	499	2	40	50	290	1	1	1	1	1	62	1.3	2.4	2.40.50	2.40.50.290	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.57998055	-3.6240835
+2qcpX01	500	2	40	50	320	1	1	1	1	1	75	1.0	2.4	2.40.50	2.40.50.320	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Copper binding periplasmic protein CusF	2	0.46397	-2.703407
+3go5A01	501	2	40	50	330	1	1	1	1	1	69	1.4	2.4	2.40.50	2.40.50.330	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.45379543	-3.4362545
+3a54A01	502	2	40	50	340	1	1	1	1	1	90	1.5	2.4	2.40.50	2.40.50.340	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.9360594	-2.4097524
+2c9oB02	503	2	40	50	360	1	1	1	1	1	113	2.2	2.4	2.40.50	2.40.50.360	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	RuvBL1 DNA/RNA binding domain	1	0.8939004	-2.4566844
+4hcsA00	504	2	40	50	40	2	1	1	1	1	67	1.28	2.4	2.40.50	2.40.50.40	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		19	1.4535296	-1.999983
+2wkcB00	505	2	40	50	400	1	1	1	2	1	89	2.6	2.4	2.40.50	2.40.50.400	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Lactococcus phage single-stranded DNA binding protein	1	0.41830924	-2.8875868
+2f4iA02	506	2	40	50	420	1	1	1	1	1	106	2.25	2.4	2.40.50	2.40.50.420	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Envelope glycoprotein gp160, DUF2291, alpha/beta domain	1	-0.2101864	-2.1252725
+2zxrA01	507	2	40	50	460	1	1	1	1	1	158	2.15	2.4	2.40.50	2.40.50.460	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.0787998	-1.9449854
+3fvqA03	508	2	40	50	470	1	1	1	1	1	58	1.9	2.4	2.40.50	2.40.50.470	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	1.2845528	-2.896358
+3nppA00	509	2	40	50	480	1	1	1	1	1	86	2.15	2.4	2.40.50	2.40.50.480	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Protein of unknown function DUF1093	1	0.9830253	-2.9958959
+4fnfA00	510	2	40	50	50	1	1	1	7	1	98	1.75	2.4	2.40.50	2.40.50.50	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.7636726	-2.2511957
+3nqiA01	511	2	40	50	500	2	1	1	1	1	63	1.87	2.4	2.40.50	2.40.50.500	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	NigD-like N-terminal OB domain	5	0.5913879	-3.0408735
+3mxnA01	512	2	40	50	510	1	1	1	1	1	80	1.55	2.4	2.40.50	2.40.50.510	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.09823917	-2.0918877
+2z4hA02	513	2	40	50	540	1	1	1	3	1	86	2.8	2.4	2.40.50	2.40.50.540	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	NlpE, C-terminal domain	1	0.21739548	-2.7411273
+2xvsA00	514	2	40	50	550	1	1	1	1	1	166	1.8	2.4	2.40.50	2.40.50.550	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.38014612	-2.29151
+4da2A01	515	2	40	50	580	1	1	1	1	1	79	1.8	2.4	2.40.50	2.40.50.580	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		2	0.5209494	-2.884708
+3k59A01	516	2	40	50	590	1	1	1	1	1	85	1.92	2.4	2.40.50	2.40.50.590	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	DNA polymerase B, N domain, beta-barrel	1	0.49385265	-2.5416808
+2ezvA02	517	2	40	50	610	1	1	1	1	1	70	2.4	2.4	2.40.50	2.40.50.610	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Type II restriction enzyme SfiI, DNA-recognition domain	1	1.0066676	-3.5075488
+2bcoA02	518	2	40	50	630	1	1	1	1	1	62	2.33	2.4	2.40.50	2.40.50.630	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	3.0810368	-3.210105
+2id0A02	519	2	40	50	640	1	1	1	1	1	72	2.35	2.4	2.40.50	2.40.50.640	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.43820667	-3.2348332
+4hn7A00	520	2	40	50	650	1	1	1	1	1	85	2.35	2.4	2.40.50	2.40.50.650	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	1.4613112	-2.7107208
+3rd4B00	521	2	40	50	660	1	1	1	1	1	82	2.9	2.4	2.40.50	2.40.50.660	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.8177889	-2.7423775
+7tuvA01	522	2	40	50	690	1	1	1	1	1	95	2.23	2.4	2.40.50	2.40.50.690	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		2	0.19620883	-3.1753178
+1c48A00	523	2	40	50	70	1	1	1	2	1	69	1.6	2.4	2.40.50	2.40.50.70	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.84447235	-2.150029
+7tuvA02	524	2	40	50	700	2	1	1	1	1	87	2.23	2.4	2.40.50	2.40.50.700	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		3	0.87301916	-3.1600835
+3duzA02	525	2	40	50	710	1	1	1	1	1	54	2.95	2.4	2.40.50	2.40.50.710	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	1.4749296	-2.9336889
+3iayA01	526	2	40	50	730	3	1	1	1	1	98	2.0	2.4	2.40.50	2.40.50.730	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		3	0.36524108	-2.3649411
+3kbgA02	527	2	40	50	740	1	1	1	1	1	52	1.75	2.4	2.40.50	2.40.50.740	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Ribosomal protein S4, central domain	2	1.3955851	-2.7503188
+3nbiA02	528	2	40	50	770	1	1	1	1	1	132	2.0	2.4	2.40.50	2.40.50.770	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	RecQ-mediated genome instability protein Rmi1, C-terminal domain	1	0.22693543	-2.165858
+3nswA00	529	2	40	50	780	1	1	1	1	1	106	1.75	2.4	2.40.50	2.40.50.780	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.99858433	-2.5610368
+3ntkB01	530	2	40	50	790	1	1	1	1	1	86	1.8	2.4	2.40.50	2.40.50.790	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.06750459	-2.9248235
+3nwsA01	531	2	40	50	800	1	1	1	2	1	141	2.5	2.4	2.40.50	2.40.50.800	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	-0.24268696	-2.1283565
+3rmhB00	532	2	40	50	810	1	1	1	1	1	133	1.9	2.4	2.40.50	2.40.50.810	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		2	-0.30220556	-2.3089468
+4ckbD03	533	2	40	50	830	1	1	1	1	1	134	2.8	2.4	2.40.50	2.40.50.830	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.8669986	-2.881435
+4egvA02	534	2	40	50	840	1	1	1	1	1	75	2.71	2.4	2.40.50	2.40.50.840	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.5629919	-2.918055
+4hceA00	535	2	40	50	860	1	1	1	1	1	129	2.3	2.4	2.40.50	2.40.50.860	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	-0.22361304	-2.4566143
+4hspA00	536	2	40	50	870	1	1	1	1	1	147	2.45	2.4	2.40.50	2.40.50.870	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Protein of unknown function (DUF3299)	1	-0.33309254	-2.0713232
+4ifdI01	537	2	40	50	880	1	1	1	1	1	86	2.81	2.4	2.40.50	2.40.50.880	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	0.27491665	-3.3681183
+5ygbA01	538	2	40	50	90	2	1	1	1	1	133	1.4	2.4	2.40.50	2.40.50.90	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		10	-0.16147144	-2.8154678
+3x3nA04	539	2	40	50	910	1	1	1	2	1	88	2.0	2.4	2.40.50	2.40.50.910	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)	Type VII secretion system EccB, repeat 3 domain	1	1.3544692	-2.0385034
+1mbyA00	540	2	40	50	930	1	1	1	1	1	75	2.0	2.4	2.40.50	2.40.50.930	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	4.268333	0.8519856
+2i46A00	541	2	40	50	960	1	1	1	1	1	152	2.7	2.4	2.40.50	2.40.50.960	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	-0.008581135	-2.381244
+2iw3A05	542	2	40	50	990	1	1	1	1	1	102	2.4	2.4	2.40.50	2.40.50.990	Beta Barrel	OB fold (Dihydrolipoamide Acetyltransferase, E2P)		1	1.3006074	-1.8952955
+4p25D01	543	2	40	510	10	1	4	1	1	1	194	1.5	2.4	2.40.510	2.40.510.10	Beta Barrel	Nucleoplasmin-like/VP (viral coat and capsid proteins)	Positive stranded ssRNA viruses	3	4.0726924	-4.4254827
+1bxoA01	544	2	40	70	10	5	1	1	1	1	165	0.95	2.4	2.40.70	2.40.70.10	Beta Barrel	Cathepsin D, subunit A; domain 1	Acid Proteases	40	3.9602535	-3.6158338
