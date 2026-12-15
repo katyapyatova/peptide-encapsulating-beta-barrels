@@ -4,6 +4,18 @@ This repository contains the computational design workflows, structural models a
 
 The study explores the designability and molecular recognition properties of soluble β-barrels that encapsulate structurally diverse peptide elements within their cores, including α-helices (BBH), extended peptides (BBL) and β-hairpins (BBHp).
 
+## Design architectures
+
+<p align="center">
+  <img src="assets/git-target-structures.png" width="65%" alt="Peptide-encapsulating β-barrel architectures">
+</p>
+
+## Computational design workflow
+
+<p align="center">
+  <img src="assets/git-pipeline.png" width="100%" alt="Computational design pipeline">
+</p>
+
 ## Repository organization
 
 | Directory | Description |
